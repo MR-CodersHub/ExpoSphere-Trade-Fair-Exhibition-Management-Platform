@@ -2140,6 +2140,23 @@ img {
   transform: translateY(0);
 }
 
+.expo-motion-active .reveal {
+  transition: none;
+}
+
+#expoMotionProgress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #5B21B6 0%, #1D4F91 55%, #C4B5FD 100%);
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  z-index: 1090;
+  pointer-events: none;
+}
+
 /* ==========================================================================
    RESPONSIVE DESIGN
    ========================================================================== */
