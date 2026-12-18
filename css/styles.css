@@ -3479,6 +3479,10 @@ a.btn-expo-outline.border-white:hover {
     margin-right: 0.2rem !important;
     gap: 0.42rem !important;
   }
+  .expo-navbar .nav-top-actions .btn-expo-yellow,
+  .expo-navbar .nav-top-actions a.d-none {
+    display: none !important;
+  }
   .expo-navbar .nav-icon-btn {
     width: 34px;
     height: 34px;
