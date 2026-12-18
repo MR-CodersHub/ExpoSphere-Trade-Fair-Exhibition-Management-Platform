@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sponsorship — ExpoSphere Brand Partnerships &amp; Visibility</title>
+  <meta name="description" content="Partner with ExpoSphere to position your brand across international trade fairs, main stages, and executive networking lounges.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link active" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       1. SPONSORSHIP HERO — Contact-Style Deep Navy Backdrop + Bento Photo Mosaic
+       ===================================================================== -->
+  <header class="contact-concierge-hero sp-bento-hero">
+    <div style="position: absolute; inset: 0; background: radial-gradient(circle at 82% 22%, rgba(91, 33, 182, 0.32), transparent 55%), radial-gradient(circle at 12% 85%, rgba(29, 79, 145, 0.28), transparent 50%); pointer-events: none;"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row g-5 align-items-center">
+        <!-- Left Content -->
+        <div class="col-lg-6 text-start">
+          <div class="hero-eyebrow text-start justify-content-start mb-3">Global Brand Partnerships</div>
+          <h1 class="display-4 font-heading fw-bold text-white mb-3" style="line-height: 1.08;">
+            Make Your Brand Part of the <span style="color: #C4B5FD;">Bigger Picture.</span>
+          </h1>
+          <p class="text-white-50 mb-4" style="font-size: 1.05rem; max-width: 50ch;">
+            Position your organization alongside global industry leaders across keynote stages, high-traffic concourses, and executive networking lounges.
+          </p>
+          <div class="hero-ctas justify-content-start mb-5">
+            <a href="#sp-opportunities" class="btn-expo-primary">Explore Opportunities <i class="bi bi-arrow-right"></i></a>
+            <a href="#sp-enquiry" class="btn-expo-outline">Become a Sponsor</a>
+          </div>
+
+          <!-- Partner Brand Strip -->
+          <div class="pt-3 border-top d-flex flex-wrap align-items-center gap-4 small text-white-50" style="border-color: rgba(255,255,255,0.14) !important;">
+            <span class="fw-bold d-inline-flex align-items-center gap-1 text-white-50"><i class="bi bi-hexagon-fill" style="color: #C4B5FD;"></i> NEXUS GLOBAL</span>
+            <span class="fw-bold d-inline-flex align-items-center gap-1 text-white-50"><i class="bi bi-cpu-fill" style="color: #C4B5FD;"></i> KRONOS LABS</span>
+            <span class="fw-bold d-inline-flex align-items-center gap-1 text-white-50"><i class="bi bi-globe2" style="color: #C4B5FD;"></i> AURA ENERGY</span>
+            <span class="fw-bold d-inline-flex align-items-center gap-1 text-white-50"><i class="bi bi-layers-fill" style="color: #C4B5FD;"></i> MEDVANTAGE</span>
+          </div>
+        </div>
+
+        <!-- Right Asymmetric Rectangular Mosaic (Exhibitions + People + Animated Backdrop Stage) -->
+        <div class="col-lg-6">
+          <div class="sp-bento-stage">
+            <div class="sp-bento-stage-bg"></div>
+            <div class="sp-bento-orbit"></div>
+            <div class="sp-bento-grid">
+            <!-- Left Half of Bento Grid -->
+            <div class="sp-bento-col-left">
+              <div class="sp-bento-tile sp-tile-sm">
+                <img src="assets/images/sp-hero-archway.jpg" alt="Monumental Exhibition Entrance Branding Archway">
+              </div>
+              <div class="sp-bento-row">
+                <div class="sp-bento-tile sp-tile-md">
+                  <img src="assets/images/gallery-hero-networking.jpg" alt="Branded VIP Executive Sponsorship Lounge">
+                </div>
+                <div class="sp-bento-tile sp-tile-md d-flex flex-column justify-content-center align-items-center text-center p-2" style="background: #5B21B6; color: #FFFFFF;">
+                  <strong class="font-heading fs-4 lh-1 mb-1">40+</strong>
+                  <small style="font-size: 0.7rem; opacity: 0.9;">Global Hubs</small>
+                </div>
+              </div>
+              <div class="sp-bento-tile sp-tile-wide">
+                <img src="assets/images/sponsorship-hero-stage.jpg" alt="International Trade Exhibition Main Stage and Sponsor Lounge">
+              </div>
+            </div>
+
+            <!-- Right Half of Bento Grid -->
+            <div class="sp-bento-col-right">
+              <div class="sp-bento-tile sp-tile-tall">
+                <img src="assets/images/exhibitor-pavilion-showcase.jpg" alt="Double-Deck Sponsored Exhibition Brand Pavilion">
+              </div>
+              <div class="sp-bento-row">
+                <div class="sp-bento-tile sp-tile-sm d-flex flex-column justify-content-center align-items-center text-center p-2" style="background: #1D4F91; color: #FFFFFF;">
+                  <strong class="font-heading fs-4 lh-1 mb-1">1.8M</strong>
+                  <small style="font-size: 0.7rem; opacity: 0.9;">Buyers</small>
+                </div>
+                <div class="sp-bento-tile sp-tile-sm">
+                  <img src="assets/images/gallery-hero-booth-floor.jpg" alt="Central Exhibition Concourse Signage and Booths">
+                </div>
+              </div>
+              <div class="sp-bento-tile sp-tile-md">
+                <img src="assets/images/gallery-hero-product-demo.jpg" alt="Sponsored Innovation Product Showcase Island">
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. WHY SPONSOR WITH EXPOSPHERE — Photo + Metrics + 3 Icon-Top Cards
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5 mb-5 reveal">
+        <div class="col-lg-4">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80" alt="Exhibition Sponsorship" class="w-100 rounded-4 shadow" style="height: 220px; object-fit: cover;">
+        </div>
+        <div class="col-lg-8">
+          <span class="eyebrow-label mb-2">02 / Why Sponsor</span>
+          <h2 class="section-title mb-3">Visibility Is Just <span class="heading-dual-accent">the Beginning.</span></h2>
+          <p class="text-secondary mb-4">We focus on building exhibition partnerships that are measurable, high-visibility, and aligned with your target industry.</p>
+          <div class="row g-3">
+            <div class="col-4"><div class="h3 font-heading fw-bold mb-0 expo-accent-text">40+</div><small class="text-muted">Global Hubs</small></div>
+            <div class="col-4"><div class="h3 font-heading fw-bold mb-0 expo-blue-accent">1.8M+</div><small class="text-muted">Decision-Makers</small></div>
+            <div class="col-4"><div class="h3 font-heading fw-bold mb-0 expo-accent-text">4.9/5</div><small class="text-muted">Partner Rating</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 pt-3 reveal">
+        <div class="col-md-4">
+          <div class="p-4 pt-5 rounded-4 text-center position-relative h-100 shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <span class="position-absolute top-0 start-50 translate-middle d-inline-flex align-items-center justify-content-center rounded-circle text-white shadow" style="width: 48px; height: 48px; background: #5B21B6;"><i class="bi bi-eye"></i></span>
+            <h5 class="font-heading fw-bold mb-2">Brand Visibility</h5>
+            <p class="small text-secondary mb-0">Showcase your identity across main stages, entrance archways, and event communication.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 pt-5 rounded-4 text-center position-relative h-100 shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <span class="position-absolute top-0 start-50 translate-middle d-inline-flex align-items-center justify-content-center rounded-circle text-white shadow" style="width: 48px; height: 48px; background: #5B21B6;"><i class="bi bi-bullseye"></i></span>
+            <h5 class="font-heading fw-bold mb-2">Targeted Reach</h5>
+            <p class="small text-secondary mb-0">Connect directly with institutional buyers from your exact industry vertical.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 pt-5 rounded-4 text-center position-relative h-100 shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <span class="position-absolute top-0 start-50 translate-middle d-inline-flex align-items-center justify-content-center rounded-circle text-white shadow" style="width: 48px; height: 48px; background: #5B21B6;"><i class="bi bi-diagram-3"></i></span>
+            <h5 class="font-heading fw-bold mb-2">Business Networking</h5>
+            <p class="small text-secondary mb-0">Host C-suite roundtables and private meetings in branded VIP lounges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       3. EXPLORE SPONSORSHIP OPPORTUNITIES — Interactive 8-Placement Explorer
+       ===================================================================== -->
+  <section id="sp-opportunities" class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2">03 / Placement Explorer</span>
+          <h2 class="section-title mb-0">Find the Right Place <span class="heading-dual-accent">for Your Brand.</span></h2>
+        </div>
+        <div class="col-lg-6 text-lg-end">
+          <p class="small text-secondary mb-3">Select any exhibition venue touchpoint to preview where your brand commands attention.</p>
+          <a href="#sp-enquiry" class="btn-expo-primary">Request Custom Deck <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-4">
+          <div class="d-grid gap-2 h-100">
+            <button type="button" class="sp-opp-btn active" data-sp-opp="stage"><span>01. Main Stage Sponsorship</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="hall"><span>02. Exhibition Hall Naming</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="entrance"><span>03. Entrance &amp; Welcome Branding</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="digital"><span>04. Digital Screen Network</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="lounge"><span>05. VIP Networking Lounge</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="reg"><span>06. Registration &amp; Badge Zone</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="pub"><span>07. Official Event Publication</span><i class="bi bi-chevron-right"></i></button>
+            <button type="button" class="sp-opp-btn" data-sp-opp="session"><span>08. Conference Track Host</span><i class="bi bi-chevron-right"></i></button>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div>
+              <div class="rounded-4 overflow-hidden mb-4" style="height: 330px;">
+                <img id="spOppImg" src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80" alt="Main Stage Sponsorship" class="w-100 h-100" style="object-fit: cover;">
+              </div>
+              <span class="badge rounded-pill mb-2" style="background: #EDE9FE; color: #5B21B6;" id="spOppWhere">Main Plenary Auditorium &amp; Keynote Stage</span>
+              <h3 class="font-heading fw-bold mb-2" id="spOppTitle">Main Stage Sponsorship</h3>
+              <p class="text-secondary mb-4" id="spOppDesc">Command the plenary auditorium with full stage backdrop branding, keynote title recognition, and opening remarks.</p>
+            </div>
+            <div class="d-flex flex-wrap gap-3 align-items-center justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+              <small class="text-muted"><i class="bi bi-shield-check me-1 expo-accent-text"></i>Category exclusivity available per exhibition</small>
+              <a href="#sp-enquiry" class="btn-expo-primary btn-sm py-2 px-4">Enquire About This Placement <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       4. VISUALISE YOUR BRAND PRESENCE (Interactive Venue Map)
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">04 / Venue Placement Map</span>
+        <h2 class="section-title mb-0">See Where Your Brand <span class="heading-dual-accent">Can Stand Out.</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-8">
+          <div class="sponsor-venue-wrap">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400&q=80" alt="Venue Sponsorship Map">
+            <button type="button" class="sponsor-marker active" data-map-loc="Main Stage" data-map-desc="Full plenary stage backdrop, digital podiums, and keynote title recognition." style="top: 35%; left: 50%;">01</button>
+            <button type="button" class="sponsor-marker" data-map-loc="Main Entrance" data-map-desc="Grand arrival archways and welcome totems greeting 100% of attendees." style="top: 68%; left: 20%;">02</button>
+            <button type="button" class="sponsor-marker" data-map-loc="Hall Banners" data-map-desc="High-visibility overhead hanging banners suspended above primary aisles." style="top: 28%; left: 28%;">03</button>
+            <button type="button" class="sponsor-marker" data-map-loc="Digital Displays" data-map-desc="Synchronized 4K LED walls and wayfinding screens across concourses." style="top: 32%; left: 74%;">04</button>
+            <button type="button" class="sponsor-marker" data-map-loc="Networking Lounge" data-map-desc="Branded executive suites for C-suite buyer meetings and hospitality." style="top: 68%; left: 76%;">05</button>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div>
+              <span class="eyebrow-label mb-2">Selected Location</span>
+              <h4 class="font-heading fw-bold mb-1" id="spMapTitle">Main Stage</h4>
+              <div class="small fw-bold mb-2 expo-accent-text" id="spMapReach">2,500+ Plenary Delegates / Session</div>
+              <p class="text-secondary mb-3" id="spMapDesc">Command the main plenary auditorium with full-width LED stage backdrop branding, digital podiums, and opening keynote title recognition in front of 2,500+ international delegates.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4" id="spMapHighlights">
+                <li><i class="bi bi-check2 me-1 expo-accent-text"></i>Full-width 4K LED plenary backdrop</li>
+                <li><i class="bi bi-check2 me-1 expo-accent-text"></i>Opening keynote introduction &amp; speaking slot</li>
+                <li><i class="bi bi-check2 me-1 expo-accent-text"></i>Reserved front-row VIP executive seating</li>
+                <li><i class="bi bi-check2 me-1 expo-accent-text"></i>Post-event highlight reel logo placement</li>
+              </ul>
+            </div>
+            <a href="#sp-enquiry" class="btn-expo-primary w-100">Request Placement Proposal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       5. SPONSORSHIP PACKAGES
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">05 / Partnership Tiers</span>
+        <h2 class="section-title mb-0">Choose Your Level of <span class="heading-dual-accent">Partnership.</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-4">
+          <div class="tier-card">
+            <div>
+              <span class="badge rounded-pill mb-2" style="background: #EDE9FE; color: #5B21B6;">ESSENTIAL EXPOSURE</span>
+              <h4 class="font-heading fw-bold mb-2">Silver Partner</h4>
+              <p class="small text-secondary mb-3">Selected branding placements and official sponsor recognition across event guides.</p>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i>Logo in digital &amp; print directory</li>
+                <li><i class="bi bi-check2"></i>Concourse digital screen rotation</li>
+                <li><i class="bi bi-check2"></i>2 Executive networking passes</li>
+              </ul>
+            </div>
+            <a href="#sp-enquiry" class="btn-expo-outline w-100">Request a Proposal</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="tier-card featured">
+            <div>
+              <span class="badge rounded-pill mb-2" style="background: #5B21B6; color: #FFFFFF;">PREMIUM VISIBILITY</span>
+              <h4 class="font-heading fw-bold mb-2">Platinum Partner</h4>
+              <p class="small text-secondary mb-3">Headline main-stage branding, prominent event recognition, and flagship placement.</p>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i>Main-stage keynote backdrop &amp; slot</li>
+                <li><i class="bi bi-check2"></i>Entrance archway co-branding</li>
+                <li><i class="bi bi-check2"></i>Dedicated VIP networking lounge</li>
+              </ul>
+            </div>
+            <a href="#sp-enquiry" class="btn-expo-primary w-100">Request a Proposal</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="tier-card">
+            <div>
+              <span class="badge rounded-pill mb-2" style="background: #EDE9FE; color: #5B21B6;">STRONG PRESENCE</span>
+              <h4 class="font-heading fw-bold mb-2">Gold Partner</h4>
+              <p class="small text-secondary mb-3">Exhibition hall branding, digital visibility, and conference session recognition.</p>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i>Hall overhead banner placement</li>
+                <li><i class="bi bi-check2"></i>Sponsored conference session</li>
+                <li><i class="bi bi-check2"></i>5 Executive networking passes</li>
+              </ul>
+            </div>
+            <a href="#sp-enquiry" class="btn-expo-outline w-100">Request a Proposal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       6. AUDIENCE DEMOGRAPHICS & INSTITUTIONAL REACH
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-center reveal">
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2">06 / Audience Demographics</span>
+          <h2 class="section-title mb-3">Connect Directly With <span class="heading-dual-accent">Decision-Makers.</span></h2>
+          <p class="text-secondary mb-4">ExpoSphere attracts institutional procurement leaders, enterprise CTOs, and government trade delegations with direct purchasing authority.</p>
+
+          <div class="d-grid gap-3">
+            <div>
+              <div class="d-flex justify-content-between small fw-bold mb-1"><span>C-Suite, Founders &amp; Managing Directors</span><span class="expo-accent-text">42%</span></div>
+              <div class="progress rounded-pill" style="height: 8px; background: var(--bg-surface-alt);"><div class="progress-bar rounded-pill" style="width: 42%; background: #5B21B6;"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between small fw-bold mb-1"><span>VP Engineering, Innovation &amp; Product Heads</span><span class="expo-blue-accent">34%</span></div>
+              <div class="progress rounded-pill" style="height: 8px; background: var(--bg-surface-alt);"><div class="progress-bar rounded-pill" style="width: 34%; background: #1D4F91;"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between small fw-bold mb-1"><span>Institutional Buyers, Distributors &amp; Investors</span><span class="expo-accent-text">24%</span></div>
+              <div class="progress rounded-pill" style="height: 8px; background: var(--bg-surface-alt);"><div class="progress-bar rounded-pill" style="width: 24%; background: #5B21B6;"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="rounded-4 overflow-hidden shadow" style="height: 360px;">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80" alt="Executive Exhibition Decision Makers" class="w-100 h-100" style="object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       7. BRAND ACTIVATIONS & EXPERIENCE SHOWCASE
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">07 / Brand Activations</span>
+        <h2 class="section-title mb-0">Signature Ways Sponsors <span class="heading-dual-accent">Lead the Conversation.</span></h2>
+      </div>
+      <div class="expo-ribbon-wrapper reveal">
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="expo-showcase-card compact h-100" style="border-color: #5B21B6;">
+              <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=600&q=80" alt="Plenary Title Keynote" style="height: 165px;">
+              <div class="pt-3"><span class="zone-badge" style="background: #5B21B6; color: #FFFFFF;">THOUGHT LEADERSHIP</span><h6 class="font-heading fw-bold mt-2">Plenary Title Keynotes</h6><p class="small text-secondary mb-0">Deliver opening remarks directly before global media and industry executives.</p></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="expo-showcase-card compact h-100" style="border-color: #1D4F91;">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Live Innovation Zone" style="height: 165px;">
+              <div class="pt-3"><span class="zone-badge" style="background: #1D4F91; color: #FFFFFF;">PRODUCT DEMO</span><h6 class="font-heading fw-bold mt-2">Sponsored Demo Arenas</h6><p class="small text-secondary mb-0">Power dedicated live demonstration pods along primary hall concourses.</p></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="expo-showcase-card compact h-100" style="border-color: #5B21B6;">
+              <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=600&q=80" alt="Executive B2B Lounge" style="height: 165px;">
+              <div class="pt-3"><span class="zone-badge" style="background: #5B21B6; color: #FFFFFF;">HOSPITALITY</span><h6 class="font-heading fw-bold mt-2">Private Buyer Lounges</h6><p class="small text-secondary mb-0">Curate invitation-only deal rooms with branded barista &amp; concierge hospitality.</p></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="expo-showcase-card compact h-100" style="border-color: #1D4F91;">
+              <img src="https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&fit=crop&w=600&q=80" alt="Digital Takeover" style="height: 165px;">
+              <div class="pt-3"><span class="zone-badge" style="background: #1D4F91; color: #FFFFFF;">DIGITAL NETWORK</span><h6 class="font-heading fw-bold mt-2">4K Concourse Takeover</h6><p class="small text-secondary mb-0">Synchronize brand motion campaigns across all entrance totems and LED arches.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       8. SPONSOR DELIVERABLES — Split Editorial Showcase (Homepage Pattern)
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-stretch reveal">
+        <div class="col-lg-5">
+          <div class="p-4 p-md-5 rounded-4 h-100 d-flex flex-column justify-content-between text-white" style="background: linear-gradient(155deg, #5B21B6 0%, #0B2344 100%); box-shadow: var(--shadow-lg);">
+            <div>
+              <span class="eyebrow-label mb-2" style="color: #C4B5FD;">08 / Sponsor Deliverables</span>
+              <h2 class="section-title text-white mb-3">A Partnership with <span style="color: #C4B5FD;">Clear Opportunities.</span></h2>
+              <p class="small text-white-50 mb-4">Every sponsorship tier combines multi-channel venue exposure with verified buyer introductions and concrete lead analytics.</p>
+              <div class="rounded-4 overflow-hidden mb-4 border border-light border-opacity-25" style="height: 205px;">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Partnership Strategy Meeting" class="w-100 h-100" style="object-fit: cover;">
+              </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: rgba(255,255,255,0.18) !important;">
+              <div><strong class="d-block font-heading fs-5">100% Tracked</strong><small class="text-white-50">QR &amp; Badge Analytics</small></div>
+              <a href="#sp-enquiry" class="btn-expo-primary btn-sm py-2 px-3">Request Kit <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 d-flex flex-column justify-content-center">
+          <div class="why-exhibit-row active" style="cursor: default;">
+            <div class="d-flex align-items-start gap-3">
+              <span class="why-exhibit-num">01</span>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h4 class="font-heading fw-bold mb-0 why-exhibit-title">Omnichannel Venue Brand Exposure</h4>
+                  <i class="bi bi-megaphone fs-5 expo-accent-text"></i>
+                </div>
+                <p class="small text-secondary mb-0">Prominent logo integration across arrival archways, overhead concourse trusses, digital show apps, and keynote LED backdrops.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-exhibit-row" style="cursor: default;">
+            <div class="d-flex align-items-start gap-3">
+              <span class="why-exhibit-num">02</span>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h4 class="font-heading fw-bold mb-0">Live Event &amp; Stage Engagement</h4>
+                  <i class="bi bi-broadcast fs-5 expo-blue-accent"></i>
+                </div>
+                <p class="small text-secondary mb-0">Host executive panels, power dedicated live demonstration theatres, and introduce main-stage plenary speakers.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-exhibit-row" style="cursor: default;">
+            <div class="d-flex align-items-start gap-3">
+              <span class="why-exhibit-num">03</span>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h4 class="font-heading fw-bold mb-0">Curated B2B Business Introductions</h4>
+                  <i class="bi bi-people fs-5 expo-accent-text"></i>
+                </div>
+                <p class="small text-secondary mb-0">Pre-scheduled 1-on-1 procurement briefings inside VIP hospitality suites with institutional buyers and global trade delegations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-exhibit-row" style="cursor: default;">
+            <div class="d-flex align-items-start gap-3">
+              <span class="why-exhibit-num">04</span>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h4 class="font-heading fw-bold mb-0">Official Partner Recognition &amp; Metrics</h4>
+                  <i class="bi bi-graph-up-arrow fs-5 expo-blue-accent"></i>
+                </div>
+                <p class="small text-secondary mb-0">Featured placement in the official show catalogue plus post-event badge scan exports and impression reports within 48 hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       9. HOW SPONSORSHIP WORKS — Connected Horizontal Journey Timeline
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">09 / How Sponsorship Works</span>
+        <h2 class="section-title mb-2">From First Conversation to <span class="heading-dual-accent">Event Presence.</span></h2>
+        <p class="text-secondary mx-auto mb-0" style="max-width: 58ch;">Our structured sponsorship onboarding ensures custom venue placements, artwork approvals, and VIP concierge setup happen effortlessly.</p>
+      </div>
+
+      <div class="journey-timeline-wrap reveal">
+        <div class="row g-4 text-start align-items-stretch">
+          <div class="col-md-6 col-lg-3 journey-step">
+            <div class="journey-step-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="journey-node">01</div>
+                  <span class="badge rounded-pill px-3 py-2" style="background: #5B21B6; color: #FFFFFF;">DAY 01</span>
+                </div>
+                <h5 class="font-heading fw-bold mb-2">Explore Placements</h5>
+                <p class="small text-secondary mb-0">Select main stage, digital screen, concourse banner, or VIP lounge placements across target cities.</p>
+              </div>
+              <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center small fw-semibold expo-accent-text" style="border-color: var(--border-subtle) !important;">
+                <span>Placement Audit</span><i class="bi bi-map"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 journey-step">
+            <div class="journey-step-card blue-accent d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="journey-node" style="border-color: #1D4F91;">02</div>
+                  <span class="badge rounded-pill px-3 py-2" style="background: #1D4F91; color: #FFFFFF;">WITHIN 24H</span>
+                </div>
+                <h5 class="font-heading fw-bold mb-2">Custom Proposal</h5>
+                <p class="small text-secondary mb-0">Our partnership strategists align target buyer verticals and issue a tailored deliverables deck.</p>
+              </div>
+              <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center small fw-semibold expo-blue-accent" style="border-color: var(--border-subtle) !important;">
+                <span>Strategy Deck</span><i class="bi bi-file-earmark-richtext"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 journey-step">
+            <div class="journey-step-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="journey-node">03</div>
+                  <span class="badge rounded-pill px-3 py-2" style="background: #5B21B6; color: #FFFFFF;">21 DAYS PRIOR</span>
+                </div>
+                <h5 class="font-heading fw-bold mb-2">Creative Production</h5>
+                <p class="small text-secondary mb-0">Submit LED motion loops and architectural fascia artwork for complimentary pre-flight checks.</p>
+              </div>
+              <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center small fw-semibold expo-accent-text" style="border-color: var(--border-subtle) !important;">
+                <span>Artwork Preflight</span><i class="bi bi-layers"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 journey-step">
+            <div class="journey-step-card blue-accent d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="journey-node" style="border-color: #1D4F91;">04</div>
+                  <span class="badge rounded-pill px-3 py-2" style="background: #1D4F91; color: #FFFFFF;">SHOW WEEK</span>
+                </div>
+                <h5 class="font-heading fw-bold mb-2">Launch &amp; Measure</h5>
+                <p class="small text-secondary mb-0">Command opening day keynotes, host VIP buyer roundtables, and receive full post-event attribution.</p>
+              </div>
+              <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center small fw-semibold expo-blue-accent" style="border-color: var(--border-subtle) !important;">
+                <span>ROI Attribution</span><i class="bi bi-graph-up-arrow"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       10. SPONSORSHIP FAQs
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container" style="max-width: 860px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">10 / Partnership FAQs</span>
+        <h2 class="section-title mb-0">Answers for Global <span class="heading-dual-accent">Brand Partners.</span></h2>
+      </div>
+      <div class="accordion reveal" id="spFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#spFaq1">Can we bundle sponsorships across multiple international exhibitions?</button></h2>
+          <div id="spFaq1" class="accordion-collapse collapse show" data-bs-parent="#spFaqAccordion"><div class="accordion-body">Yes. Annual multi-city partner agreements can cover Frankfurt, Singapore, Dubai, and Chicago under unified creative production and preferential tier allocations.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#spFaq2">Are post-event lead capture and engagement metrics included?</button></h2>
+          <div id="spFaq2" class="accordion-collapse collapse" data-bs-parent="#spFaqAccordion"><div class="accordion-body">Platinum, Gold, and Lounge sponsors receive badge-scan lead exports, session attendance analytics, and QR interaction reports within 48 hours of closing.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#spFaq3">When should branding artwork and technical deliverables be submitted?</button></h2>
+          <div id="spFaq3" class="accordion-collapse collapse" data-bs-parent="#spFaqAccordion"><div class="accordion-body">Architectural signage and LED motion specifications are due 21 days before move-in. Our production studio verifies color profiles and rigging tolerances for you.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       11. SPONSORSHIP ENQUIRY FORM
+       ===================================================================== -->
+  <section id="sp-enquiry" class="events-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-center reveal">
+        <div class="col-lg-5">
+          <span class="eyebrow-label mb-2">11 / Sponsorship Enquiry</span>
+          <h2 class="section-title mb-3">Let's Create a <span class="heading-dual-accent">Partnership.</span></h2>
+          <p class="text-secondary mb-4">Share your organization's goals and preferred exhibition placement. Our sponsorship team will prepare a tailored proposal.</p>
+          <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=700&q=80" alt="Partnership Discussion" class="w-100 rounded-4 shadow" style="height: 240px; object-fit: cover;">
+        </div>
+        <div class="col-lg-7">
+          <form id="sponsorshipEnquiryForm" class="p-4 rounded-4 shadow-sm needs-validation" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label small fw-bold">Full Name *</label><input type="text" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Company / Organization *</label><input type="text" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Work Email *</label><input type="email" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Contact Number *</label><input type="tel" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Interested Exhibition</label><select class="form-select"><option>Global Tech Expo 2027</option><option>International Manufacturing Summit</option><option>MedTech Innovation Fair</option></select></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Sponsorship Package</label><select class="form-select"><option>Platinum Partner</option><option>Gold Partner</option><option>Silver Partner</option><option>Custom Placement</option></select></div>
+              <div class="col-12"><label class="form-label small fw-bold">Additional Requirements</label><textarea class="form-control" rows="3" placeholder="Tell us about your target audience or preferred branding placement..."></textarea></div>
+              <div class="col-12"><button type="submit" class="btn-expo-primary w-100">Submit Sponsorship Enquiry <i class="bi bi-arrow-right"></i></button></div>
+            </div>
+          </form>
+          <div id="spFormSuccess" class="p-5 rounded-4 text-center d-none" style="background: var(--bg-surface); border: 2px solid #5B21B6;">
+            <i class="bi bi-check-circle-fill fs-1 mb-3 d-block expo-accent-text"></i>
+            <h4 class="font-heading fw-bold">Demo Enquiry Submitted</h4>
+            <p class="text-secondary mb-0">Thank you for your interest. In a live deployment, our sponsorship team would respond within 24 hours with a tailored proposal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       12. FINAL CTA
+       ===================================================================== -->
+  <section class="cta-final-section">
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+      <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+      <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-primary"/>
+    </svg>
+    </div>
+    <div class="cta-final-bg"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="Exhibition Venue"></div>
+    <div class="cta-final-overlay"></div>
+    <div class="container cta-final-content reveal">
+      <span class="eyebrow-label mb-3">12 / Partner With Us</span>
+      <h2 class="section-title text-white mb-3">Your Brand Deserves <span style="color: #C4B5FD;">a Bigger Stage.</span></h2>
+      <p class="text-white-50 mb-5">Create meaningful exhibition partnerships and connect with global industry decision-makers.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#sp-enquiry" class="btn-expo-primary">Become a Sponsor</a>
+        <a href="events.html" class="btn-expo-primary">Explore Upcoming Events</a>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sponsorship.js"></script>
+</body>
+</html>

@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exhibitor Registration — ExpoSphere International Exhibition Platform</title>
+  <meta name="description" content="Apply to exhibit at upcoming international trade fairs, choose between Standard, Premium, and Island booths, and showcase your brand on ExpoSphere.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item active" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="#registration-section" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="#registration-section" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       1. HERO — Editorial Typography + Animated Pavilion Showcase Stage
+       ===================================================================== -->
+  <header class="position-relative overflow-hidden" style="background: linear-gradient(180deg, #0B2344 0%, #10264B 100%); color: #FFFFFF; padding-top: 7.5rem; padding-bottom: 4rem;">
+    <div style="position: absolute; inset: 0; background: radial-gradient(circle at 20% 25%, rgba(91, 33, 182, 0.24), transparent 55%); pointer-events: none;"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row align-items-end g-4 mb-5">
+        <div class="col-lg-8">
+          <div class="hero-eyebrow text-start justify-content-start mb-3">International Exhibitor Applications • 2027 Season</div>
+          <h1 class="display-3 font-heading fw-bold text-white mb-0" style="line-height: 1.06;">
+            Put Your Brand at the Centre of <span style="color: #C4B5FD;">Opportunity.</span>
+          </h1>
+        </div>
+        <div class="col-lg-4">
+          <p class="text-white-50 mb-4" style="font-size: 1rem;">
+            Secure custom exhibition pavilions across 7 open global trade fairs—built for high-intent B2B launches, live demos, and buyer partnerships.
+          </p>
+          <div class="hero-ctas justify-content-start">
+            <a href="#registration-section" class="btn-expo-primary">Become an Exhibitor <i class="bi bi-arrow-right"></i></a>
+            <a href="#booth-selection" class="btn-expo-outline">Booth Formats</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Architectural Showcase Stage (Separated From Static Background) -->
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-8 team-wave-card">
+          <div class="rounded-4 overflow-hidden shadow-lg position-relative h-100 border border-light border-opacity-25" style="min-height: 390px;">
+            <img src="assets/images/exhibitor-pavilion-showcase.jpg" alt="Custom Architectural Trade Fair Pavilion and Interactive Product Island" class="w-100 h-100" style="object-fit: cover; animation: skybridgeWalk 18s ease-in-out infinite alternate;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,35,68,0) 60%, rgba(11,35,68,0.88) 100%); pointer-events: none;"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 d-flex flex-wrap justify-content-between align-items-end gap-2">
+              <div>
+                <span class="badge rounded-pill mb-1" style="background: #5B21B6; color: #FFFFFF;">DAYLIGHT ATRIUM PAVILIONS</span>
+                <div class="font-heading fw-bold text-white fs-5">Custom Double-Deck &amp; Open Island Architecture</div>
+              </div>
+              <small class="text-white-50"><i class="bi bi-geo-alt me-1"></i>Frankfurt • Singapore • Dubai • Chicago</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 d-flex flex-column gap-4">
+          <div class="rounded-4 overflow-hidden shadow position-relative flex-grow-1 border border-light border-opacity-25 team-wave-card" style="min-height: 185px;">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80" alt="Executive B2B Negotiations Inside Exhibitor Pavilion" class="w-100 h-100" style="object-fit: cover;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,35,68,0.08) 40%, rgba(11,35,68,0.90) 100%); pointer-events: none;"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-3">
+              <small class="fw-bold d-block" style="color: #C4B5FD;">1.8M+ ANNUAL BUYERS</small>
+              <strong class="font-heading text-white">Pre-Scheduled Buyer Roundtables</strong>
+            </div>
+          </div>
+          <div class="p-4 rounded-4 d-flex justify-content-between align-items-center" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(196, 181, 253, 0.25);">
+            <div>
+              <div class="h3 font-heading fw-bold text-white mb-0">2027 Season</div>
+              <small class="text-white-50">7 Open Trade Fairs • Instant Booth Lock</small>
+            </div>
+            <a href="#registration-section" class="expo-arrow-btn flex-shrink-0" aria-label="Scroll to Registration"><i class="bi bi-arrow-down"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. WHY EXHIBIT — Asymmetric Editorial Composition (No Repeated Cards)
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-start reveal">
+        <div class="col-lg-5">
+          <span class="eyebrow-label mb-2">02 / Why Exhibit</span>
+          <h2 class="section-title mb-3">A Stage Built for <span class="heading-dual-accent">Commercial Momentum.</span></h2>
+          <p class="text-secondary mb-4">
+            Exhibiting with ExpoSphere places your brand directly inside curated B2B procurement corridors—combining architectural presence with high-intent buyer introductions.
+          </p>
+          <div class="rounded-4 overflow-hidden shadow position-relative" style="height: 390px;">
+            <img id="whyExhibitImg" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="Brand Visibility on Exhibition Floor" class="w-100 h-100" style="object-fit: cover; transition: opacity 0.3s ease;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,35,68,0) 48%, rgba(11,35,68,0.92) 100%); pointer-events: none;"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 text-white">
+              <small class="text-uppercase fw-bold d-block mb-1" style="color: #C4B5FD; letter-spacing: 0.08em;" id="whyExhibitEyebrow">01 • Brand Visibility</small>
+              <h5 class="font-heading fw-bold mb-1" id="whyExhibitCaptionTitle">Command Primary Exhibition Concourses</h5>
+              <p class="small text-white-50 mb-0" id="whyExhibitCaptionMeta">Capture sustained foot traffic across illuminated central aisles and digital event guides.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="why-exhibit-list" id="whyExhibitList">
+            <div class="why-exhibit-row active"
+              data-eyebrow="01 • Brand Visibility"
+              data-title="Command Primary Exhibition Concourses"
+              data-meta="Capture sustained foot traffic across illuminated central aisles and digital event guides."
+              data-img="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">01</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Brand Visibility</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Establish international market authority alongside category leaders in flagship halls engineered for clear sightlines and architectural impact.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="02 • Business Networking"
+              data-title="Direct Access to Pre-Qualified Buyers"
+              data-meta="Host private procurement roundtables inside dedicated exhibitor lounge suites."
+              data-img="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">02</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Business Networking</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Connect face-to-face with institutional buyers, regional distributors, and enterprise CTOs through structured B2B matchmaking sessions.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="03 • Product Showcase"
+              data-title="Demonstrate Solutions Live on the Floor"
+              data-meta="Run hands-on hardware, industrial machinery, and software demonstrations with dedicated fiber and power."
+              data-img="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">03</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Product Showcase</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Turn technical specifications into live tactile proof—giving decision-makers immediate experience with your flagship launches.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="04 • Industry Exposure"
+              data-title="Global Media &amp; Press Recognition"
+              data-meta="Reach accredited international trade journalists, keynote analysts, and cross-border delegations."
+              data-img="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">04</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Industry Exposure</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Amplify new market entries via official directory features, keynote briefings, and curated trade delegations from 65+ countries.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       3. BOOTH SELECTION — Interactive Architectural Booth Formats
+       ===================================================================== -->
+  <section id="booth-selection" class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">03 / Booth Formats</span>
+          <h2 class="section-title mb-0">Choose Your Exhibition <span class="heading-dual-accent">Footprint.</span></h2>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <p class="small text-secondary mb-0">Select a booth architecture below to pre-configure Step 2 of your exhibitor application.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 reveal" id="boothSelectionGrid">
+        <!-- Standard Booth -->
+        <div class="col-lg-4">
+          <div class="booth-option-card" data-booth-option="Standard" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="125" viewBox="0 0 210 125" fill="none">
+                  <rect x="25" y="16" width="160" height="74" rx="6" fill="#142C52" stroke="#C4B5FD" stroke-width="2"/>
+                  <line x1="25" y1="16" x2="185" y2="16" stroke="#FFFFFF" stroke-width="4"/>
+                  <line x1="25" y1="16" x2="25" y2="90" stroke="#FFFFFF" stroke-width="4"/>
+                  <line x1="185" y1="16" x2="185" y2="90" stroke="#FFFFFF" stroke-width="4"/>
+                  <rect x="65" y="54" width="80" height="22" rx="4" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.2"/>
+                  <circle cx="50" cy="40" r="8" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <circle cx="160" cy="40" r="8" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <text x="105" y="114" text-anchor="middle" fill="#C4B5FD" font-size="10" font-weight="700" letter-spacing="2">SINGLE AISLE FRONTAGE</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: #10264B; color: #FFFFFF;">3m × 3m • 9 sqm</span>
+                <span class="booth-selected-badge badge rounded-pill d-none" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Standard Booth</h4>
+              <p class="small text-secondary mb-3">Turnkey modular shell scheme engineered for agile startups, regional product launches, and focused buyer demos.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>1 open aisle frontage &amp; fascia signage</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>1kW power socket &amp; venue Wi-Fi</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>1 reception counter &amp; 2 exhibitor passes</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-outline w-100 booth-select-trigger">Select Standard Booth</button>
+          </div>
+        </div>
+
+        <!-- Premium Booth -->
+        <div class="col-lg-4">
+          <div class="booth-option-card selected" data-booth-option="Premium" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="125" viewBox="0 0 210 125" fill="none">
+                  <rect x="20" y="14" width="170" height="78" rx="6" fill="#142C52" stroke="#C4B5FD" stroke-width="2"/>
+                  <line x1="20" y1="14" x2="190" y2="14" stroke="#FFFFFF" stroke-width="4"/>
+                  <line x1="20" y1="14" x2="20" y2="92" stroke="#FFFFFF" stroke-width="4"/>
+                  <rect x="34" y="28" width="52" height="30" rx="4" fill="#1D4F91" stroke="#C4B5FD"/>
+                  <rect x="104" y="54" width="72" height="24" rx="4" fill="#5B21B6" stroke="#FFFFFF" stroke-width="1.2"/>
+                  <circle cx="136" cy="36" r="10" fill="rgba(198,255,0,0.22)" stroke="#C6FF00"/>
+                  <circle cx="164" cy="36" r="10" fill="rgba(198,255,0,0.22)" stroke="#C6FF00"/>
+                  <text x="105" y="114" text-anchor="middle" fill="#C6FF00" font-size="10" font-weight="700" letter-spacing="2">DUAL-AISLE CORNER ACCESS</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: #EDE9FE; color: #5B21B6;">6m × 4m • 24 sqm</span>
+                <span class="booth-selected-badge badge rounded-pill" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Premium Booth</h4>
+              <p class="small text-secondary mb-3">Prime corner or peninsula configuration with dual-aisle visibility, semi-private meeting area, and display wall allowance.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>2 open aisles along primary concourses</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>3kW three-phase power &amp; hardline Ethernet</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Dedicated B2B lounge pod &amp; 6 exhibitor passes</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-primary w-100 booth-select-trigger">Selected: Premium Booth</button>
+          </div>
+        </div>
+
+        <!-- Island Booth -->
+        <div class="col-lg-4">
+          <div class="booth-option-card" data-booth-option="Island" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="125" viewBox="0 0 210 125" fill="none">
+                  <rect x="22" y="14" width="166" height="78" rx="10" fill="#142C52" stroke="#C4B5FD" stroke-width="2" stroke-dasharray="5 3"/>
+                  <rect x="75" y="34" width="60" height="38" rx="6" fill="#5B21B6" stroke="#FFFFFF" stroke-width="1.6"/>
+                  <circle cx="48" cy="34" r="9" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <circle cx="162" cy="34" r="9" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <circle cx="48" cy="72" r="9" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <circle cx="162" cy="72" r="9" fill="rgba(196,181,253,0.3)" stroke="#C4B5FD"/>
+                  <text x="105" y="114" text-anchor="middle" fill="#C4B5FD" font-size="10" font-weight="700" letter-spacing="2">360° OPEN FLAGSHIP ISLAND</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: linear-gradient(90deg, #5B21B6 0%, #10264B 100%); color: #FFFFFF;">8m × 8m • 64 sqm</span>
+                <span class="booth-selected-badge badge rounded-pill d-none" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Island Booth</h4>
+              <p class="small text-secondary mb-3">360-degree flagship enterprise pavilion permitting overhead suspended truss signage, double-deck builds, and stage zones.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>4 open sides + 6.0m suspended rigging rig</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>10kW three-phase power &amp; dual 1Gbps fiber</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>15 Exhibitor passes &amp; VIP concierge priority</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-outline w-100 booth-select-trigger">Select Island Booth</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       4. REGISTRATION — 4-Step Exhibitor Application Wizard
+       ===================================================================== -->
+  <section id="registration-section" class="discover-section section-pad">
+    <div class="container" style="max-width: 980px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">04 / Exhibitor Application</span>
+        <h2 class="section-title mb-2">Register Your Brand to <span class="heading-dual-accent">Exhibit.</span></h2>
+        <p class="text-secondary mb-0">Complete the four-step application below. All required fields are validated before advancing.</p>
+      </div>
+
+      <!-- Progress Bar & Stepper Pills -->
+      <div class="mb-4 reveal" id="regProgressWrapper">
+        <div class="d-flex justify-content-between small fw-bold mb-2">
+          <span style="color: #5B21B6;" id="regStepLabel">Step 01 of 04 — Company Information</span>
+          <span class="text-muted" id="regProgressPct">25% Complete</span>
+        </div>
+        <div class="progress rounded-pill mb-3" style="height: 8px; background: var(--bg-surface-alt);">
+          <div id="regProgressBar" class="progress-bar rounded-pill" style="width: 25%; background: #5B21B6; transition: width 0.35s ease;"></div>
+        </div>
+        <div class="reg-stepper-bar">
+          <div class="reg-step-pill active" data-step-indicator="1">
+            <small class="d-block opacity-75 fw-bold">STEP 01</small>
+            <strong class="small">Company Info</strong>
+          </div>
+          <div class="reg-step-pill" data-step-indicator="2">
+            <small class="d-block opacity-75 fw-bold">STEP 02</small>
+            <strong class="small">Exhibition Details</strong>
+          </div>
+          <div class="reg-step-pill" data-step-indicator="3">
+            <small class="d-block opacity-75 fw-bold">STEP 03</small>
+            <strong class="small">Representative</strong>
+          </div>
+          <div class="reg-step-pill" data-step-indicator="4">
+            <small class="d-block opacity-75 fw-bold">STEP 04</small>
+            <strong class="small">Review &amp; Submit</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multi-Step Form -->
+      <form id="exhibitorRegForm" class="p-4 p-md-5 rounded-4 shadow-sm reveal" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);" novalidate>
+
+        <!-- STEP 1: COMPANY INFORMATION -->
+        <div class="reg-step-pane" data-step-pane="1">
+          <h4 class="font-heading fw-bold mb-1">Company Information</h4>
+          <p class="small text-secondary mb-4">Tell us about your organization and industry positioning.</p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="regCompanyName" class="form-label small fw-bold">Company / Organization Name *</label>
+              <input type="text" id="regCompanyName" class="form-control" placeholder="e.g. Aether Robotics GmbH" required>
+              <div class="invalid-feedback">Please enter your company or organization name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regIndustry" class="form-label small fw-bold">Primary Industry Sector *</label>
+              <select id="regIndustry" class="form-select" required>
+                <option value="">Choose industry...</option>
+                <option value="Technology &amp; AI">Technology &amp; AI</option>
+                <option value="Manufacturing &amp; Engineering">Manufacturing &amp; Engineering</option>
+                <option value="Healthcare &amp; MedTech">Healthcare &amp; MedTech</option>
+                <option value="Automotive &amp; Mobility">Automotive &amp; Mobility</option>
+                <option value="Energy &amp; Sustainability">Energy &amp; Sustainability</option>
+                <option value="Agriculture &amp; Food Tech">Agriculture &amp; Food Tech</option>
+                <option value="Education &amp; Research">Education &amp; Research</option>
+              </select>
+              <div class="invalid-feedback">Please select your primary industry sector.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regCountry" class="form-label small fw-bold">Headquarters Country / Region *</label>
+              <input type="text" id="regCountry" class="form-control" placeholder="e.g. Germany" required>
+              <div class="invalid-feedback">Please specify your country or region.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regWebsite" class="form-label small fw-bold">Company Website</label>
+              <input type="url" id="regWebsite" class="form-control" placeholder="https://example.com">
+              <div class="invalid-feedback">Please enter a valid URL starting with http:// or https://</div>
+            </div>
+            <div class="col-12">
+              <label for="regCompanyDesc" class="form-label small fw-bold">Products &amp; Solutions You Plan to Showcase *</label>
+              <textarea id="regCompanyDesc" class="form-control" rows="3" placeholder="Briefly describe your exhibition showcase, hardware demos, or flagship solutions..." required></textarea>
+              <div class="invalid-feedback">Please provide a brief description of your showcase.</div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-end mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-primary px-4" data-next-step="2">Continue to Exhibition Details <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 2: EXHIBITION DETAILS -->
+        <div class="reg-step-pane d-none" data-step-pane="2">
+          <h4 class="font-heading fw-bold mb-1">Exhibition Details</h4>
+          <p class="small text-secondary mb-4">Select your target trade fair and confirm your preferred booth footprint.</p>
+          <div class="row g-3">
+            <div class="col-md-7">
+              <label for="regExhibitionSelect" class="form-label small fw-bold">Target International Exhibition *</label>
+              <select id="regExhibitionSelect" class="form-select" required></select>
+              <div class="invalid-feedback">Please choose an available exhibition.</div>
+            </div>
+            <div class="col-md-5">
+              <label for="regBoothTypeSelect" class="form-label small fw-bold">Booth Format *</label>
+              <select id="regBoothTypeSelect" class="form-select" required>
+                <option value="Standard">Standard Booth (3m × 3m • 9 sqm)</option>
+                <option value="Premium" selected>Premium Booth (6m × 4m • 24 sqm)</option>
+                <option value="Island">Island Booth (8m × 8m • 64 sqm)</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <div class="p-3 rounded-3 d-flex flex-wrap justify-content-between align-items-center gap-2 small" id="regEventSummary" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="regBoothIdInput" class="form-label small fw-bold">Preferred Floor Plan Booth ID <span class="text-muted fw-normal">(Optional)</span></label>
+              <input type="text" id="regBoothIdInput" class="form-control" placeholder="e.g. A-101, B-201">
+            </div>
+            <div class="col-md-6">
+              <label for="regObjective" class="form-label small fw-bold">Primary Exhibition Objective *</label>
+              <select id="regObjective" class="form-select" required>
+                <option value="">Select objective...</option>
+                <option value="Product Launch &amp; Live Demos">Product Launch &amp; Live Demos</option>
+                <option value="Enterprise Lead Generation">Enterprise Lead Generation</option>
+                <option value="Distributor &amp; Partner Expansion">Distributor &amp; Partner Expansion</option>
+                <option value="Brand Positioning &amp; Press">Brand Positioning &amp; Press</option>
+              </select>
+              <div class="invalid-feedback">Please select your primary objective.</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label small fw-bold d-block">Technical Utility Needs</label>
+              <div class="d-flex flex-wrap gap-3">
+                <div class="form-check">
+                  <input class="form-check-input reg-utility-chk" type="checkbox" value="3-Phase High Power" id="utilPower">
+                  <label class="form-check-label small" for="utilPower">3-Phase Power Supply</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input reg-utility-chk" type="checkbox" value="Dedicated 1Gbps Fiber" id="utilFiber">
+                  <label class="form-check-label small" for="utilFiber">Dedicated 1Gbps Fiber</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input reg-utility-chk" type="checkbox" value="Overhead Truss Rigging" id="utilRigging">
+                  <label class="form-check-label small" for="utilRigging">Overhead Truss Rigging</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-outline px-4" data-prev-step="1"><i class="bi bi-arrow-left me-1"></i> Previous</button>
+            <button type="button" class="btn-expo-primary px-4" data-next-step="3">Continue to Representative <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 3: REPRESENTATIVE DETAILS -->
+        <div class="reg-step-pane d-none" data-step-pane="3">
+          <h4 class="font-heading fw-bold mb-1">Representative Details</h4>
+          <p class="small text-secondary mb-4">Designate the primary point of contact for floor-plan coordination and credentials.</p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="regRepName" class="form-label small fw-bold">Full Name *</label>
+              <input type="text" id="regRepName" class="form-control" placeholder="e.g. Elena Rostova" required>
+              <div class="invalid-feedback">Please enter the representative's full name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regRepRole" class="form-label small fw-bold">Job Title / Designation *</label>
+              <input type="text" id="regRepRole" class="form-control" placeholder="e.g. VP Global Events &amp; Marketing" required>
+              <div class="invalid-feedback">Please enter a job title or designation.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regRepEmail" class="form-label small fw-bold">Official Work Email *</label>
+              <input type="email" id="regRepEmail" class="form-control" placeholder="name@company.com" required>
+              <div class="invalid-feedback">Please provide a valid work email address.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regRepPhone" class="form-label small fw-bold">Direct Phone / Mobile *</label>
+              <input type="tel" id="regRepPhone" class="form-control" placeholder="+49 69 5550 1480" required>
+              <div class="invalid-feedback">Please enter a valid contact phone number (at least 7 digits).</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check mt-2">
+                <input class="form-check-input" type="checkbox" id="regTermsCheck" required>
+                <label class="form-check-label small text-secondary" for="regTermsCheck">
+                  I confirm that our company information is accurate and agree to the ExpoSphere Exhibitor Participation Guidelines. *
+                </label>
+                <div class="invalid-feedback">You must agree before reviewing and submitting your application.</div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-outline px-4" data-prev-step="2"><i class="bi bi-arrow-left me-1"></i> Previous</button>
+            <button type="button" class="btn-expo-primary px-4" data-next-step="4">Review Application <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 4: REVIEW & SUBMIT -->
+        <div class="reg-step-pane d-none" data-step-pane="4">
+          <h4 class="font-heading fw-bold mb-1">Review &amp; Submit Application</h4>
+          <p class="small text-secondary mb-4">Verify every detail below before submitting. You can jump back to any step without losing your entries.</p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 h-100" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <small class="fw-bold text-uppercase" style="color: #5B21B6;">01 • Company</small>
+                  <button type="button" class="btn btn-sm p-0 fw-bold text-decoration-underline" style="color: #5B21B6; background: none; border: 0;" data-jump-step="1">Edit</button>
+                </div>
+                <div class="small d-grid gap-1" id="reviewCompanyBlock"></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 h-100" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <small class="fw-bold text-uppercase" style="color: #5B21B6;">02 • Exhibition &amp; Booth</small>
+                  <button type="button" class="btn btn-sm p-0 fw-bold text-decoration-underline" style="color: #5B21B6; background: none; border: 0;" data-jump-step="2">Edit</button>
+                </div>
+                <div class="small d-grid gap-1" id="reviewExpoBlock"></div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="p-3 rounded-3" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <small class="fw-bold text-uppercase" style="color: #5B21B6;">03 • Representative Contact</small>
+                  <button type="button" class="btn btn-sm p-0 fw-bold text-decoration-underline" style="color: #5B21B6; background: none; border: 0;" data-jump-step="3">Edit</button>
+                </div>
+                <div class="small row g-2" id="reviewRepBlock"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-outline px-4" data-prev-step="3"><i class="bi bi-arrow-left me-1"></i> Previous</button>
+            <button type="submit" class="btn-expo-primary px-5">Confirm &amp; Submit Registration <i class="bi bi-check2-circle ms-1"></i></button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Final Confirmation Panel -->
+      <div id="regConfirmationPanel" class="p-4 p-md-5 rounded-4 shadow-sm d-none" style="background: var(--bg-surface); border: 2px solid #5B21B6;">
+        <div class="text-center mb-4">
+          <span class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 64px; height: 64px; background: #EDE9FE; color: #5B21B6;">
+            <i class="bi bi-check-lg fs-2"></i>
+          </span>
+          <span class="badge rounded-pill d-block mx-auto mb-2" style="width: fit-content; background: #5B21B6; color: #FFFFFF;" id="confRefId">REF: EXP-2027-8492</span>
+          <h3 class="font-heading fw-bold mb-2">Exhibitor Application Submitted</h3>
+          <p class="text-secondary mx-auto mb-0" style="max-width: 56ch;">
+            Thank you. Your exhibitor application details have been captured in this frontend demo preview. In production, our exhibitor operations desk confirms booth holds within 24 hours.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-3 mb-4" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);" id="confSummaryBox"></div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="floor-plan.html" class="btn-expo-primary">Inspect Hall Floor Plans</a>
+          <button type="button" id="regResetNewBtn" class="btn-expo-outline">Submit Another Application</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       5. PARTICIPATION JOURNEY — Horizontal Visual Timeline
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">05 / Participation Journey</span>
+        <h2 class="section-title mb-0">From Application to <span class="heading-dual-accent">Opening Day.</span></h2>
+      </div>
+
+      <div class="journey-timeline-wrap reveal">
+        <div class="journey-rail"></div>
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-4 col-lg journey-step">
+            <div class="journey-node mx-auto mb-3">01</div>
+            <h6 class="font-heading fw-bold mb-1">Application Submission</h6>
+            <p class="small text-secondary mb-0">Submit company profile, exhibition choice, and preferred footprint.</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg journey-step">
+            <div class="journey-node mx-auto mb-3">02</div>
+            <h6 class="font-heading fw-bold mb-1">Application Review</h6>
+            <p class="small text-secondary mb-0">Sector alignment check and concourse floor-plan matching within 24h.</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg journey-step">
+            <div class="journey-node mx-auto mb-3">03</div>
+            <h6 class="font-heading fw-bold mb-1">Booth Confirmation</h6>
+            <p class="small text-secondary mb-0">Lock official booth number, pass allocations, and rigging specifications.</p>
+          </div>
+          <div class="col-6 col-md-6 col-lg journey-step">
+            <div class="journey-node mx-auto mb-3">04</div>
+            <h6 class="font-heading fw-bold mb-1">Preparation</h6>
+            <p class="small text-secondary mb-0">Freight gate booking, fascia graphics upload, and buyer matchmaking.</p>
+          </div>
+          <div class="col-12 col-md-6 col-lg journey-step">
+            <div class="journey-node mx-auto mb-3">05</div>
+            <h6 class="font-heading fw-bold mb-1">Exhibition Day</h6>
+            <p class="small text-secondary mb-0">Doors open to international trade delegations, media, and live deals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       6. FAQ — Minimal Exhibitor Registration Accordion
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container" style="max-width: 860px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">06 / Exhibitor FAQs</span>
+        <h2 class="section-title mb-0">Essential Answers Before <span class="heading-dual-accent">You Apply.</span></h2>
+      </div>
+      <div class="accordion reveal" id="exRegFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#erFaq1">How early should we apply to secure an Island or Premium corner booth?</button></h2>
+          <div id="erFaq1" class="accordion-collapse collapse show" data-bs-parent="#exRegFaqAccordion"><div class="accordion-body">High-traffic concourse Island and Premium booths typically allocate 4 to 6 months ahead of show dates. Early applicants receive first priority on intersecting central aisles.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#erFaq2">Can we link a specific booth ID from the interactive Floor Plans page?</button></h2>
+          <div id="erFaq2" class="accordion-collapse collapse" data-bs-parent="#exRegFaqAccordion"><div class="accordion-body">Yes. Clicking "Reserve This Booth" on the Floor Plans page automatically transfers that booth ID into Step 2 of your application, or you can enter an ID directly above.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#erFaq3">Are exhibitor staff passes and utilities included in every booth format?</button></h2>
+          <div id="erFaq3" class="accordion-collapse collapse" data-bs-parent="#exRegFaqAccordion"><div class="accordion-body">All booth packages include dedicated exhibitor credentials, basic venue Wi-Fi, and base electrical drops. Upgrades such as three-phase heavy power or 1Gbps wired fiber can be requested in Step 2.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#erFaq4">Can we adjust company or showcase details after submitting an application?</button></h2>
+          <div id="erFaq4" class="accordion-collapse collapse" data-bs-parent="#exRegFaqAccordion"><div class="accordion-body">Yes. Directory listings, badge names, and technical utility selections can be updated with your assigned exhibitor coordinator up to 21 days prior to venue move-in.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/exhibitor-registration.js"></script>
+</body>
+</html>

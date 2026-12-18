@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — ExpoSphere Global Exhibitions</title>
+  <meta name="description" content="Sign in to your ExpoSphere account to manage exhibitor booths, visitor passes, and international exhibition schedules.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <main class="auth-split-shell">
+    <!-- Left Architectural Brand Panel (No Navbar / No Footer) -->
+    <aside class="auth-visual-panel">
+      <svg class="orbit-backdrop-svg" viewBox="0 0 700 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g class="orbit-drift-group" fill="none" stroke-width="1.3">
+          <circle cx="520" cy="140" r="210" stroke="#C4B5FD" stroke-dasharray="8 8"/>
+          <circle cx="140" cy="680" r="240" stroke="#93C5FD"/>
+          <ellipse cx="350" cy="400" rx="340" ry="150" stroke="#C4B5FD"/>
+        </g>
+      </svg>
+
+      <!-- Clickable Brand Logo -> Returns to Home Page -->
+      <div class="position-relative" style="z-index: 2;">
+        <a href="index.html" class="auth-logo-link" title="Return to ExpoSphere Home">
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+            <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+            <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+            <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+            <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+            <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+            <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+            <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>ExpoSphere</span>
+        </a>
+      </div>
+
+      <div class="position-relative my-4" style="z-index: 2;">
+        <div class="rounded-4 overflow-hidden shadow-lg mb-4 border border-light border-opacity-25" style="height: 250px;">
+          <img src="assets/images/gallery-hero-booth-floor.jpg" alt="International Trade Fair Concourse" class="w-100 h-100" style="object-fit: cover;">
+        </div>
+        <span class="eyebrow-label mb-2" style="color: #C4B5FD;">Global Exhibition Portal</span>
+        <h2 class="display-6 font-heading fw-bold text-white mb-3">Welcome Back to the <span style="color: #C4B5FD;">Exhibition Ecosystem.</span></h2>
+        <p class="small text-white-50 mb-0" style="max-width: 44ch;">Access your reserved floor-plan booths, digital QR trade passes, and curated B2B meeting schedules across 40+ convention hubs.</p>
+      </div>
+
+      <div class="d-flex flex-wrap gap-3 pt-3 border-top position-relative" style="z-index: 2; border-color: rgba(255,255,255,0.16) !important;">
+        <span class="small text-white-50"><i class="bi bi-globe2 me-1" style="color: #C4B5FD;"></i> 120+ Trade Fairs</span>
+        <span class="small text-white-50"><i class="bi bi-building me-1" style="color: #C4B5FD;"></i> 48,000+ Exhibitors</span>
+        <span class="small text-white-50"><i class="bi bi-shield-check me-1" style="color: #C4B5FD;"></i> Instant QR Passes</span>
+      </div>
+    </aside>
+
+    <!-- Right Sign-In Form Panel -->
+    <section class="auth-form-panel">
+      <button class="nav-icon-btn position-fixed top-0 end-0 m-3" style="z-index: 20; background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+        <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+      </button>
+
+      <div class="auth-card-inner">
+        <!-- Mobile Clickable Brand Logo -> Returns to Home Page -->
+        <div class="d-lg-none mb-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none font-heading fw-bold fs-4" style="color: var(--text-primary);">
+            <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span>ExpoSphere</span>
+          </a>
+        </div>
+
+        <span class="eyebrow-label mb-2">Account Access</span>
+        <h1 class="h2 font-heading fw-bold mb-1">Sign in to your account</h1>
+        <p class="small text-secondary mb-4">Enter your credentials or continue with a verified provider.</p>
+
+        <!-- Social Sign-In Buttons -->
+        <div class="d-grid gap-2">
+          <button type="button" class="auth-social-btn" data-social-provider="Google">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#EA4335" d="M12 10.2v3.9h5.4c-.2 1.3-1.5 3.7-5.4 3.7-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.7 3.2 14.6 2.2 12 2.2 6.6 2.2 2.2 6.6 2.2 12s4.4 9.8 9.8 9.8c5.7 0 9.4-4 9.4-9.6 0-.6-.1-1.1-.2-1.6H12z"/>
+              <path fill="#34A853" d="M3.3 7.5l3.2 2.3C7.4 7.8 9.5 6.4 12 6.4c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.7 3.2 14.6 2.2 12 2.2c-3.8 0-7.1 2.2-8.7 5.3z"/>
+              <path fill="#4A90E2" d="M12 21.8c2.6 0 4.8-.9 6.4-2.3l-3-2.5c-.8.6-1.9 1-3.4 1-2.7 0-4.9-1.8-5.7-4.2l-3.2 2.4c1.6 3.3 5 5.6 8.9 5.6z"/>
+              <path fill="#FBBC05" d="M6.3 13.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8L3.1 7.8C2.5 9.1 2.2 10.5 2.2 12s.3 2.9.9 4.2l3.2-2.4z"/>
+            </svg>
+            Continue with Google
+          </button>
+
+          <button type="button" class="auth-social-btn" data-social-provider="Apple">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+            </svg>
+            Continue with Apple
+          </button>
+        </div>
+
+        <div id="socialAuthAlert" class="alert py-2 px-3 small rounded-3 mt-3 d-none" style="background: rgba(91,33,182,0.12); border: 1px solid rgba(91,33,182,0.3); color: var(--text-primary);"></div>
+
+        <div class="auth-divider">OR SIGN IN WITH EMAIL</div>
+
+        <!-- Email & Password Login Form -->
+        <form id="loginPageForm" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label small fw-bold">Email Address *</label>
+            <input type="email" class="form-control" id="loginEmail" placeholder="name@company.com" required>
+            <div class="invalid-feedback">Please enter a valid work or personal email address.</div>
+          </div>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <label for="loginPassword" class="form-label small fw-bold mb-0">Password *</label>
+              <a href="#forgot-password" id="forgotPasswordTrigger" class="small fw-semibold expo-accent-text text-decoration-none">Forgot password?</a>
+            </div>
+            <div class="auth-password-wrap">
+              <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password" minlength="6" required>
+              <button type="button" class="auth-eye-btn" data-toggle-pw="loginPassword" aria-label="Show password">
+                <i class="bi bi-eye"></i>
+              </button>
+              <div class="invalid-feedback">Password must be at least 6 characters.</div>
+            </div>
+          </div>
+
+          <!-- Inline Forgot Password UI Drawer -->
+          <div id="forgotPasswordBox" class="p-3 rounded-3 mb-3 d-none" style="background: var(--bg-primary); border: 1px solid var(--border-subtle);">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <strong class="small font-heading">Reset Password Link</strong>
+              <button type="button" id="closeForgotBox" class="btn-close btn-sm" aria-label="Close"></button>
+            </div>
+            <p class="small text-secondary mb-2">Enter your account email and we will simulate sending a reset link.</p>
+            <div class="input-group input-group-sm">
+              <input type="email" id="resetEmailInput" class="form-control" placeholder="name@company.com">
+              <button type="button" id="sendResetDemoBtn" class="btn text-white fw-semibold" style="background: #5B21B6;">Send Link</button>
+            </div>
+            <div id="resetFeedback" class="small mt-2 d-none"></div>
+          </div>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="rememberDevice">
+            <label class="form-check-label small text-secondary" for="rememberDevice">Keep me signed in on this browser</label>
+          </div>
+
+          <button type="submit" class="btn-expo-primary w-100 mb-3">Sign In <i class="bi bi-arrow-right"></i></button>
+        </form>
+
+        <div id="loginSuccessBox" class="p-4 rounded-4 text-center d-none mb-3" style="background: var(--bg-primary); border: 2px solid #5B21B6;">
+          <i class="bi bi-check-circle-fill fs-2 mb-2 d-block expo-accent-text"></i>
+          <h5 class="font-heading fw-bold mb-1">Sign-In Validated (Demo UI)</h5>
+          <p class="small text-secondary mb-3">Your email and password passed frontend validation cleanly.</p>
+          <a href="index.html" class="btn-expo-primary btn-sm py-2 px-4">Return to Home</a>
+        </div>
+
+        <p class="text-center small text-secondary mb-0 mt-3">
+          Don't have an ExpoSphere account?
+          <a href="register.html" class="fw-bold expo-accent-text ms-1">Create Account</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const htmlEl = document.documentElement;
+      const STORAGE_KEY = 'exposphere-theme';
+      const themeBtn = document.getElementById('themeToggleBtn');
+      const themeIcon = document.getElementById('themeIcon');
+
+      const applyTheme = (theme) => {
+        htmlEl.setAttribute('data-theme', theme);
+        if (themeIcon) themeIcon.className = theme === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-stars-fill';
+      };
+      applyTheme(localStorage.getItem(STORAGE_KEY) || 'light');
+      themeBtn?.addEventListener('click', () => {
+        const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        localStorage.setItem(STORAGE_KEY, next);
+      });
+
+      // Password Eye Toggle
+      document.querySelectorAll('[data-toggle-pw]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.dataset.togglePw);
+          const icon = btn.querySelector('i');
+          if (!input) return;
+          const isHidden = input.type === 'password';
+          input.type = isHidden ? 'text' : 'password';
+          if (icon) icon.className = isHidden ? 'bi bi-eye-slash' : 'bi bi-eye';
+          btn.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+        });
+      });
+
+      // Social Auth Buttons (Demo Feedback)
+      const socialAlert = document.getElementById('socialAuthAlert');
+      document.querySelectorAll('[data-social-provider]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (!socialAlert) return;
+          socialAlert.textContent = `Continue with ${btn.dataset.socialProvider} selected (frontend UI preview — no backend OAuth connected).`;
+          socialAlert.classList.remove('d-none');
+        });
+      });
+
+      // Forgot Password Inline Helper
+      const forgotTrigger = document.getElementById('forgotPasswordTrigger');
+      const forgotBox = document.getElementById('forgotPasswordBox');
+      const closeForgot = document.getElementById('closeForgotBox');
+      const resetInput = document.getElementById('resetEmailInput');
+      const sendResetBtn = document.getElementById('sendResetDemoBtn');
+      const resetFeedback = document.getElementById('resetFeedback');
+
+      forgotTrigger?.addEventListener('click', (e) => {
+        e.preventDefault();
+        forgotBox?.classList.toggle('d-none');
+        if (resetInput && !resetInput.value) {
+          resetInput.value = document.getElementById('loginEmail')?.value || '';
+        }
+      });
+      closeForgot?.addEventListener('click', () => forgotBox?.classList.add('d-none'));
+      sendResetBtn?.addEventListener('click', () => {
+        if (!resetFeedback || !resetInput) return;
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(resetInput.value.trim());
+        resetFeedback.classList.remove('d-none', 'text-danger', 'text-success');
+        if (!emailOk) {
+          resetFeedback.classList.add('text-danger');
+          resetFeedback.textContent = 'Please enter a valid email address first.';
+        } else {
+          resetFeedback.classList.add('text-success');
+          resetFeedback.textContent = `Password reset preview triggered for ${resetInput.value.trim()}.`;
+        }
+      });
+
+      // Login Form Validation
+      const form = document.getElementById('loginPageForm');
+      const successBox = document.getElementById('loginSuccessBox');
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          form.classList.add('was-validated');
+          return;
+        }
+        form.classList.add('d-none');
+        successBox?.classList.remove('d-none');
+      });
+    })();
+  </script>
+</body>
+</html>

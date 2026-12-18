@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Events — ExpoSphere International Exhibition Directory</title>
+  <meta name="description" content="Discover upcoming international trade fairs, industry exhibitions, and global business expos on ExpoSphere.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       SECTION 1 – EVENT DISCOVERY HERO
+       ===================================================================== -->
+  <header class="hero-universe">
+    <div class="container hero-content">
+      <div class="hero-eyebrow">International Exhibition Directory</div>
+      <h1 class="hero-title">
+        Discover the Events<br>
+        Shaping <span class="accent-yellow">Tomorrow.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Explore international trade fairs, industry exhibitions, technology showcases, and global business expos across 40+ convention hubs.
+      </p>
+      <div class="hero-ctas">
+        <a href="#all-exhibitions" class="btn-expo-primary">Explore Upcoming Events <i class="bi bi-arrow-right"></i></a>
+        <a href="#calendar-section" class="btn-expo-outline">Browse Event Calendar</a>
+      </div>
+    </div>
+
+    <div class="hero-sphere-stage">
+      <div class="hero-sphere-frame">
+        <img src="assets/images/futuristic expo plaza at sunrise.png" alt="Futuristic Expo Plaza at Sunrise">
+      </div>
+    </div>
+
+    <div class="container hero-bottom-strip">
+      <div class="hero-strip-inner">
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-stars"></i></div>
+          <div><h6>Global Tech Expo 2027</h6><p>Featured Flagship Trade Fair</p></div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-calendar-event"></i></div>
+          <div><h6>Mar 18–21, 2027</h6><p>Frankfurt, Germany • Technology</p></div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-building-check"></i></div>
+          <div><h6>Open Registration</h6><p>Visitor Passes &amp; Booths Available</p></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="expo-horizon-seam expo-seam-bg-hero" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 2 – ADVANCED EVENT SEARCH AND FILTERING
+       ===================================================================== -->
+  <section id="event-search" class="discover-section section-pad pb-4">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">02 / Event Discovery</span>
+        <h2 class="section-title mb-0">Find the Right <span class="heading-dual-accent">Exhibition for You.</span></h2>
+      </div>
+
+      <div class="p-4 rounded-4 shadow-sm reveal" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-4">
+            <input type="search" id="dirSearchInput" class="form-control" placeholder="Search by event, industry, city, or country..." style="background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+          </div>
+          <div class="col-6 col-lg-2">
+            <select id="dirIndustrySelect" class="form-select" style="background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+              <option value="all">All Industries</option>
+              <option value="Technology">Technology</option>
+              <option value="Automotive">Automotive</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Manufacturing">Manufacturing</option>
+              <option value="Agriculture">Agriculture</option>
+              <option value="Construction">Construction</option>
+              <option value="Education">Education</option>
+              <option value="Energy">Energy</option>
+            </select>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select id="dirLocationSelect" class="form-select" style="background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+              <option value="all">All Cities</option>
+              <option value="Frankfurt">Frankfurt</option>
+              <option value="Chicago">Chicago</option>
+              <option value="Singapore">Singapore</option>
+              <option value="Dubai">Dubai</option>
+              <option value="London">London</option>
+              <option value="Tokyo">Tokyo</option>
+              <option value="Berlin">Berlin</option>
+              <option value="Mumbai">Mumbai</option>
+            </select>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select id="dirTypeSelect" class="form-select" style="background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+              <option value="all">All Types</option>
+              <option value="Trade Fair">Trade Fair</option>
+              <option value="Industry Exhibition">Industry Exhibition</option>
+              <option value="Business Expo">Business Expo</option>
+              <option value="Conference">Conference</option>
+              <option value="Product Showcase">Product Showcase</option>
+            </select>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select id="dirPartSelect" class="form-select" style="background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+              <option value="all">All Participation</option>
+              <option value="visitor">Visitor Pass Open</option>
+              <option value="exhibitor">Booth Booking Open</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <span class="fw-bold small" id="dirResultsCount">8 Exhibitions Found</span>
+            <div class="d-flex flex-wrap gap-2" id="dirActiveChips"></div>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <select id="dirSortSelect" class="form-select form-select-sm" style="width: auto; background: var(--bg-primary); color: var(--text-primary); border-color: var(--border-subtle);">
+              <option value="soonest">Soonest First</option>
+              <option value="latest">Latest First</option>
+              <option value="az">A–Z</option>
+            </select>
+            <button type="button" id="dirResetBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3">Reset All</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 3 – FEATURED INTERNATIONAL EXHIBITION
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">03 / Featured Exhibition</span>
+        <h2 class="section-title mb-0">In the <span class="heading-dual-accent">Spotlight.</span></h2>
+      </div>
+
+      <div class="p-4 rounded-4 shadow-sm reveal" style="background: linear-gradient(135deg, #5B21B6 0%, #5B21B6 48%, #10264B 52%, #10264B 100%);">
+        <div class="row g-5 align-items-center text-white">
+          <div class="col-lg-6">
+            <div class="rounded-4 overflow-hidden shadow-lg border border-light border-opacity-25" style="height: 410px;">
+              <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80" alt="Global Tech Expo 2027" class="w-100 h-100" style="object-fit: cover;">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-inline-block px-3 py-1 rounded-pill small fw-bold mb-3" style="background: rgba(196, 181, 253, 0.2); color: #C4B5FD;">TECHNOLOGY &amp; INNOVATION</div>
+            <h3 class="display-6 font-heading fw-bold text-white mb-2">Global Tech Expo 2027</h3>
+            <p class="fw-semibold mb-3" style="color: #C4B5FD;">March 18–21, 2027 • 09:00–18:00 • Frankfurt Messe, Germany</p>
+            <p class="text-white-50 mb-4">
+              Europe’s premier convergence for industrial robotics, enterprise AI, cloud infrastructure, and semiconductor manufacturing—uniting 1,200+ exhibitors and institutional buyers.
+            </p>
+            <ul class="list-unstyled small text-white-50 d-grid gap-2 mb-4">
+              <li><i class="bi bi-check2-circle me-2" style="color: #C6FF00;"></i>Live autonomous robotics &amp; AI hardware demonstrations</li>
+              <li><i class="bi bi-check2-circle me-2" style="color: #C6FF00;"></i>Curated B2B matchmaking &amp; C-suite keynote stages</li>
+              <li><i class="bi bi-check2-circle me-2" style="color: #C6FF00;"></i>Visitor Registration: <strong class="text-white">Open</strong> • Booth Booking: <strong class="text-white">Available</strong></li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="event-detail.html?id=global-tech-2027" class="btn-expo-primary">Explore Event Details</a>
+              <a href="visitor-registration.html" class="btn-expo-outline text-white border-white">Book Visitor Pass</a>
+              <a href="exhibitor-registration.html" class="btn-expo-outline text-white border-white">Become an Exhibitor</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 4 – UPCOMING EXHIBITION CALENDAR
+       ===================================================================== -->
+  <section id="calendar-section" class="discover-section section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal">
+        <div>
+          <span class="eyebrow-label mb-2">04 / Exhibition Calendar</span>
+          <h2 class="section-title mb-0">Mark Your <span class="heading-dual-accent">Calendar.</span></h2>
+        </div>
+        <div class="d-flex gap-2">
+          <button type="button" id="calMonthViewBtn" class="expo-pill-tab active">Month View</button>
+          <button type="button" id="calListViewBtn" class="expo-pill-tab">List View</button>
+        </div>
+      </div>
+
+      <div id="calMonthViewWrap" class="row g-4 reveal">
+        <div class="col-lg-8">
+          <div class="p-4 rounded-4 shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h5 class="font-heading fw-bold mb-0" id="calMonthLabel">March 2027</h5>
+              <div class="d-flex gap-2">
+                <button type="button" id="calPrevBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3"><i class="bi bi-chevron-left"></i></button>
+                <button type="button" id="calTodayBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3">Today</button>
+                <button type="button" id="calNextBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3"><i class="bi bi-chevron-right"></i></button>
+              </div>
+            </div>
+            <div class="d-grid text-center small fw-bold text-muted mb-2" style="grid-template-columns: repeat(7, 1fr);">
+              <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div id="calGrid" class="d-grid gap-2" style="grid-template-columns: repeat(7, 1fr);"></div>
+          </div>
+        </div>
+        <div class="col-lg-4 d-flex flex-column gap-3">
+          <div class="p-4 rounded-4 shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-top: 4px solid #5B21B6;">
+            <span class="eyebrow-label mb-2">Selected Date Agenda</span>
+            <div id="calAgendaPanel" class="mt-3"></div>
+          </div>
+          <div class="p-4 rounded-4 shadow-sm flex-grow-1 text-white" style="background: #10264B; border: 1px solid rgba(196, 181, 253, 0.22);">
+            <span class="eyebrow-label mb-2" style="color: #C4B5FD;">Quick Jump • Next Up</span>
+            <div class="d-grid gap-2 mt-2">
+              <a href="event-detail.html?id=smart-mfg-2027" class="p-2 rounded-3 d-flex justify-content-between align-items-center text-decoration-none text-white" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(196,181,253,0.18);">
+                <div><small class="fw-bold d-block" style="color:#C4B5FD;">APR 09–12</small><span class="small fw-semibold">Manufacturing Summit</span></div>
+                <i class="bi bi-arrow-right small"></i>
+              </a>
+              <a href="event-detail.html?id=medtech-2027" class="p-2 rounded-3 d-flex justify-content-between align-items-center text-decoration-none text-white" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(196,181,253,0.18);">
+                <div><small class="fw-bold d-block" style="color:#C4B5FD;">MAY 14–17</small><span class="small fw-semibold">MedTech Innovation Fair</span></div>
+                <i class="bi bi-arrow-right small"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="calListViewWrap" class="d-none"></div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 5 – ALL UPCOMING EXHIBITIONS
+       ===================================================================== -->
+  <section id="all-exhibitions" class="events-section section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal">
+        <div>
+          <span class="eyebrow-label mb-2">05 / Full Directory</span>
+          <h2 class="section-title mb-0">Explore Every <span class="heading-dual-accent">Upcoming Exhibition.</span></h2>
+        </div>
+        <div class="d-flex gap-2">
+          <button type="button" id="dirGridViewBtn" class="expo-pill-tab active">Grid</button>
+          <button type="button" id="dirListViewBtn" class="expo-pill-tab">List</button>
+        </div>
+      </div>
+
+      <div class="row g-4 reveal" id="directoryGrid"></div>
+      <div id="dirEmptyState" class="text-center py-5 d-none">
+        <h5 class="font-heading fw-bold">No matching exhibitions found</h5>
+        <p class="text-secondary small">Try clearing your search or selecting a different industry or city.</p>
+      </div>
+      <div class="text-center mt-5">
+        <button type="button" id="dirLoadMoreBtn" class="btn-expo-outline">Load More Exhibitions</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 6 – EXPLORE BY INDUSTRY
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">06 / Industry Explorer</span>
+        <h2 class="section-title mb-0">Find Your Industry. <span class="heading-dual-accent">Discover Your Events.</span></h2>
+      </div>
+      <div class="expo-ribbon-wrapper reveal">
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <button type="button" class="hall-zone w-100 p-3 text-start h-100 d-flex flex-column justify-content-between" data-filter-industry="Technology">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80" alt="Technology &amp; AI" class="w-100 rounded-3" style="height: 145px; object-fit: cover;">
+              <div class="pt-3">
+                <h6 class="font-heading fw-bold mt-1 mb-1">Technology &amp; AI</h6>
+                <small class="text-muted d-block">Explore Events <i class="bi bi-arrow-right ms-1"></i></small>
+              </div>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <button type="button" class="hall-zone w-100 p-3 text-start h-100 d-flex flex-column justify-content-between" data-filter-industry="Automotive">
+              <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=500&q=80" alt="Automotive &amp; Mobility" class="w-100 rounded-3" style="height: 145px; object-fit: cover;">
+              <div class="pt-3">
+                <h6 class="font-heading fw-bold mt-1 mb-1">Automotive &amp; Mobility</h6>
+                <small class="text-muted d-block">Explore Events <i class="bi bi-arrow-right ms-1"></i></small>
+              </div>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <button type="button" class="hall-zone w-100 p-3 text-start h-100 d-flex flex-column justify-content-between" data-filter-industry="Healthcare">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=500&q=80" alt="Healthcare &amp; Medical" class="w-100 rounded-3" style="height: 145px; object-fit: cover;">
+              <div class="pt-3">
+                <h6 class="font-heading fw-bold mt-1 mb-1">Healthcare &amp; Medical</h6>
+                <small class="text-muted d-block">Explore Events <i class="bi bi-arrow-right ms-1"></i></small>
+              </div>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <button type="button" class="hall-zone w-100 p-3 text-start h-100 d-flex flex-column justify-content-between" data-filter-industry="Manufacturing">
+              <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=500&q=80" alt="Manufacturing" class="w-100 rounded-3" style="height: 145px; object-fit: cover;">
+              <div class="pt-3">
+                <h6 class="font-heading fw-bold mt-1 mb-1">Manufacturing</h6>
+                <small class="text-muted d-block">Explore Events <i class="bi bi-arrow-right ms-1"></i></small>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 7 – EXPLORE EVENTS BY DESTINATION (Interactive Sphere)
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="mb-5 reveal">
+        <span class="eyebrow-label mb-2">07 / Global Destinations</span>
+        <h2 class="section-title mb-0">Meet the World <span class="heading-dual-accent">Through Exhibitions.</span></h2>
+      </div>
+
+      <div class="row align-items-center g-4 mb-4 reveal">
+        <div class="col-lg-5 text-center">
+          <div class="position-relative d-inline-flex align-items-center justify-content-center rounded-circle shadow-lg" id="destSphere" style="width: 260px; height: 260px; background: linear-gradient(145deg, #5B21B6 0%, #5B21B6 48%, #10264B 52%, #0B2344 100%); border: 2px solid rgba(196, 181, 253, 0.45); transition: transform 0.6s ease;">
+            <svg viewBox="0 0 200 200" width="250" height="250" class="position-absolute inset-0 pointer-events-none" aria-hidden="true">
+              <g class="globe-orbit-spin">
+                <ellipse cx="100" cy="100" rx="86" ry="32" fill="none" stroke="rgba(196,181,253,0.35)" stroke-width="1.2"/>
+                <ellipse cx="100" cy="100" rx="36" ry="86" fill="none" stroke="rgba(196,181,253,0.35)" stroke-width="1.2"/>
+                <circle cx="152" cy="72" r="4" fill="#C6FF00"/>
+                <circle cx="58" cy="124" r="4" fill="#C4B5FD"/>
+              </g>
+            </svg>
+            <div class="text-white px-3 position-relative" style="z-index: 2;">
+              <span class="badge rounded-pill mb-2" style="background: #C6FF00; color: #0D1117;" id="sphereCityBadge">DUBAI • UAE</span>
+              <h4 class="font-heading fw-bold mb-1" id="sphereCityTitle">Dubai World Trade Centre</h4>
+              <small class="text-white-50" id="sphereCityMeta">1 Upcoming Exhibition</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="Dubai" data-venue="Dubai World Trade Centre" data-deg="0"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=400&q=80" alt="Dubai" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">Dubai</h6><small class="text-muted">UAE • 1 Event</small></button></div>
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="Singapore" data-venue="Marina Bay Sands" data-deg="60"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=400&q=80" alt="Singapore" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">Singapore</h6><small class="text-muted">SG • 1 Event</small></button></div>
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="Mumbai" data-venue="Jio World Convention Centre" data-deg="120"><img src="https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?auto=format&fit=crop&w=400&q=80" alt="Mumbai" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">Mumbai</h6><small class="text-muted">India • 1 Event</small></button></div>
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="London" data-venue="ExCeL London" data-deg="180"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=400&q=80" alt="London" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">London</h6><small class="text-muted">UK • 1 Event</small></button></div>
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="Berlin" data-venue="Messe Berlin" data-deg="240"><img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=400&q=80" alt="Berlin" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">Berlin</h6><small class="text-muted">DE • 1 Event</small></button></div>
+            <div class="col-6 col-md-4"><button type="button" class="hall-zone w-100 p-2 text-center" data-filter-city="Tokyo" data-venue="Tokyo Big Sight" data-deg="300"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=400&q=80" alt="Tokyo" class="w-100 rounded-3 mb-2" style="height: 100px; object-fit: cover;"><h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">Tokyo</h6><small class="text-muted">JP • 1 Event</small></button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 8 & 9 – PLAN YOUR VISIT (3-Step Journey)
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">08 / Plan Your Visit</span>
+        <h2 class="section-title mb-0">Everything You Need for a <span class="heading-dual-accent">Better Exhibition Visit.</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-md-4">
+          <div class="expo-showcase-card compact h-100">
+            <div>
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Discover Event" style="height: 165px;">
+              <div class="pt-3">
+                <div class="h5 font-heading fw-bold mb-2" style="color: #5B21B6;">Step 01 • Discover</div>
+                <p class="small text-secondary mb-3">Browse upcoming exhibitions, explore highlights, and find the trade fair that matches your industry.</p>
+              </div>
+            </div>
+            <a href="gallery.html" class="event-link">Explore Gallery <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="expo-showcase-card compact h-100" style="border-color: #10264B;">
+            <div>
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Register Visit" style="height: 165px;">
+              <div class="pt-3">
+                <div class="h5 font-heading fw-bold mb-2 expo-blue-accent">Step 02 • Register</div>
+                <p class="small text-secondary mb-3">Complete visitor registration in minutes and receive your digital QR entry pass.</p>
+              </div>
+            </div>
+            <a href="visitor-registration.html" class="event-link">Book Visitor Pass <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="expo-showcase-card compact h-100">
+            <div>
+              <img src="assets/images/futuristic exhibition floor plan hologram.png" alt="Plan Experience" style="height: 165px;">
+              <div class="pt-3">
+                <div class="h5 font-heading fw-bold mb-2 expo-accent-text">Step 03 • Plan</div>
+                <p class="small text-secondary mb-3">Review the venue, hall zones, and exhibition floor plan before attending.</p>
+              </div>
+            </div>
+            <a href="floor-plan.html" class="event-link">Explore Floor Plans <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 10 – EXHIBITOR OPPORTUNITY
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal">
+        <div class="col-lg-6">
+          <img src="assets/images/exhibitor-stage.jpg" alt="Exhibitor Booth" class="w-100 rounded-4 shadow-lg" style="height: 360px; object-fit: cover;">
+        </div>
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2">09 / Exhibitor Opportunity</span>
+          <h2 class="section-title mb-3">Turn Your Next Exhibition <span class="heading-dual-accent">into an Opportunity.</span></h2>
+          <p class="text-secondary mb-4">Showcase your products, connect with international buyers, and reserve your strategic booth space across 2027 trade fairs.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="exhibitor-registration.html" class="btn-expo-primary">Become an Exhibitor</a>
+            <a href="floor-plan.html" class="btn-expo-outline">View Exhibition Spaces</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 11 – FREQUENTLY ASKED QUESTIONS
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container" style="max-width: 860px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">10 / FAQs</span>
+        <h2 class="section-title mb-0">Planning Your Exhibition? <span class="heading-dual-accent">We Can Help.</span></h2>
+      </div>
+      <div class="accordion reveal" id="eventsFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">How can I find upcoming exhibitions?</button></h2>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#eventsFaqAccordion"><div class="accordion-body">Use the Search &amp; Filter toolbar above or browse the interactive Monthly Calendar to discover trade fairs by industry, city, and date.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">How do I register as a visitor or book a booth?</button></h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#eventsFaqAccordion"><div class="accordion-body">Click "Book Visitor Pass" for attendee registration or "Become an Exhibitor" to reserve your exhibition stand.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Where can I find the exhibition floor plan?</button></h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#eventsFaqAccordion"><div class="accordion-body">Visit our Floor Plans page from the top navigation or click "Explore Floor Plans" on any event listing.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 12 – FINAL CONVERSION SECTION
+       ===================================================================== -->
+  <section class="cta-final-section">
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+      <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+      <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-surface"/>
+    </svg>
+    </div>
+    <div class="cta-final-bg"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="Exhibition Venue"></div>
+    <div class="cta-final-overlay"></div>
+    <div class="container cta-final-content reveal">
+      <span class="eyebrow-label mb-3">11 / Next Step</span>
+      <h2 class="section-title text-white mb-3">Your Next Exhibition Starts <span style="color: #C4B5FD;">with a Discovery.</span></h2>
+      <p class="text-white-50 mb-5">Explore upcoming international trade fairs, register your visit, or reserve your brand's exhibition space.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#all-exhibitions" class="btn-expo-primary">Explore Upcoming Events</a>
+        <a href="visitor-registration.html" class="btn-expo-primary">Register as a Visitor</a>
+        <a href="exhibitor-registration.html" class="btn-expo-primary">Become an Exhibitor</a>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

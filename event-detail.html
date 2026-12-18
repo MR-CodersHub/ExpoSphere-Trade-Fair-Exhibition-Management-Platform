@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Details — ExpoSphere International Exhibition</title>
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Design System -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle theme"><i class="bi bi-moon-stars-fill" id="themeIcon"></i></button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Split Hero (Text Left, Dynamic Image Right) -->
+  <header class="discover-section" style="padding-top: 7.5rem; padding-bottom: 4.5rem;">
+    <div class="container">
+      <a href="events.html" class="event-link mb-3 d-inline-flex"><i class="bi bi-arrow-left me-1"></i> Back to Upcoming Events</a>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2" id="edIndustry">TECHNOLOGY • TRADE FAIR</span>
+          <h1 class="display-5 font-heading fw-bold mb-3" id="edTitle">Global Tech Expo 2027</h1>
+          <p class="fw-semibold mb-3" id="edMeta" style="color: #5B21B6;">Mar 18–21, 2027 • Frankfurt Messe, Frankfurt, Germany</p>
+          <p class="text-secondary mb-4" id="edHeroLead">Join international manufacturers, enterprise technology pioneers, and institutional buyers at one of 2027’s flagship trade exhibitions.</p>
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <span class="badge rounded-pill px-3 py-2" style="background: #EDE9FE; color: #5B21B6;" id="edVisitorBadge">Visitor Pass: Open</span>
+            <span class="badge rounded-pill px-3 py-2" style="background: #EDE9FE; color: #5B21B6;" id="edBoothBadge">Exhibitor Booths: Available</span>
+          </div>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="visitor-registration.html" class="btn-expo-primary">Book Visitor Pass <i class="bi bi-arrow-right"></i></a>
+            <a href="exhibitor-registration.html" class="btn-expo-outline">Become an Exhibitor</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="rounded-4 overflow-hidden shadow-lg" style="height: 410px;">
+            <img id="edImg" src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1400&q=80" alt="Exhibition" class="w-100 h-100" style="object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- 2. Event Overview, Quick Facts & Key Highlights -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-start reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">01 / Event Overview</span>
+          <h2 class="section-title mb-3">About This <span class="heading-dual-accent">Exhibition.</span></h2>
+          <p class="text-secondary mb-3" id="edDesc">Europe’s flagship convergence for industrial robotics, enterprise AI, cloud infrastructure, and semiconductor manufacturing.</p>
+          <p class="text-secondary mb-4">Designed for cross-border deal-making and live product evaluation, this edition brings together multi-hall country pavilions, interactive demonstration arenas, and C-suite industry roundtables under one architectural roof.</p>
+
+          <div class="row g-3">
+            <div class="col-6 col-sm-3"><div class="p-3 rounded-3 text-center text-white" style="background: #5B21B6;"><strong class="font-heading fs-4 d-block" id="edDuration">4 Days</strong><small style="color: #EDE9FE;">Duration</small></div></div>
+            <div class="col-6 col-sm-3"><div class="p-3 rounded-3 text-center text-white" style="background: #10264B;"><strong class="font-heading fs-4 d-block" style="color: #C4B5FD;">4 Halls</strong><small class="text-white-50">Exhibition Space</small></div></div>
+            <div class="col-6 col-sm-3"><div class="p-3 rounded-3 text-center text-white" style="background: #10264B;"><strong class="font-heading fs-4 d-block" style="color: #C4B5FD;">09:00–18:00</strong><small class="text-white-50">Opening Hours</small></div></div>
+            <div class="col-6 col-sm-3"><div class="p-3 rounded-3 text-center text-white" style="background: #5B21B6;"><strong class="font-heading fs-4 d-block" id="edCityShort">Frankfurt</strong><small style="color: #EDE9FE;">Host Hub</small></div></div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 rounded-4 shadow-sm h-100 text-white" style="background: linear-gradient(155deg, #5B21B6 0%, #10264B 100%);">
+            <h5 class="font-heading fw-bold text-white mb-3">Key Exhibition Highlights</h5>
+            <ul class="list-unstyled text-white-50 d-grid gap-3 mb-4" id="edHighlights"></ul>
+            <a href="floor-plan.html" class="btn-expo-primary w-100">Inspect Hall Floor Plan <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- 3. Program & Schedule Tracks -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="mb-5 reveal">
+        <span class="eyebrow-label mb-2">02 / Program Schedule</span>
+        <h2 class="section-title mb-0">Exhibition <span class="heading-dual-accent">Agenda.</span></h2>
+      </div>
+      <div class="row g-4 reveal">
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><span class="zone-badge">DAY 01 • 09:00–18:00</span><h5 class="font-heading fw-bold mt-3 mb-2">Opening &amp; Keynotes</h5><p class="small text-secondary mb-0">Official ribbon cutting, plenary leadership address, and flagship international product unveils across the main stage.</p></div></div>
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><span class="zone-badge">DAY 02 • 09:30–18:00</span><h5 class="font-heading fw-bold mt-3 mb-2">Live Demos &amp; B2B</h5><p class="small text-secondary mb-0">Hands-on equipment &amp; software demonstrations paired with curated 1-on-1 buyer matchmaking roundtables.</p></div></div>
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><span class="zone-badge">DAY 03 • 10:00–17:00</span><h5 class="font-heading fw-bold mt-3 mb-2">Industry Summits</h5><p class="small text-secondary mb-0">Technical workshops, partner contract signings, and the closing VIP executive networking reception.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- 4. Venue & Floor Plan -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal">
+        <div class="col-lg-6">
+          <img src="assets/images/futuristic exhibition floor plan hologram.png" alt="Floor Plan" class="w-100 rounded-4 shadow-lg" style="height: 340px; object-fit: cover;">
+        </div>
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2">03 / Venue &amp; Layout</span>
+          <h2 class="section-title mb-3">Explore the <span class="heading-dual-accent">Floor Plan.</span></h2>
+          <p class="text-secondary mb-3" id="edVenueText">Hosted at Frankfurt Messe with four interconnected halls, dedicated freight logistics, main plenary theatre, and VIP buyer lounges.</p>
+          <ul class="list-unstyled small text-secondary d-grid gap-2 mb-4">
+            <li><i class="bi bi-check2 me-2" style="color: #5B21B6;"></i>Hall A &amp; B: Flagship Island Pavilions &amp; Keynote Stage</li>
+            <li><i class="bi bi-check2 me-2" style="color: #5B21B6;"></i>Hall C &amp; D: Equipment Zones, Startups &amp; B2B Suites</li>
+          </ul>
+          <a href="floor-plan.html" class="btn-expo-primary">Open Interactive Floor Plan <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- 5. Featured Speakers & Tracks -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="mb-5 reveal">
+        <span class="eyebrow-label mb-2">04 / Speakers &amp; Tracks</span>
+        <h2 class="section-title mb-0">Keynote <span class="heading-dual-accent">Sessions.</span></h2>
+      </div>
+      <div class="row g-4 reveal">
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><small class="fw-bold" style="color: #5B21B6;">10:00 AM • PLENARY HALL</small><h5 class="font-heading fw-bold mt-2 mb-2">Next-Gen Industrial AI</h5><p class="small text-secondary mb-0">Dr. Lukas Weber explores autonomous supply chains, industrial twins, and edge robotics deployment.</p></div></div>
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><small class="fw-bold" style="color: #5B21B6;">02:00 PM • STAGE B</small><h5 class="font-heading fw-bold mt-2 mb-2">Global Trade &amp; Sustainability</h5><p class="small text-secondary mb-0">Elena Rostova presents net-zero pavilion architecture and sustainable cross-border logistics.</p></div></div>
+        <div class="col-md-4"><div class="p-4 rounded-4 h-100" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);"><small class="fw-bold" style="color: #5B21B6;">04:30 PM • VIP LOUNGE</small><h5 class="font-heading fw-bold mt-2 mb-2">Cross-Border B2B Matchmaking</h5><p class="small text-secondary mb-0">Curated executive roundtables connecting institutional buyers, sovereign funds, and OEM leaders.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- 6. Visitor & Exhibitor Participation Guide -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="mb-5 reveal">
+        <span class="eyebrow-label mb-2">05 / Participation Guide</span>
+        <h2 class="section-title mb-0">Attend or <span class="heading-dual-accent">Exhibit.</span></h2>
+      </div>
+      <div class="row g-4 reveal">
+        <div class="col-md-6">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between text-white" style="background: #5B21B6;">
+            <div>
+              <span class="badge rounded-pill mb-2" style="background: rgba(255,255,255,0.2); color: #FFFFFF;">FOR VISITORS</span>
+              <h4 class="font-heading fw-bold text-white mb-2">Trade Visitor Pass</h4>
+              <p class="small mb-3" style="color: #EDE9FE;">Access all exhibition halls, live product demonstrations, and open conference stages with instant QR entry.</p>
+            </div>
+            <a href="visitor-registration.html" class="btn-expo-primary align-self-start" style="background: #0B2344 !important; border-color: #0B2344 !important;">Book Visitor Pass <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between text-white" style="background: #10264B;">
+            <div>
+              <span class="badge rounded-pill mb-2" style="background: rgba(196,181,253,0.2); color: #C4B5FD;">FOR EXHIBITORS</span>
+              <h4 class="font-heading fw-bold text-white mb-2">Turnkey Booth Reservation</h4>
+              <p class="small text-white-50 mb-3">Showcase your products in prime aisle or island positions with fascia lighting, lead capture, and buyer matchmaking.</p>
+            </div>
+            <a href="exhibitor-registration.html" class="btn-expo-primary align-self-start">Become an Exhibitor <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Final CTA -->
+  <section class="cta-final-section">
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+      <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+      <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-primary"/>
+    </svg>
+    </div>
+    <div class="cta-final-bg"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="Exhibition Venue"></div>
+    <div class="cta-final-overlay"></div>
+    <div class="container cta-final-content reveal">
+      <span class="eyebrow-label mb-3">06 / Join This Exhibition</span>
+      <h2 class="section-title text-white mb-3">Secure Your <span style="color: #C4B5FD;">Participation.</span></h2>
+      <p class="text-white-50 mb-5">Register as an executive visitor or reserve your exhibition stand today.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="visitor-registration.html" class="btn-expo-primary">Book Visitor Pass</a>
+        <a href="exhibitor-registration.html" class="btn-expo-primary">Become an Exhibitor</a>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/events.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      if (typeof EXPOSPHERE_EVENTS !== 'undefined') {
+        const ev = EXPOSPHERE_EVENTS.find(e => e.id === id) || EXPOSPHERE_EVENTS[0];
+        document.title = `${ev.title} — ExpoSphere`;
+        document.getElementById('edIndustry').textContent = `${ev.industry.toUpperCase()} • ${ev.type.toUpperCase()}`;
+        document.getElementById('edTitle').textContent = ev.title;
+        document.getElementById('edMeta').textContent = `${ev.dateLabel} (${ev.duration}) • ${ev.venue}, ${ev.city}, ${ev.country}`;
+        document.getElementById('edDesc').textContent = ev.desc;
+        document.getElementById('edImg').src = ev.img;
+        document.getElementById('edDuration').textContent = ev.duration;
+        document.getElementById('edCityShort').textContent = ev.city;
+        document.getElementById('edVenueText').textContent = `Hosted at ${ev.venue} (${ev.city}, ${ev.country}) with four interconnected halls, dedicated freight logistics, main plenary theatre, and VIP buyer lounges.`;
+        document.getElementById('edVisitorBadge').textContent = ev.visitorOpen ? 'Visitor Pass: Open' : 'Visitor Pass: Invite Only';
+        document.getElementById('edBoothBadge').textContent = ev.exhibitorOpen ? 'Exhibitor Booths: Available' : 'Exhibitor Booths: Waitlist';
+        document.getElementById('edHighlights').innerHTML = ev.highlights.map(h => `<li><i class="bi bi-check2-circle me-2" style="color: #5B21B6;"></i>${h}</li>`).join('');
+      }
+    });
+  </script>
+</body>
+</html>

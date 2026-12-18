@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visitor Registration — ExpoSphere International Exhibition Platform</title>
+  <meta name="description" content="Book your official visitor or VIP delegate pass across ExpoSphere international trade fairs, explore keynote tracks, and unlock express QR check-in.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item active" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       1. HERO — Delegate Arrival Concierge & Digital Pass Preview
+       ===================================================================== -->
+  <header class="position-relative overflow-hidden" style="background: linear-gradient(180deg, #0B2344 0%, #10264B 100%); color: #FFFFFF; padding-top: 7.5rem; padding-bottom: 4rem;">
+    <div style="position: absolute; inset: 0; background: radial-gradient(circle at 82% 20%, rgba(91, 33, 182, 0.28), transparent 52%); pointer-events: none;"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row g-5 align-items-center mb-4">
+        <div class="col-lg-6 text-start">
+          <div class="hero-eyebrow text-start justify-content-start mb-3">Visitor &amp; Delegate Passes • 2027 Season</div>
+          <h1 class="display-4 font-heading fw-bold text-white mb-3" style="line-height: 1.08;">
+            Experience Every Innovation.<br>
+            Plan Your <span style="color: #C4B5FD;">Exhibition Visit.</span>
+          </h1>
+          <p class="text-white-50 mb-4" style="font-size: 1.04rem; max-width: 52ch;">
+            Secure your official delegate credentials across 8 global trade fairs, unlock keynote plenary tracks, and step directly onto exhibition floors with instant QR check-in.
+          </p>
+          <div class="hero-ctas justify-content-start mb-4">
+            <a href="#visitor-registration-section" class="btn-expo-primary">Book Visitor Pass <i class="bi bi-arrow-right"></i></a>
+            <a href="#pass-tiers" class="btn-expo-outline">Compare Pass Tiers</a>
+          </div>
+          <div class="d-flex flex-wrap gap-4 pt-1 small text-white-50">
+            <span><i class="bi bi-qr-code me-1" style="color: #C4B5FD;"></i>Instant Digital QR Badge</span>
+            <span><i class="bi bi-calendar2-check me-1" style="color: #C4B5FD;"></i>8 International Exhibitions</span>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="rounded-4 overflow-hidden shadow-lg position-relative border border-light border-opacity-25 team-wave-card" style="height: 415px;">
+            <img src="assets/images/visitor-reg-hero.jpg" alt="International Delegates Inside Convention Check-In Atrium" class="w-100 h-100" style="object-fit: cover; animation: skybridgeWalk 18s ease-in-out infinite alternate;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,35,68,0) 56%, rgba(11,35,68,0.90) 100%); pointer-events: none;"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 d-flex flex-wrap justify-content-between align-items-end gap-2">
+              <div>
+                <span class="badge rounded-pill mb-1" style="background: #5B21B6; color: #FFFFFF;">EXPRESS ATRIUM ACCESS</span>
+                <div class="font-heading fw-bold text-white fs-5">Fast-Track Digital Badge Kiosks</div>
+              </div>
+              <small class="text-white-50"><i class="bi bi-globe me-1"></i>Geneva • Frankfurt • Singapore • Tokyo</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-strip px-0">
+        <div class="hero-strip-inner">
+          <div class="hero-strip-item"><div class="hero-strip-icon"><i class="bi bi-cpu"></i></div><div><h6>Live Product Demos</h6><p>Explore hands-on industry breakthroughs</p></div></div>
+          <div class="hero-strip-item"><div class="hero-strip-icon"><i class="bi bi-mic"></i></div><div><h6>Keynote Summits</h6><p>Access plenary talks &amp; expert forums</p></div></div>
+          <div class="hero-strip-item"><div class="hero-strip-icon"><i class="bi bi-people"></i></div><div><h6>Curated Networking</h6><p>Connect directly with global exhibitors</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. WHY VISIT — Asymmetric Interactive Visitor Benefits
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-start reveal">
+        <div class="col-lg-5">
+          <span class="eyebrow-label mb-2">02 / Why Attend</span>
+          <h2 class="section-title mb-3">A Full-Spectrum Trade Fair <span class="heading-dual-accent">Experience.</span></h2>
+          <p class="text-secondary mb-4">
+            Every ExpoSphere badge connects you with verified global manufacturers, interactive engineering pavilions, and executive policy stages under one roof.
+          </p>
+          <div class="rounded-4 overflow-hidden shadow position-relative" style="height: 380px;">
+            <img id="whyVisitImg" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Emerging Technologies on Exhibition Floor" class="w-100 h-100" style="object-fit: cover;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,35,68,0) 48%, rgba(11,35,68,0.92) 100%); pointer-events: none;"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-4 text-white">
+              <small class="text-uppercase fw-bold d-block mb-1" style="color: #C4B5FD; letter-spacing: 0.08em;" id="whyVisitEyebrow">01 • Innovation Discovery</small>
+              <h5 class="font-heading fw-bold mb-1" id="whyVisitCaptionTitle">Explore Next-Generation Technologies</h5>
+              <p class="small text-white-50 mb-0" id="whyVisitCaptionMeta">Test live industrial hardware, AI systems, and enterprise tooling before market release.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div id="whyVisitList">
+            <div class="why-exhibit-row active"
+              data-eyebrow="01 • Innovation Discovery"
+              data-title="Explore Next-Generation Technologies"
+              data-meta="Test live industrial hardware, AI systems, and enterprise tooling before market release."
+              data-img="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">01</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Emerging Innovations</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Walk themed technology and manufacturing halls to benchmark rival suppliers and discover breakthrough solutions first-hand.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="02 • Keynote Plenaries"
+              data-title="Insights From Global Industry Pioneers"
+              data-meta="Reserve seats for engineering tracks, policy panels, and main-stage product keynotes."
+              data-img="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">02</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Keynote Plenaries</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Hear directly from chief engineers, founders, and regulators across main plenary auditoriums and curated technical roundtables.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="03 • Live Demonstrations"
+              data-title="Tactile Engineering &amp; Arena Demos"
+              data-meta="Inspect operational robotics cells, autonomous EV platforms, and surgical instrumentation."
+              data-img="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">03</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Live Demonstrations</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Experience working machinery and product workflows up close alongside lead technical engineers ready for deep-dive Q&amp;A.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-eyebrow="04 • Global Networking"
+              data-title="Structured B2B &amp; Delegate Meetings"
+              data-meta="Schedule 1-on-1 supplier briefings inside dedicated concourse meeting lounges."
+              data-img="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=900&q=80">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">04</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="font-heading fw-bold mb-0 why-exhibit-title">Industry Networking</h3>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="text-secondary mb-0">Build high-value international partnerships with fellow buyers, institutional investors, and verified trade delegations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       3. PASS TIERS — Interactive Visitor & Delegate Credentials
+       ===================================================================== -->
+  <section id="pass-tiers" class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">03 / Pass Credentials</span>
+          <h2 class="section-title mb-0">Select Your Exhibition <span class="heading-dual-accent">Access Pass.</span></h2>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <p class="small text-secondary mb-0">Click any credential below to pre-select your pass inside Step 2 of the registration form.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 reveal">
+        <!-- Day Visitor Pass -->
+        <div class="col-lg-4">
+          <div class="booth-option-card" data-pass-option="Day Visitor" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="120" viewBox="0 0 210 120" fill="none">
+                  <rect x="30" y="16" width="150" height="86" rx="10" fill="#142C52" stroke="#C4B5FD" stroke-width="1.8"/>
+                  <circle cx="62" cy="46" r="13" fill="#5B21B6" stroke="#FFFFFF" stroke-width="1.4"/>
+                  <rect x="86" y="36" width="74" height="8" rx="4" fill="#FFFFFF" opacity="0.85"/>
+                  <rect x="86" y="51" width="52" height="6" rx="3" fill="#C4B5FD" opacity="0.7"/>
+                  <rect x="46" y="75" width="118" height="14" rx="4" fill="rgba(196,181,253,0.18)"/>
+                  <text x="105" y="85" text-anchor="middle" fill="#C4B5FD" font-size="8.5" font-weight="700" letter-spacing="1.5">SINGLE-DAY FLOOR ACCESS</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: #10264B; color: #FFFFFF;">1 Show Day • Hall Entry</span>
+                <span class="pass-selected-badge badge rounded-pill d-none" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Day Visitor Pass</h4>
+              <p class="small text-secondary mb-3">Designed for regional industry professionals visiting exhibition halls, product pods, and open floor demonstrations for a single day.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Full access to Halls A–D showcase floor</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Digital floor map &amp; exhibitor directory</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Instant QR badge for fast check-in</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-outline w-100 pass-select-trigger">Select Day Visitor Pass</button>
+          </div>
+        </div>
+
+        <!-- Full Business Pass -->
+        <div class="col-lg-4">
+          <div class="booth-option-card selected" data-pass-option="Business Pass" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="120" viewBox="0 0 210 120" fill="none">
+                  <rect x="26" y="14" width="158" height="90" rx="10" fill="#142C52" stroke="#C6FF00" stroke-width="2"/>
+                  <rect x="26" y="14" width="158" height="22" rx="10" fill="#5B21B6"/>
+                  <circle cx="58" cy="60" r="14" fill="#1D4F91" stroke="#FFFFFF" stroke-width="1.5"/>
+                  <rect x="84" y="48" width="80" height="9" rx="4" fill="#FFFFFF" opacity="0.9"/>
+                  <rect x="84" y="64" width="58" height="6" rx="3" fill="#C4B5FD" opacity="0.8"/>
+                  <text x="105" y="29" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="700" letter-spacing="1.6">ALL-DAYS BUSINESS BADGE</text>
+                  <text x="105" y="94" text-anchor="middle" fill="#C6FF00" font-size="8" font-weight="700" letter-spacing="1.2">HALLS + KEYNOTE SESSIONS</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: #EDE9FE; color: #5B21B6;">Full Event • Plenaries Included</span>
+                <span class="pass-selected-badge badge rounded-pill" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Full Business Pass</h4>
+              <p class="small text-secondary mb-3">Complete multi-day trade credential covering all exhibition halls, keynote plenary sessions, technical panels, and exhibitor matchmaking.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Unlimited multi-day entrance across all halls</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Plenary keynotes &amp; technical conference tracks</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Direct exhibitor meeting scheduler access</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-primary w-100 pass-select-trigger">Selected: Business Pass</button>
+          </div>
+        </div>
+
+        <!-- VIP Executive Delegate -->
+        <div class="col-lg-4">
+          <div class="booth-option-card" data-pass-option="VIP Delegate" role="button" tabindex="0">
+            <div>
+              <div class="booth-blueprint-box" aria-hidden="true">
+                <svg width="210" height="120" viewBox="0 0 210 120" fill="none">
+                  <rect x="26" y="14" width="158" height="90" rx="10" fill="#1E1B4B" stroke="#C4B5FD" stroke-width="2"/>
+                  <circle cx="58" cy="54" r="14" fill="#5B21B6" stroke="#C6FF00" stroke-width="1.6"/>
+                  <rect x="84" y="42" width="80" height="9" rx="4" fill="#FFFFFF"/>
+                  <rect x="84" y="58" width="54" height="6" rx="3" fill="#C4B5FD"/>
+                  <rect x="42" y="80" width="126" height="14" rx="4" fill="#5B21B6"/>
+                  <text x="105" y="90" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="700" letter-spacing="1.5">VIP CONCIERGE &amp; LOUNGES</text>
+                </svg>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill" style="background: linear-gradient(90deg, #5B21B6 0%, #10264B 100%); color: #FFFFFF;">Priority Express • Hospitality</span>
+                <span class="pass-selected-badge badge rounded-pill d-none" style="background: #5B21B6; color: #FFFFFF;"><i class="bi bi-check2 me-1"></i>Selected</span>
+              </div>
+              <h4 class="font-heading fw-bold mb-2">Executive VIP Delegate</h4>
+              <p class="small text-secondary mb-3">All-access leadership credential offering fast-track arrival, VIP hospitality lounges, reserved front-row plenary seating, and curated buyer roundtables.</p>
+              <ul class="list-unstyled small text-secondary d-grid gap-1 mb-4">
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Dedicated VIP express lane &amp; concierge check-in</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Executive B2B hospitality lounges &amp; dining</li>
+                <li><i class="bi bi-check2 me-1" style="color: #5B21B6;"></i>Front-row keynote seating &amp; invitation visa pack</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-expo-outline w-100 pass-select-trigger">Select VIP Delegate Pass</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       4. VISITOR PASS REGISTRATION — 3-Step Interactive Form + Digital Pass
+       ===================================================================== -->
+  <section id="visitor-registration-section" class="discover-section section-pad">
+    <div class="container" style="max-width: 960px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">04 / Visitor Pass Booking</span>
+        <h2 class="section-title mb-2">Book Your Official <span class="heading-dual-accent">Visitor Pass.</span></h2>
+        <p class="text-secondary mb-0">Complete the three-step registration below to generate your digital exhibition badge.</p>
+      </div>
+
+      <!-- Progress Bar & Stepper -->
+      <div class="mb-4 reveal" id="vrProgressWrapper">
+        <div class="d-flex justify-content-between small fw-bold mb-2">
+          <span style="color: #5B21B6;" id="vrStepLabel">Step 01 of 03 — Delegate Profile</span>
+          <span class="text-muted" id="vrProgressPct">33% Complete</span>
+        </div>
+        <div class="progress rounded-pill mb-3" style="height: 8px; background: var(--bg-surface-alt);">
+          <div id="vrProgressBar" class="progress-bar rounded-pill" style="width: 33%; background: #5B21B6; transition: width 0.35s ease;"></div>
+        </div>
+        <div class="reg-stepper-bar three-steps">
+          <div class="reg-step-pill active" data-vr-indicator="1">
+            <small class="d-block opacity-75 fw-bold">STEP 01</small>
+            <strong class="small">Delegate Profile</strong>
+          </div>
+          <div class="reg-step-pill" data-vr-indicator="2">
+            <small class="d-block opacity-75 fw-bold">STEP 02</small>
+            <strong class="small">Exhibition &amp; Pass</strong>
+          </div>
+          <div class="reg-step-pill" data-vr-indicator="3">
+            <small class="d-block opacity-75 fw-bold">STEP 03</small>
+            <strong class="small">Review &amp; Issue Pass</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Card -->
+      <form id="visitorRegForm" class="p-4 p-md-5 rounded-4 shadow-sm reveal" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);" novalidate>
+
+        <!-- STEP 1: DELEGATE PROFILE -->
+        <div class="vr-step-pane" data-vr-pane="1">
+          <h4 class="font-heading fw-bold mb-1">Delegate Profile</h4>
+          <p class="small text-secondary mb-4">Your name, title, and organization will appear on your official exhibition badge.</p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="vrFullName" class="form-label small fw-bold">Full Name *</label>
+              <input type="text" id="vrFullName" class="form-control" placeholder="e.g. Marcus Lindqvist" required>
+              <div class="invalid-feedback">Please enter your full name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrJobTitle" class="form-label small fw-bold">Job Title / Profession *</label>
+              <input type="text" id="vrJobTitle" class="form-control" placeholder="e.g. Head of Procurement" required>
+              <div class="invalid-feedback">Please enter your job title or role.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrEmail" class="form-label small fw-bold">Work Email Address *</label>
+              <input type="email" id="vrEmail" class="form-control" placeholder="marcus@company.com" required>
+              <div class="invalid-feedback">Please provide a valid email address for QR pass delivery.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrPhone" class="form-label small fw-bold">Mobile / Contact Phone *</label>
+              <input type="tel" id="vrPhone" class="form-control" placeholder="+41 22 555 0199" required>
+              <div class="invalid-feedback">Please enter a valid contact phone number (minimum 7 digits).</div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrCompany" class="form-label small fw-bold">Company / Organization *</label>
+              <input type="text" id="vrCompany" class="form-control" placeholder="e.g. Nordic Automation Systems" required>
+              <div class="invalid-feedback">Please enter your organization name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrCountry" class="form-label small fw-bold">Country / Region *</label>
+              <input type="text" id="vrCountry" class="form-control" placeholder="e.g. Sweden" required>
+              <div class="invalid-feedback">Please enter your country or region.</div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-end mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-primary px-4" data-vr-next="2">Continue to Exhibition &amp; Pass <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 2: EXHIBITION & PASS SELECTION -->
+        <div class="vr-step-pane d-none" data-vr-pane="2">
+          <h4 class="font-heading fw-bold mb-1">Exhibition &amp; Pass Selection</h4>
+          <p class="small text-secondary mb-4">Choose the international exhibition you will attend and confirm your badge credential.</p>
+          <div class="row g-3">
+            <div class="col-md-7">
+              <label for="vrEventSelect" class="form-label small fw-bold">Select Exhibition *</label>
+              <select id="vrEventSelect" class="form-select" required></select>
+              <div class="invalid-feedback">Please select an exhibition.</div>
+            </div>
+            <div class="col-md-5">
+              <label for="vrPassTypeSelect" class="form-label small fw-bold">Pass Tier *</label>
+              <select id="vrPassTypeSelect" class="form-select" required>
+                <option value="Day Visitor">Day Visitor Pass (Single Day)</option>
+                <option value="Business Pass" selected>Full Business Pass (All Days + Plenaries)</option>
+                <option value="VIP Delegate">Executive VIP Delegate (Express + Lounges)</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <div class="p-3 rounded-3 d-flex flex-wrap justify-content-between align-items-center gap-2 small" id="vrEventSummary" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="vrVisitWindow" class="form-label small fw-bold">Preferred Attendance Schedule *</label>
+              <select id="vrVisitWindow" class="form-select" required>
+                <option value="All Exhibition Days">All Exhibition Days</option>
+                <option value="Day 1 — Opening &amp; Keynote Plenary">Day 1 — Opening &amp; Keynote Plenary</option>
+                <option value="Day 2–3 — Technical &amp; B2B Sessions">Day 2–3 — Technical &amp; B2B Sessions</option>
+                <option value="Final Day Showcase">Final Day Showcase</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="vrGroupSize" class="form-label small fw-bold">Delegation / Team Size</label>
+              <select id="vrGroupSize" class="form-select">
+                <option value="Individual Delegate (1 Pass)">Individual Delegate (1 Pass)</option>
+                <option value="Team Delegation (2–5 Passes)">Team Delegation (2–5 Passes)</option>
+                <option value="Enterprise Delegation (6+ Passes)">Enterprise Delegation (6+ Passes)</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label small fw-bold d-block">Key Exhibition Tracks of Interest</label>
+              <div class="d-flex flex-wrap gap-3">
+                <div class="form-check">
+                  <input class="form-check-input vr-interest-chk" type="checkbox" value="AI &amp; Robotics" id="intAi" checked>
+                  <label class="form-check-label small" for="intAi">AI &amp; Robotics</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input vr-interest-chk" type="checkbox" value="Smart Manufacturing" id="intMfg">
+                  <label class="form-check-label small" for="intMfg">Smart Manufacturing</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input vr-interest-chk" type="checkbox" value="Healthcare &amp; MedTech" id="intMed">
+                  <label class="form-check-label small" for="intMed">Healthcare &amp; MedTech</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input vr-interest-chk" type="checkbox" value="Automotive &amp; EV" id="intEv">
+                  <label class="form-check-label small" for="intEv">Automotive &amp; EV</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input vr-interest-chk" type="checkbox" value="Clean Energy" id="intEnergy">
+                  <label class="form-check-label small" for="intEnergy">Clean Energy</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between mt-4 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-outline px-4" data-vr-prev="1"><i class="bi bi-arrow-left me-1"></i> Previous</button>
+            <button type="button" class="btn-expo-primary px-4" data-vr-next="3">Review &amp; Issue Pass <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 3: REVIEW & ISSUE DIGITAL PASS -->
+        <div class="vr-step-pane d-none" data-vr-pane="3">
+          <h4 class="font-heading fw-bold mb-1">Review &amp; Issue Visitor Pass</h4>
+          <p class="small text-secondary mb-4">Confirm your delegate credentials below before generating your instant QR pass.</p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 h-100" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <small class="fw-bold text-uppercase" style="color: #5B21B6;">01 • Delegate Profile</small>
+                  <button type="button" class="btn btn-sm p-0 fw-bold text-decoration-underline" style="color: #5B21B6; background: none; border: 0;" data-vr-jump="1">Edit</button>
+                </div>
+                <div class="small d-grid gap-1" id="vrReviewVisitorBlock"></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 h-100" style="background: var(--bg-surface-alt); border: 1px solid var(--border-subtle);">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <small class="fw-bold text-uppercase" style="color: #5B21B6;">02 • Exhibition &amp; Pass</small>
+                  <button type="button" class="btn btn-sm p-0 fw-bold text-decoration-underline" style="color: #5B21B6; background: none; border: 0;" data-vr-jump="2">Edit</button>
+                </div>
+                <div class="small d-grid gap-1" id="vrReviewPassBlock"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="vrTermsCheck" required>
+            <label class="form-check-label small text-secondary" for="vrTermsCheck">
+              I verify my registration details are accurate and agree to the ExpoSphere Delegate Code of Conduct. *
+            </label>
+            <div class="invalid-feedback">Please accept the delegate terms before generating your pass.</div>
+          </div>
+
+          <div class="d-flex justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+            <button type="button" class="btn-expo-outline px-4" data-vr-prev="2"><i class="bi bi-arrow-left me-1"></i> Previous</button>
+            <button type="submit" class="btn-expo-primary px-5">Generate Digital Visitor Pass <i class="bi bi-qr-code-scan ms-1"></i></button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Issued Digital Pass Confirmation -->
+      <div id="vrConfirmationPanel" class="d-none">
+        <div class="visitor-digital-ticket p-4 p-md-5 mb-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-8">
+              <span class="badge rounded-pill mb-2" style="background: #5B21B6; color: #FFFFFF;" id="vrTicketTierBadge">BUSINESS PASS</span>
+              <h3 class="font-heading fw-bold text-white mb-1" id="vrTicketEvent">Global Tech Expo 2027</h3>
+              <p class="small text-white-50 mb-4" id="vrTicketVenue">Frankfurt Messe, Frankfurt, Germany • Mar 18–21, 2027</p>
+              <div class="row g-3 small" id="vrTicketDetails"></div>
+            </div>
+            <div class="col-md-4 text-center">
+              <div class="bg-white p-3 rounded-4 d-inline-block shadow">
+                <svg width="116" height="116" viewBox="0 0 116 116" fill="none" aria-label="Visitor Digital Pass QR Code">
+                  <rect width="116" height="116" fill="#FFFFFF"/>
+                  <rect x="8" y="8" width="28" height="28" rx="3" stroke="#0B2344" stroke-width="4" fill="none"/>
+                  <rect x="16" y="16" width="12" height="12" fill="#5B21B6"/>
+                  <rect x="80" y="8" width="28" height="28" rx="3" stroke="#0B2344" stroke-width="4" fill="none"/>
+                  <rect x="88" y="16" width="12" height="12" fill="#5B21B6"/>
+                  <rect x="8" y="80" width="28" height="28" rx="3" stroke="#0B2344" stroke-width="4" fill="none"/>
+                  <rect x="16" y="88" width="12" height="12" fill="#5B21B6"/>
+                  <rect x="46" y="12" width="10" height="10" fill="#0B2344"/>
+                  <rect x="62" y="24" width="10" height="10" fill="#0B2344"/>
+                  <rect x="46" y="44" width="24" height="24" rx="4" fill="#5B21B6"/>
+                  <rect x="12" y="50" width="14" height="14" fill="#0B2344"/>
+                  <rect x="86" y="50" width="14" height="14" fill="#0B21B6"/>
+                  <rect x="52" y="84" width="12" height="12" fill="#0B2344"/>
+                  <rect x="74" y="78" width="16" height="16" fill="#0B2344"/>
+                  <rect x="94" y="94" width="12" height="12" fill="#5B21B6"/>
+                </svg>
+                <div class="fw-bold mt-2" style="color: #0B2344; font-size: 0.78rem; letter-spacing: 0.08em;" id="vrTicketRef">EXP-VIS-4821</div>
+              </div>
+              <small class="d-block text-white-50 mt-2">Frontend Demo Pass Preview</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <button type="button" id="vrPrintPassBtn" class="btn-expo-primary"><i class="bi bi-printer me-1"></i> Print / Save Badge</button>
+          <a href="events.html" class="btn-expo-outline">Browse Event Schedule</a>
+          <button type="button" id="vrResetNewBtn" class="btn-expo-outline">Register Another Visitor</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       5. VISITOR JOURNEY — Horizontal 4-Stage Timeline
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">05 / Visit Workflow</span>
+        <h2 class="section-title mb-0">Seamless Arrival From <span class="heading-dual-accent">Booking to Hall Entry.</span></h2>
+      </div>
+
+      <div class="journey-timeline-wrap reveal">
+        <div class="journey-rail"></div>
+        <div class="row g-4 text-center">
+          <div class="col-6 col-lg-3 journey-step">
+            <div class="journey-node mx-auto mb-3">01</div>
+            <h6 class="font-heading fw-bold mb-1">Choose Exhibition</h6>
+            <p class="small text-secondary mb-0">Select your city, exhibition dates, and Day, Business, or VIP badge tier.</p>
+          </div>
+          <div class="col-6 col-lg-3 journey-step">
+            <div class="journey-node mx-auto mb-3">02</div>
+            <h6 class="font-heading fw-bold mb-1">Instant Digital Pass</h6>
+            <p class="small text-secondary mb-0">Generate your digital QR pass immediately with venue access credentials.</p>
+          </div>
+          <div class="col-6 col-lg-3 journey-step">
+            <div class="journey-node mx-auto mb-3">03</div>
+            <h6 class="font-heading fw-bold mb-1">Express Check-In</h6>
+            <p class="small text-secondary mb-0">Scan at automated atrium kiosks for instant lanyard badge printing.</p>
+          </div>
+          <div class="col-6 col-lg-3 journey-step">
+            <div class="journey-node mx-auto mb-3">04</div>
+            <h6 class="font-heading fw-bold mb-1">Explore &amp; Connect</h6>
+            <p class="small text-secondary mb-0">Navigate industry halls, attend plenaries, and meet flagship exhibitors.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       6. FAQ — Visitor Registration Questions
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container" style="max-width: 860px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">06 / Visitor FAQs</span>
+        <h2 class="section-title mb-0">Helpful Details Before <span class="heading-dual-accent">You Attend.</span></h2>
+      </div>
+      <div class="accordion reveal" id="vrFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#vrFaq1">Can I use my digital QR badge directly at the venue entrance?</button></h2>
+          <div id="vrFaq1" class="accordion-collapse collapse show" data-bs-parent="#vrFaqAccordion"><div class="accordion-body">Yes. Scan your generated QR credential at any Express Atrium Check-In kiosk to print your physical lanyard badge in under 15 seconds.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#vrFaq2">What is the difference between a Day Visitor Pass and a Business Pass?</button></h2>
+          <div id="vrFaq2" class="accordion-collapse collapse" data-bs-parent="#vrFaqAccordion"><div class="accordion-body">Day Visitor passes grant exhibition hall floor entry for a single day, whereas Full Business Passes include unlimited multi-day access plus keynote plenary auditoriums and the B2B meeting scheduler.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#vrFaq3">Can I register a team delegation or change my selected exhibition later?</button></h2>
+          <div id="vrFaq3" class="accordion-collapse collapse" data-bs-parent="#vrFaqAccordion"><div class="accordion-body">Select your team delegation size in Step 2 or submit additional colleagues cleanly using "Register Another Visitor" after issuing your first badge.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#vrFaq4">Does the Executive VIP Delegate pass provide business visa invitation support?</button></h2>
+          <div id="vrFaq4" class="accordion-collapse collapse" data-bs-parent="#vrFaqAccordion"><div class="accordion-body">Yes. Executive VIP Delegate registrations include priority concierge support for official international exhibition invitation letters.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/visitor-registration.js"></script>
+</body>
+</html>

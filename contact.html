@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — ExpoSphere Communication Centre</title>
+  <meta name="description" content="Contact ExpoSphere for visitor passes, exhibitor booth reservations, sponsorship proposals, and event assistance.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar contact-top-nav" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       1. CONTACT HERO — Asymmetric Overlapping Architectural Split-Canvas
+       ===================================================================== -->
+  <header class="contact-overlap-hero">
+    <div class="contact-hero-corner" aria-hidden="true"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row align-items-center g-4 g-lg-0">
+        <!-- Left Copy Sitting Inside Deep Navy 63% Zone -->
+        <div class="col-lg-6 contact-overlap-copy text-start">
+          <div class="hero-eyebrow text-start justify-content-start mb-3">ExpoSphere Communication Centre</div>
+          <h1 class="display-4 font-heading fw-bold text-white mb-3" style="line-height: 1.08;">
+            <span style="color: #C4B5FD;">Let's Connect</span> —<br>
+            Your Next Opportunity Starts Here.
+          </h1>
+          <p class="text-white-50 mb-4" style="font-size: 1rem; max-width: 46ch;">
+            Reach our dedicated visitor concierge, exhibitor operations desk, and global sponsorship strategists across 40+ international trade hubs.
+          </p>
+          <div class="hero-ctas justify-content-start mb-4">
+            <a href="#contact-form-section" class="btn-expo-primary">Send an Enquiry <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="d-flex flex-wrap gap-4 pt-2 small text-white-50">
+            <span><i class="bi bi-envelope me-1" style="color: #C4B5FD;"></i>global@exposphere-events.com</span>
+            <span><i class="bi bi-telephone me-1" style="color: #C4B5FD;"></i>+41 22 555 0194</span>
+          </div>
+        </div>
+
+        <!-- Right Overlapping Photo Crossing Seam Onto Light Surface -->
+        <div class="col-lg-6">
+          <div class="contact-overlap-photo-wrap">
+            <div class="contact-overlap-photo">
+              <img src="assets/images/contact-hero-concierge.jpg" alt="ExpoSphere International Convention Concierge Desk">
+            </div>
+            <a href="events.html" class="contact-overlap-badge">
+              <span>Explore Events</span>
+              <span class="contact-overlap-badge-icon"><i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. CHOOSE HOW WE CAN HELP — 4 Photo-Backed Enquiry Portals (Homepage .exp-card Style)
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">02 / Enquiry Pathways</span>
+          <h2 class="section-title mb-0">How Can We <span class="heading-dual-accent">Assist You?</span></h2>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <p class="small text-secondary mb-0">Choose an enquiry track below to pre-select the specialist team inside our contact form.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 reveal">
+        <div class="col-md-6 col-lg-3">
+          <div class="exp-card" style="min-height: 315px;">
+            <img src="assets/images/visitor-reg-hero.jpg" alt="Visitor Registration Support">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">01 • VISITORS</span>
+              <div>
+                <h5 class="mb-1">Visitor Enquiries</h5>
+                <p class="small mb-3">Passes, registration, keynote access &amp; venue arrival details.</p>
+                <button type="button" class="btn-expo-primary btn-sm py-2 w-100 pathway-select-btn" data-enquiry="Visitor Enquiries">Visitor Support <i class="bi bi-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="exp-card" style="min-height: 315px;">
+            <img src="assets/images/exhibitor-pavilion-showcase.jpg" alt="Exhibitor Booth Relations">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">02 • EXHIBITORS</span>
+              <div>
+                <h5 class="mb-1">Exhibitor Enquiries</h5>
+                <p class="small mb-3">Booth availability, floor blueprints &amp; rigging logistics.</p>
+                <button type="button" class="btn-expo-primary btn-sm py-2 w-100 pathway-select-btn" data-enquiry="Exhibitor Enquiries">Exhibitor Support <i class="bi bi-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="exp-card" style="min-height: 315px;">
+            <img src="assets/images/sponsorship-hero-stage.jpg" alt="Sponsorship and Brand Visibility">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">03 • PARTNERS</span>
+              <div>
+                <h5 class="mb-1">Sponsorships</h5>
+                <p class="small mb-3">Plenary branding, VIP suites &amp; partnership proposals.</p>
+                <button type="button" class="btn-expo-primary btn-sm py-2 w-100 pathway-select-btn" data-enquiry="Sponsorship &amp; Partnerships">Partner Enquiries <i class="bi bi-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="exp-card" style="min-height: 315px;">
+            <img src="assets/images/gallery-hero-networking.jpg" alt="Press and General Assistance">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">04 • PRESS &amp; HELP</span>
+              <div>
+                <h5 class="mb-1">General Enquiries</h5>
+                <p class="small mb-3">Press accreditation, speaker schedules &amp; platform support.</p>
+                <button type="button" class="btn-expo-primary btn-sm py-2 w-100 pathway-select-btn" data-enquiry="General Enquiries">General Support <i class="bi bi-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       3. MAIN CONTACT SECTION — Architectural Split Concierge Card + Form
+       ===================================================================== -->
+  <section id="contact-form-section" class="events-section section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-stretch reveal">
+        <div class="col-lg-5">
+          <div class="p-4 p-md-5 rounded-4 h-100 d-flex flex-column justify-content-between text-white" style="background: linear-gradient(160deg, #0B2344 0%, #10264B 58%, #3B1275 100%); border: 1px solid rgba(196, 181, 253, 0.25); box-shadow: var(--shadow-lg);">
+            <div>
+              <span class="eyebrow-label mb-2" style="color: #C4B5FD;">03 / Direct Contact</span>
+              <h2 class="section-title text-white mb-3">We're Here to Make <span style="color: #C4B5FD;">Things Easier.</span></h2>
+              <p class="small text-white-50 mb-4">Select an enquiry category and share your requirements. Our concierge responds to every message within one business day.</p>
+              <div class="rounded-4 overflow-hidden mb-4 border border-light border-opacity-25" style="height: 185px;">
+                <img src="assets/images/contact-hero-concierge.jpg" alt="ExpoSphere Geneva Communication Concierge" class="w-100 h-100" style="object-fit: cover;">
+              </div>
+            </div>
+            <div class="d-grid gap-3 pt-3 border-top" style="border-color: rgba(255,255,255,0.16) !important;">
+              <div class="d-flex align-items-center gap-3">
+                <span class="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0" style="width: 38px; height: 38px; background: rgba(196,181,253,0.16); color: #C4B5FD;"><i class="bi bi-envelope"></i></span>
+                <div><small class="text-white-50 d-block">Email Concierge</small><strong class="small">global@exposphere-events.com</strong></div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span class="d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0" style="width: 38px; height: 38px; background: rgba(196,181,253,0.16); color: #C4B5FD;"><i class="bi bi-telephone"></i></span>
+                <div><small class="text-white-50 d-block">Phone Desk (Geneva HQ)</small><strong class="small">+41 22 555 0194 • Mon–Fri 08:30–18:00 CET</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form id="mainContactForm" class="p-4 p-md-5 rounded-4 shadow-sm needs-validation" style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-top: 4px solid #5B21B6;" novalidate>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom" style="border-color: var(--border-subtle) !important;">
+              <div>
+                <h5 class="font-heading fw-bold mb-0">Submit Your Enquiry</h5>
+                <small class="text-secondary">Routed directly to the specialist Geneva or regional exhibition desk</small>
+              </div>
+              <span class="badge rounded-pill px-3 py-2" style="background: #1D4F91; color: #FFFFFF;">Avg. Reply &lt; 24h</span>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label small fw-bold">Full Name *</label><input type="text" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Company / Organization</label><input type="text" class="form-control"></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Email Address *</label><input type="email" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label small fw-bold">Phone Number *</label><input type="tel" class="form-control" required></div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Enquiry Type</label>
+                <select id="contactEnquiryType" class="form-select">
+                  <option>General Enquiries</option>
+                  <option>Visitor Enquiries</option>
+                  <option>Exhibitor Enquiries</option>
+                  <option>Sponsorship &amp; Partnerships</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Related Exhibition</label>
+                <select class="form-select">
+                  <option>Global Tech Expo 2027</option>
+                  <option>International Manufacturing Summit</option>
+                  <option>MedTech Innovation Fair</option>
+                  <option>AgriWorld Trade Exhibition</option>
+                </select>
+              </div>
+              <div class="col-12"><label class="form-label small fw-bold">Subject *</label><input type="text" class="form-control" required></div>
+              <div class="col-12"><label class="form-label small fw-bold">Message *</label><textarea class="form-control" rows="4" required></textarea></div>
+              <div class="col-12"><button type="submit" class="btn-expo-primary w-100">Submit Enquiry <i class="bi bi-arrow-right"></i></button></div>
+            </div>
+          </form>
+          <div id="contactFormSuccess" class="p-5 rounded-4 text-center d-none" style="background: var(--bg-surface); border: 2px solid #5B21B6;">
+            <i class="bi bi-check-circle-fill fs-1 mb-3 d-block expo-accent-text"></i>
+            <h4 class="font-heading fw-bold">Demo Enquiry Received</h4>
+            <p class="text-secondary mb-0">Thank you for contacting ExpoSphere. In a live deployment, your message would be routed to the selected department.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       4. DEPARTMENT DIRECTORY — Asymmetric Editorial Desk Selector
+       ===================================================================== -->
+  <section class="discover-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">04 / Departmental Directory</span>
+          <h2 class="section-title mb-0">The Right Team for <span class="heading-dual-accent">Every Enquiry.</span></h2>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <p class="small text-secondary mb-0">Inspect each specialist desk below or route directly into the contact form.</p>
+        </div>
+      </div>
+
+      <div class="row g-5 align-items-center reveal">
+        <div class="col-lg-5">
+          <div class="p-4 rounded-4 text-white" style="background: #0B2344; border: 1px solid rgba(196, 181, 253, 0.25); box-shadow: var(--shadow-lg);">
+            <div class="rounded-4 overflow-hidden mb-3" style="height: 230px;">
+              <img id="deptSpotlightImg" src="assets/images/visitor-reg-hero.jpg" alt="Specialist Concierge Team" class="w-100 h-100" style="object-fit: cover;">
+            </div>
+            <span class="badge rounded-pill mb-2" style="background: #5B21B6; color: #FFFFFF;" id="deptSpotlightSla">VISITOR DESK • &lt; 6H RESPONSE</span>
+            <h4 class="font-heading fw-bold text-white mb-2" id="deptSpotlightTitle">Delegate &amp; Visitor Concierge</h4>
+            <p class="small text-white-50 mb-3" id="deptSpotlightDesc">Handles badge registrations, official invitation visa letters, keynote seating tiers, and group delegate credential transfers.</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 border-top" style="border-color: rgba(255,255,255,0.14) !important;">
+              <small class="text-white-50" id="deptSpotlightEmail">visitors@exposphere-events.com</small>
+              <button type="button" id="deptRouteBtn" class="btn-expo-primary btn-sm py-2 px-3 pathway-select-btn" data-enquiry="Visitor Enquiries">Route Enquiry <i class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div id="contactDeptList">
+            <div class="why-exhibit-row active"
+              data-sla="VISITOR DESK • < 6H RESPONSE"
+              data-title="Delegate & Visitor Concierge"
+              data-desc="Handles badge registrations, official invitation visa letters, keynote seating tiers, and group delegate credential transfers."
+              data-email="visitors@exposphere-events.com"
+              data-enquiry="Visitor Enquiries"
+              data-img="assets/images/visitor-reg-hero.jpg">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">01</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h4 class="font-heading fw-bold mb-0 why-exhibit-title">Delegate &amp; Visitor Concierge</h4>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="small text-secondary mb-0">Badge registration, invitation visa letters, keynote schedules, and group pass transfers.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-sla="EXHIBITOR OPS • < 4H RESPONSE"
+              data-title="Floor Plan & Booth Relations"
+              data-desc="Coordinates island booth allocations, overhead CAD truss rigging approvals, three-phase power drops, and heavy freight gate slots."
+              data-email="exhibitors@exposphere-events.com"
+              data-enquiry="Exhibitor Enquiries"
+              data-img="assets/images/exhibitor-pavilion-showcase.jpg">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">02</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h4 class="font-heading fw-bold mb-0 why-exhibit-title">Floor Plan &amp; Booth Relations</h4>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="small text-secondary mb-0">Island allocations, overhead rigging checks, power drops, and heavy freight gate bookings.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-sla="SPONSORSHIPS • < 12H RESPONSE"
+              data-title="Brand Visibility & Partnerships"
+              data-desc="Manages keynote stage backdrops, VIP hospitality suites, synchronized 4K concourse LED loops, and category exclusivity rights."
+              data-email="partners@exposphere-events.com"
+              data-enquiry="Sponsorship & Partnerships"
+              data-img="assets/images/sponsorship-hero-stage.jpg">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">03</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h4 class="font-heading fw-bold mb-0 why-exhibit-title">Brand Visibility &amp; Partnerships</h4>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="small text-secondary mb-0">Keynote main-stage packages, VIP lounges, concourse LED takeovers, and category exclusivity.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-exhibit-row"
+              data-sla="MEDIA & PRESS • < 12H RESPONSE"
+              data-title="Press Accreditation & General Help"
+              data-desc="Supports trade media accreditation, editorial photography passes, keynote interview requests, and platform governance questions."
+              data-email="media@exposphere-events.com"
+              data-enquiry="General Enquiries"
+              data-img="assets/images/gallery-hero-keynote.jpg">
+              <div class="d-flex align-items-start gap-3">
+                <span class="why-exhibit-num">04</span>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h4 class="font-heading fw-bold mb-0 why-exhibit-title">Press Accreditation &amp; General Help</h4>
+                    <i class="bi bi-arrow-up-right fs-5" style="color: #5B21B6;"></i>
+                  </div>
+                  <p class="small text-secondary mb-0">Editorial photography credentials, keynote speaker interviews, and platform enquiries.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       5. GLOBAL SHOW HUBS — Photo-Backed City Hub Selector
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">05 / International Presence</span>
+          <h2 class="section-title mb-0">Global Hubs Across Our <span class="heading-dual-accent">Host Cities.</span></h2>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <p class="small text-secondary mb-0">Select any regional exhibition centre below to inspect venue logistics and its live map below.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 reveal">
+        <div class="col-sm-6 col-lg-3">
+          <div class="exp-card venue-hub-card" data-hub="frankfurt" role="button" tabindex="0" style="min-height: 245px; outline: 3px solid #C6FF00;">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80" alt="Frankfurt Messe Convention Centre">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">EUROPE HUB</span>
+              <div class="d-flex justify-content-between align-items-end gap-2">
+                <div><small class="d-block text-white-50">Global Tech Expo 2027</small><h5 class="mb-0">Frankfurt Messe</h5></div>
+                <span class="expo-arrow-btn flex-shrink-0"><i class="bi bi-geo-alt"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="exp-card venue-hub-card" data-hub="singapore" role="button" tabindex="0" style="min-height: 245px;">
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=700&q=80" alt="Marina Bay Sands Singapore">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">ASIA-PACIFIC HUB</span>
+              <div class="d-flex justify-content-between align-items-end gap-2">
+                <div><small class="d-block text-white-50">MedTech Fair • Singapore</small><h5 class="mb-0">Marina Bay Sands</h5></div>
+                <span class="expo-arrow-btn flex-shrink-0"><i class="bi bi-geo-alt"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="exp-card venue-hub-card" data-hub="dubai" role="button" tabindex="0" style="min-height: 245px;">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80" alt="Dubai World Trade Centre">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">MIDDLE EAST HUB</span>
+              <div class="d-flex justify-content-between align-items-end gap-2">
+                <div><small class="d-block text-white-50">AgriWorld • Dubai</small><h5 class="mb-0">Dubai World Trade</h5></div>
+                <span class="expo-arrow-btn flex-shrink-0"><i class="bi bi-geo-alt"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="exp-card venue-hub-card" data-hub="chicago" role="button" tabindex="0" style="min-height: 245px;">
+            <img src="https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=700&q=80" alt="McCormick Place Chicago">
+            <div class="exp-caption d-flex flex-column justify-content-between h-100">
+              <span class="badge rounded-pill align-self-start" style="background: #5B21B6; color: #FFFFFF;">NORTH AMERICA HUB</span>
+              <div class="d-flex justify-content-between align-items-end gap-2">
+                <div><small class="d-block text-white-50">Manufacturing • Chicago</small><h5 class="mb-0">McCormick Place</h5></div>
+                <span class="expo-arrow-btn flex-shrink-0"><i class="bi bi-geo-alt"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.34)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       6. FIND YOUR EXHIBITION DESTINATION — Architectural Venue Card + Live Map
+       ===================================================================== -->
+  <section id="venue-map-section" class="discover-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">06 / Venue &amp; Map</span>
+        <h2 class="section-title mb-0">Every Great Connection <span class="heading-dual-accent">Has a Place.</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-5">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between text-white" style="background: linear-gradient(155deg, #0B2344 0%, #162E59 100%); border: 1px solid rgba(196, 181, 253, 0.25); box-shadow: var(--shadow-lg);">
+            <div>
+              <div class="rounded-4 overflow-hidden mb-3 border border-light border-opacity-25" style="height: 170px;">
+                <img id="venueMapImg" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Selected Exhibition Venue" class="w-100 h-100" style="object-fit: cover;">
+              </div>
+              <span class="badge rounded-pill mb-2" style="background: #5B21B6; color: #FFFFFF;" id="venueMapBadge">EUROPE HUB</span>
+              <h4 class="font-heading fw-bold text-white mb-1" id="venueMapName">Frankfurt Messe</h4>
+              <p class="small text-white-50 mb-3" id="venueMapAddr">Ludwig-Erhard-Anlage 1, 60327 Frankfurt am Main, Germany</p>
+              <ul class="list-unstyled small text-white-50 d-grid gap-2 mb-4">
+                <li><i class="bi bi-train-front me-2" style="color: #C4B5FD;"></i><span id="venueMapTransit">Direct S-Bahn &amp; U-Bahn access from Frankfurt Central</span></li>
+                <li><i class="bi bi-p-circle me-2" style="color: #C4B5FD;"></i><span id="venueMapParking">On-site multi-level exhibitor &amp; visitor parking</span></li>
+                <li><i class="bi bi-building me-2" style="color: #C4B5FD;"></i><span id="venueMapHotels">Partner hotels within 5 minutes walking distance</span></li>
+              </ul>
+            </div>
+            <a href="events.html" class="btn-expo-primary w-100">Explore Venue Events <i class="bi bi-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="rounded-4 overflow-hidden shadow h-100 position-relative" style="min-height: 410px; border: 2px solid rgba(91, 33, 182, 0.35);">
+            <iframe id="venueMapIframe" title="Exhibition Venue Map" src="https://www.openstreetmap.org/export/embed.html?bbox=8.6400%2C50.1050%2C8.6600%2C50.1180&amp;layer=mapnik" style="width: 100%; height: 100%; min-height: 410px; border: 0;" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       7. FREQUENTLY ASKED QUESTIONS
+       ===================================================================== -->
+  <section class="events-section section-pad">
+    <div class="container" style="max-width: 860px;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">07 / FAQs</span>
+        <h2 class="section-title mb-0">Quick Answers Before <span class="heading-dual-accent">You Reach Out.</span></h2>
+      </div>
+      <div class="accordion reveal" id="contactFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cFaq1">How long does it take to receive a response?</button></h2>
+          <div id="cFaq1" class="accordion-collapse collapse show" data-bs-parent="#contactFaqAccordion"><div class="accordion-body">Our visitor, exhibitor, and sponsorship teams respond to all enquiries within one business day, with dedicated on-site support desks active throughout exhibition weeks.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cFaq2">Can I enquire about multiple exhibitions at once?</button></h2>
+          <div id="cFaq2" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion"><div class="accordion-body">Yes, simply mention the exhibitions or cities you are targeting and our team will coordinate a unified multi-show booth or sponsorship proposal.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cFaq3">Do international exhibitors receive visa invitation letters and freight documentation?</button></h2>
+          <div id="cFaq3" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion"><div class="accordion-body">Yes. Once exhibitor registration or a visitor delegate pass is confirmed, our Geneva concierge issues official invitation documentation and customs freight packets.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cFaq4">How can media teams request press accreditation or speaker interviews?</button></h2>
+          <div id="cFaq4" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion"><div class="accordion-body">Select General Enquiries and specify your publication credentials. Accredited journalists receive dedicated press lounge access and embargoed press kit briefings.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. FINAL CTA
+       ===================================================================== -->
+  <section class="cta-final-section">
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+      <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+      <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-primary"/>
+    </svg>
+    </div>
+    <div class="cta-final-bg"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="Exhibition Venue"></div>
+    <div class="cta-final-overlay"></div>
+    <div class="container cta-final-content reveal">
+      <span class="eyebrow-label mb-3">08 / Connect Today</span>
+      <h2 class="section-title text-white mb-3">Every Great Opportunity Begins <span style="color: #C4B5FD;">with a Conversation.</span></h2>
+      <p class="text-white-50 mb-5">Reach out to our team or explore our 2027 international exhibition calendar.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#contact-form-section" class="btn-expo-primary">Send an Enquiry</a>
+        <a href="events.html" class="btn-expo-primary">Explore Upcoming Exhibitions</a>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.28)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.28)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-obsidian"/>
+    </svg>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">An international trade fair and exhibition management platform connecting industries, innovators, and global brands.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Explore</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Upcoming Events</a></li><li><a href="floor-plan.html">Floor Plans</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-6 col-md-3 col-lg-2"><h6 class="footer-heading">Participate</h6><ul class="footer-links"><li><a href="exhibitor-registration.html">Exhibitor Registration</a></li><li><a href="visitor-registration.html">Visitor Registration</a></li><li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Become a Partner</a></li></ul></div>
+        <div class="col-md-6 col-lg-4"><h6 class="footer-heading">Support &amp; Contact</h6><ul class="footer-links mb-3"><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:global@exposphere-events.com"><i class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li><li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva HQ)</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div><div class="d-flex align-items-center gap-4"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button></div></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll('.pathway-select-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sel = document.getElementById('contactEnquiryType');
+        if (sel) sel.value = btn.dataset.enquiry;
+        document.getElementById('contact-form-section')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    const cForm = document.getElementById('mainContactForm');
+    const cSuccess = document.getElementById('contactFormSuccess');
+    if (cForm) {
+      cForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!cForm.checkValidity()) { cForm.classList.add('was-validated'); return; }
+        cForm.classList.add('d-none');
+        cSuccess?.classList.remove('d-none');
+      });
+    }
+
+    const HUB_DATA = {
+      frankfurt: {
+        badge: 'EUROPE HUB',
+        name: 'Frankfurt Messe',
+        addr: 'Ludwig-Erhard-Anlage 1, 60327 Frankfurt am Main, Germany',
+        transit: 'Direct S-Bahn & U-Bahn access from Frankfurt Central',
+        parking: 'On-site multi-level exhibitor & visitor parking',
+        hotels: 'Partner hotels within 5 minutes walking distance',
+        img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80',
+        bbox: '8.6400%2C50.1050%2C8.6600%2C50.1180'
+      },
+      singapore: {
+        badge: 'ASIA-PACIFIC HUB',
+        name: 'Marina Bay Sands Expo',
+        addr: '10 Bayfront Avenue, Singapore 018956',
+        transit: 'Direct MRT connection via Bayfront Station',
+        parking: 'Underground convention parking & freight dock access',
+        hotels: 'Integrated business towers & nearby Marina hotels',
+        img: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80',
+        bbox: '103.8540%2C1.2780%2C103.8660%2C1.2880'
+      },
+      dubai: {
+        badge: 'MIDDLE EAST HUB',
+        name: 'Dubai World Trade Centre',
+        addr: 'Sheikh Zayed Road, Trade Centre 2, Dubai, UAE',
+        transit: 'Dedicated Red Line Metro Station at Main Concourse',
+        parking: 'Multi-storey exhibition plazas & valet drop-off',
+        hotels: 'On-site business hotels and Sheikh Zayed corridor',
+        img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80',
+        bbox: '55.2800%2C25.2180%2C55.2940%2C25.2300'
+      },
+      chicago: {
+        badge: 'NORTH AMERICA HUB',
+        name: 'McCormick Place',
+        addr: '2301 S King Drive, Chicago, IL 60616, United States',
+        transit: 'Metra Electric rail stop & express downtown shuttles',
+        parking: 'Heavy marshalling yard & indoor lakeside parking garages',
+        hotels: 'Connected Hyatt Regency & South Loop business district',
+        img: 'https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=800&q=80',
+        bbox: '-87.6240%2C41.8450%2C-87.6080%2C41.8560'
+      }
+    };
+
+    document.querySelectorAll('.venue-hub-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const d = HUB_DATA[card.dataset.hub];
+        if (!d) return;
+        document.querySelectorAll('.venue-hub-card').forEach(c => {
+          c.style.outline = c === card ? '3px solid #C6FF00' : 'none';
+        });
+        const setT = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+        setT('venueMapBadge', d.badge);
+        setT('venueMapName', d.name);
+        setT('venueMapAddr', d.addr);
+        setT('venueMapTransit', d.transit);
+        setT('venueMapParking', d.parking);
+        setT('venueMapHotels', d.hotels);
+        const vImg = document.getElementById('venueMapImg');
+        if (vImg) vImg.src = d.img;
+        const iframe = document.getElementById('venueMapIframe');
+        if (iframe) iframe.src = `https://www.openstreetmap.org/export/embed.html?bbox=${d.bbox}&layer=mapnik`;
+        document.getElementById('venue-map-section')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Interactive Departmental Spotlight Rows
+    const deptRows = document.querySelectorAll('#contactDeptList .why-exhibit-row');
+    deptRows.forEach(row => {
+      const activateDept = () => {
+        deptRows.forEach(r => r.classList.remove('active'));
+        row.classList.add('active');
+        const setT = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+        setT('deptSpotlightSla', row.dataset.sla || '');
+        setT('deptSpotlightTitle', row.dataset.title || '');
+        setT('deptSpotlightDesc', row.dataset.desc || '');
+        setT('deptSpotlightEmail', row.dataset.email || '');
+        const dImg = document.getElementById('deptSpotlightImg');
+        if (dImg && row.dataset.img) dImg.src = row.dataset.img;
+        const rBtn = document.getElementById('deptRouteBtn');
+        if (rBtn && row.dataset.enquiry) rBtn.dataset.enquiry = row.dataset.enquiry;
+      };
+      row.addEventListener('mouseenter', activateDept);
+      row.addEventListener('click', activateDept);
+    });
+  </script>
+</body>
+</html>

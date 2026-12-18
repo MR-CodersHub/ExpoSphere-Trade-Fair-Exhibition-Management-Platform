@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpoSphere — Where Industries Connect &amp; Expand.</title>
+  <meta name="description"
+    content="ExpoSphere is a premier international exhibition management platform connecting industries, businesses, exhibitors, and global brands through extraordinary trade fairs.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/exposphere-favicon.svg">
+  <link rel="shortcut icon" href="assets/images/exposphere-favicon.svg">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- =====================================================================
+       2. NAVIGATION BAR
+       ===================================================================== -->
+  <nav class="navbar navbar-expand-xl expo-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+          <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+          <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+          <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+          <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+          <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+          <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>ExpoSphere</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto me-2 me-xl-0 nav-top-actions">
+        <button class="nav-icon-btn" type="button" id="themeToggleBtn" aria-label="Toggle light or dark theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <div class="dropdown">
+            <button class="nav-icon-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account &amp; Registration">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="exhibitor-registration.html"><i class="bi bi-building me-2"></i>Exhibitor Registration</a></li>
+              <li><a class="dropdown-item" href="visitor-registration.html"><i class="bi bi-person-badge me-2"></i>Visitor Registration</a></li>
+            </ul>
+          </div>
+        <a href="exhibitor-registration.html" class="btn-expo-yellow py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.85rem;">Book a Booth</a>
+      </div>
+
+      <button class="navbar-toggler order-xl-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Upcoming Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="floor-plan.html">Floor Plans</a></li>
+          <li class="nav-item"><a class="nav-link" href="sponsorship.html">Sponsorship</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mt-2"><a href="exhibitor-registration.html" class="btn-expo-yellow w-100 py-2" style="font-size: 0.85rem;">Book a Booth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       3. HERO SECTION — THE FLOATING EXHIBITION UNIVERSE
+       ===================================================================== -->
+  <header class="hero-universe">
+    <div class="container hero-content">
+      <div class="hero-eyebrow">International Exhibition Ecosystem</div>
+      <h1 class="hero-title">
+        Where Industries<br>
+        Connect &amp; <span class="accent-yellow">Expand.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Discover extraordinary international trade fairs and exhibitions that bring businesses, innovation and people
+        together.
+      </p>
+      <div class="hero-ctas">
+        <a href="#upcoming-events" class="btn-expo-primary">
+          Explore Exhibitions <i class="bi bi-arrow-right"></i>
+        </a>
+        <a href="exhibitor-registration.html" class="btn-expo-outline">
+          Become an Exhibitor
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-sphere-stage" id="heroSphereStage">
+      <div class="hero-sphere-frame">
+        <img src="assets/images/Skybridge to the Floating Expo Dome.png" alt="Skybridge to the Floating Expo Dome">
+        <div class="hero-light-sweep"></div>
+        <div class="hero-orbit-ring"></div>
+        <div class="skybridge-walkers" aria-hidden="true">
+          <span class="walker-dot w1"></span>
+          <span class="walker-dot w2"></span>
+          <span class="walker-dot w3"></span>
+          <span class="walker-dot w4"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero-bottom-strip">
+      <div class="hero-strip-inner">
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-globe2"></i></div>
+          <div>
+            <h6>Global Events</h6>
+            <p>Flagship trade fairs across 40+ international hubs</p>
+          </div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-grid-1x2"></i></div>
+          <div>
+            <h6>Exhibition Spaces</h6>
+            <p>Architecturally engineered pavilions &amp; smart halls</p>
+          </div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-icon"><i class="bi bi-diagram-3"></i></div>
+          <div>
+            <h6>Business Connections</h6>
+            <p>Curated B2B matchmaking with global decision-makers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="expo-horizon-seam expo-seam-bg-hero" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.42)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.42)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       01. THE WORLD OF EXHIBITIONS — Centered Header + 50/50 Split-Color
+       ===================================================================== -->
+  <section id="discover" class="discover-section section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">01 / The World of Exhibitions</span>
+        <h2 class="section-title mb-2">More Than Events. <span class="heading-dual-accent">An Entire World of
+            Opportunities.</span></h2>
+        <p class="section-lead mx-auto mb-0">
+          ExpoSphere orchestrates full-scale international convention ecosystems—uniting architectural exhibition halls,
+          global pavilions, and curated B2B commerce.
+        </p>
+      </div>
+
+      <div class="split-color-section reveal">
+        <div class="split-left">
+          <h3 class="font-heading fw-bold mb-3">Built for Global Commerce</h3>
+          <p class="fw-semibold mb-3" style="max-width: 38ch;">
+            From strategic floor-plan placement to executive buyer matchmaking, every detail is engineered for
+            measurable commercial ROI.
+          </p>
+          <p class="small mb-4" style="opacity: 0.8; max-width: 40ch;">
+            Connect with institutional buyers, showcase breakthrough products, and expand into 40+ international
+            markets.
+          </p>
+          <div>
+            <a href="#upcoming-events" class="btn-expo-primary">
+              Explore Exhibitions <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="split-center-visual d-flex align-items-center justify-content-center" style="background: radial-gradient(circle at 35% 35%, #5B21B6, #1E0B4B 78%);">
+          <svg viewBox="0 0 200 200" width="220" height="220" aria-hidden="true">
+            <circle cx="100" cy="100" r="82" fill="none" stroke="rgba(196,181,253,0.45)" stroke-width="1.5"/>
+            <g class="globe-orbit-spin">
+              <ellipse cx="100" cy="100" rx="82" ry="30" fill="none" stroke="rgba(196,181,253,0.4)" stroke-width="1.2"/>
+              <ellipse cx="100" cy="100" rx="34" ry="82" fill="none" stroke="rgba(196,181,253,0.4)" stroke-width="1.2"/>
+              <circle cx="145" cy="76" r="4" fill="#C6FF00"/>
+              <circle cx="62" cy="118" r="4" fill="#C4B5FD"/>
+              <circle cx="112" cy="142" r="4" fill="#C4B5FD"/>
+            </g>
+            <text x="100" y="105" text-anchor="middle" fill="#FFFFFF" font-family="Playfair Display, serif" font-size="16" font-weight="700">ExpoSphere</text>
+          </svg>
+        </div>
+
+        <div class="split-right">
+          <span class="eyebrow-label mb-3 justify-content-lg-end" style="color: #C4B5FD;">Global Scale &amp;
+            Impact</span>
+          <div class="d-grid gap-3">
+            <div>
+              <div class="h2 font-heading fw-bold mb-0" style="color: #C4B5FD;">120+</div>
+              <div class="small text-white-50">Annual International Trade Fairs</div>
+            </div>
+            <div>
+              <div class="h2 font-heading fw-bold mb-0" style="color: #C4B5FD;">48,000+</div>
+              <div class="small text-white-50">Verified Global Exhibitors</div>
+            </div>
+            <div>
+              <div class="h2 font-heading fw-bold mb-0" style="color: #C4B5FD;">1.8M+</div>
+              <div class="small text-white-50">Industry Decision-Makers</div>
+            </div>
+            <div>
+              <div class="h2 font-heading fw-bold mb-0" style="color: #C4B5FD;">40+</div>
+              <div class="small text-white-50">Host Convention Hubs Worldwide</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.22)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.24)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       02. UPCOMING EXHIBITIONS — Ribbon & 1+4 Interactive Filter Showcase
+       ===================================================================== -->
+  <section id="upcoming-events" class="events-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">02 / Upcoming Exhibitions</span>
+        <h2 class="section-title mb-2">What's Happening <span class="heading-dual-accent">Across Industries.</span></h2>
+        <p class="section-lead mb-0">Explore flagship international trade fairs by industry sector and reserve your
+          exhibition space.</p>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 reveal">
+        <div class="d-flex flex-wrap gap-2" id="expoFilterTabs">
+          <button type="button" class="expo-pill-tab active" data-cat="all">All Exhibitions</button>
+          <button type="button" class="expo-pill-tab" data-cat="tech">Tech &amp; AI</button>
+          <button type="button" class="expo-pill-tab" data-cat="mfg">Manufacturing</button>
+          <button type="button" class="expo-pill-tab" data-cat="health">Healthcare</button>
+          <button type="button" class="expo-pill-tab" data-cat="agri">Agriculture</button>
+        </div>
+        <a href="events.html" class="expo-arrow-btn" aria-label="All Events"><i
+            class="bi bi-arrow-up-right"></i></a>
+      </div>
+
+      <div class="expo-ribbon-wrapper reveal">
+        <div class="row g-4 align-items-stretch">
+          <!-- Left Tall Featured Card -->
+          <div class="col-lg-5">
+            <a href="event-detail.html?id=global-tech-2027" class="expo-showcase-card tall text-decoration-none"
+              id="featuredExpoCard">
+              <img id="featuredExpoImg"
+                src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                alt="Global Tech Expo 2027">
+              <div class="pt-3 text-center">
+                <span class="badge bg-dark text-info mb-2" id="featuredExpoBadge">TECHNOLOGY &amp; AI</span>
+                <h3 class="font-heading fw-bold mb-1" id="featuredExpoTitle"
+                  style="color: var(--text-primary); letter-spacing: 0.02em;">GLOBAL TECH EXPO</h3>
+                <div class="small fw-semibold text-muted" id="featuredExpoMeta" style="letter-spacing: 0.14em;">MAR
+                  18–21 • FRANKFURT</div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Right 2x2 Uniform Grid -->
+          <div class="col-lg-7">
+            <div class="row g-4 h-100">
+              <div class="col-sm-6">
+                <a href="event-detail.html?id=smart-mfg-2027" class="expo-showcase-card compact text-decoration-none">
+                  <img
+                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
+                    alt="Smart Manufacturing Expo">
+                  <div class="d-flex justify-content-between align-items-end pt-2">
+                    <div>
+                      <h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">SMART MFG</h6>
+                      <small class="text-muted">Apr 09–12 • Chicago</small>
+                    </div>
+                    <span class="expo-arrow-btn"><i class="bi bi-arrow-up-right"></i></span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6">
+                <a href="event-detail.html?id=medtech-2027" class="expo-showcase-card compact text-decoration-none">
+                  <img
+                    src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80"
+                    alt="MedTech Innovation Fair">
+                  <div class="d-flex justify-content-between align-items-end pt-2">
+                    <div>
+                      <h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">MEDTECH FAIR</h6>
+                      <small class="text-muted">May 14–17 • Singapore</small>
+                    </div>
+                    <span class="expo-arrow-btn"><i class="bi bi-arrow-up-right"></i></span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6">
+                <a href="event-detail.html?id=agriworld-2027" class="expo-showcase-card compact text-decoration-none">
+                  <img
+                    src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=600&q=80"
+                    alt="AgriWorld Trade Exhibition">
+                  <div class="d-flex justify-content-between align-items-end pt-2">
+                    <div>
+                      <h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">AGRIWORLD</h6>
+                      <small class="text-muted">Jun 22–25 • Dubai</small>
+                    </div>
+                    <span class="expo-arrow-btn"><i class="bi bi-arrow-up-right"></i></span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6">
+                <a href="event-detail.html?id=urban-build-2027" class="expo-showcase-card compact text-decoration-none">
+                  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80"
+                    alt="World Infrastructure Summit">
+                  <div class="d-flex justify-content-between align-items-end pt-2">
+                    <div>
+                      <h6 class="font-heading fw-bold mb-0" style="color: var(--text-primary);">INFRASTRUCTURE</h6>
+                      <small class="text-muted">Jul 10–13 • London</small>
+                    </div>
+                    <span class="expo-arrow-btn"><i class="bi bi-arrow-up-right"></i></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.26)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.34)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       03. EXPLORE INDUSTRIES — Immersive Horizontal Industry Selector
+       ===================================================================== -->
+  <section id="industries" class="industries-section section-pad">
+    <div class="container">
+      <div class="mb-4 reveal">
+        <span class="eyebrow-label mb-2">03 / Explore Industries</span>
+        <h2 class="section-title mb-0">Every Industry Has a <span class="heading-dual-accent">Place to Connect.</span>
+        </h2>
+      </div>
+
+      <div class="industry-stage reveal">
+        <div class="industry-visual">
+          <img id="indImg"
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+            alt="Industry Showcase">
+          <div class="industry-visual-overlay">
+            <span class="eyebrow-label mb-2" id="indNum">SECTOR 01</span>
+            <h3 class="display-5 font-heading fw-bold mb-2" id="indTitle">Technology &amp; Innovation</h3>
+            <p class="text-white-50 mb-0" id="indDesc" style="max-width: 52ch;">AI infrastructure, quantum computing,
+              cybersecurity, and enterprise SaaS pavilions.</p>
+          </div>
+        </div>
+
+        <div class="industry-index-list">
+          <button type="button" class="industry-index-btn active" data-num="SECTOR 01"
+            data-title="Technology &amp; Innovation"
+            data-desc="AI infrastructure, quantum computing, cybersecurity, and enterprise SaaS pavilions."
+            data-img="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">01
+            — Technology &amp; Innovation</button>
+          <button type="button" class="industry-index-btn" data-num="SECTOR 02" data-title="Automotive &amp; Mobility"
+            data-desc="Electric powertrains, autonomous fleets, and next-generation battery engineering."
+            data-img="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80">02 —
+            Automotive &amp; Mobility</button>
+          <button type="button" class="industry-index-btn" data-num="SECTOR 03"
+            data-title="Manufacturing &amp; Engineering"
+            data-desc="CNC automation, industrial tooling, and smart factory ecosystems."
+            data-img="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1200&q=80">03
+            — Manufacturing &amp; Engineering</button>
+          <button type="button" class="industry-index-btn" data-num="SECTOR 04" data-title="Healthcare &amp; MedTech"
+            data-desc="Clinical diagnostics, surgical robotics, and pharmaceutical supply chains."
+            data-img="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80">04
+            — Healthcare &amp; MedTech</button>
+          <button type="button" class="industry-index-btn" data-num="SECTOR 05" data-title="Agriculture &amp; AgriTech"
+            data-desc="Precision farming, autonomous harvesters, and sustainable food systems."
+            data-img="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80">05
+            — Agriculture &amp; AgriTech</button>
+          <button type="button" class="industry-index-btn" data-num="SECTOR 06"
+            data-title="Construction &amp; Infrastructure"
+            data-desc="Sustainable architecture, smart grid engineering, and heavy civil infrastructure."
+            data-img="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80">06 —
+            Construction &amp; Infrastructure</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.36)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.32)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-navy"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       DIAGONAL SPLIT-COLOR SECTION — Platform Metrics & About ExpoSphere
+       ===================================================================== -->
+  <section class="diagonal-split-section">
+    <div class="container">
+      <!-- Top Half (Deep Royal Navy) -->
+      <div class="row align-items-center g-4 pb-5 mb-4 text-white reveal">
+        <div class="col-lg-5">
+          <span class="eyebrow-label mb-2" style="color: #C4B5FD;">Platform Impact</span>
+          <h3 class="font-heading fw-bold text-white mb-1">Global Exhibition Metrics</h3>
+          <p class="small text-white-50 mb-0">Connecting international industries across flagship trade venues.</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-4">
+            <div class="col-6 col-md-3">
+              <div class="diag-stat-num">48,000+</div>
+              <div class="small text-white-50 mt-1">Registered Exhibitors</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="diag-stat-num">1.8M+</div>
+              <div class="small text-white-50 mt-1">Annual Visitors</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="diag-stat-num">120+</div>
+              <div class="small text-white-50 mt-1">Global Trade Fairs</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="diag-stat-num">40+</div>
+              <div class="small text-white-50 mt-1">Convention Hubs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Half (Elongated Left Visual + Right About ExpoSphere Below Diagonal) -->
+      <div class="row align-items-center g-5 pt-4 reveal">
+        <div class="col-lg-5">
+          <div class="diag-showcase-card">
+            <img src="assets/images/hero-sphere.jpg" alt="ExpoSphere Global Convention Showcase">
+            <div class="position-absolute bottom-0 start-0 end-0 p-3 text-white" style="background: linear-gradient(180deg, transparent, rgba(13,17,23,0.88));">
+              <small class="fw-bold d-block" style="color: #C4B5FD; letter-spacing: 0.08em;">EXPOSPHERE NETWORK</small>
+              <span class="small">40+ International Convention Hubs</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 pt-lg-4">
+          <span class="eyebrow-label mb-2">About ExpoSphere</span>
+          <h3 class="section-title mb-3">Engineered for <span class="heading-dual-accent">International Trade.</span></h3>
+          <p class="section-lead mb-4">
+            Founded to bridge global industries, ExpoSphere unites architectural exhibition design, real-time floor-plan management, and curated B2B matchmaking—empowering brands to expand across continents with measurable commercial impact.
+          </p>
+          <a href="about.html" class="btn-expo-primary">Explore Our Story <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       04. INSIDE THE EXHIBITION — Asymmetric Photographic Storytelling
+       ===================================================================== -->
+  <section id="experience" class="experience-section section-pad">
+    <div class="container">
+      <div class="row align-items-end mb-5 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">04 / Inside the Exhibition</span>
+          <h2 class="section-title mb-0">Step Into the Energy of <span class="heading-dual-accent">Every
+              Exhibition.</span></h2>
+        </div>
+        <div class="col-lg-5">
+          <p class="text-secondary mb-0">Discover innovations, meet industry leaders, experience live demonstrations,
+            and build meaningful business connections.</p>
+        </div>
+      </div>
+
+      <div class="row g-3 reveal">
+        <div class="col-lg-6">
+          <div class="exp-card featured lightbox-trigger"
+            data-src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400&q=80"
+            data-caption="Busy International Exhibition Floor">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80"
+              alt="Exhibition Floor">
+            <div class="exp-caption">
+              <h5>Discover Innovations</h5>
+              <p>Walk through bustling international pavilions and flagship booths.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="exp-card featured lightbox-trigger"
+            data-src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=1200&q=80"
+            data-caption="Live Product Demonstrations">
+            <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=800&q=80"
+              alt="Product Demonstration">
+            <div class="exp-caption">
+              <h5>Live Demonstrations</h5>
+              <p>Hands-on hardware &amp; software showcases.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 d-flex flex-column gap-3">
+          <div class="exp-card lightbox-trigger"
+            data-src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&q=80"
+            data-caption="Executive Business Networking">
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80"
+              alt="Business Networking">
+            <div class="exp-caption">
+              <h5>Business Networking</h5>
+              <p>Curated B2B buyer roundtables.</p>
+            </div>
+          </div>
+          <div class="exp-card lightbox-trigger"
+            data-src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1200&q=80"
+            data-caption="International Industry Conference">
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80"
+              alt="International Conference">
+            <div class="exp-caption">
+              <h5>Industry Conferences</h5>
+              <p>Keynotes from global leaders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.36)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.34)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-exhibitor"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       05. EXHIBITION FLOOR PLAN — Architectural Blueprint Interface
+       ===================================================================== -->
+  <section id="floor-plan-preview" class="exhibitor-section section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+        <div>
+          <span class="eyebrow-label mb-2">05 / Exhibition Floor Plan</span>
+          <h2 class="section-title text-white mb-0">Every Great Exhibition Starts <span style="color: #C4B5FD;">With the
+              Right Space.</span></h2>
+        </div>
+        <a href="floor-plan.html" class="btn-expo-primary">Explore Floor Plan <i class="bi bi-map"></i></a>
+      </div>
+
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-8">
+          <div class="p-4 rounded-4" style="background: #141A23; border: 1px solid rgba(255,255,255,0.12);">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="small text-white-50 fw-bold">HALL A — NORTH CONCOURSE (TOP-VIEW BLUEPRINT)</span>
+              <span class="small text-white-50">Click a booth to inspect</span>
+            </div>
+            <div class="blueprint-booth-grid">
+              <button type="button" class="bp-booth selected" data-booth="A-101"
+                data-status="Available • 64 sqm Island • North Concourse"><span>A-101</span><small>64
+                  sqm</small></button>
+              <button type="button" class="bp-booth" data-booth="A-102"
+                data-status="Available • 48 sqm Corner • Main Aisle"><span>A-102</span><small>48 sqm</small></button>
+              <button type="button" class="bp-booth reserved" data-booth="A-103"
+                data-status="Reserved • Siemens Robotics • 64 sqm"><span>A-103</span><small>Reserved</small></button>
+              <button type="button" class="bp-booth" data-booth="A-104"
+                data-status="Available • 36 sqm Inline • Tech Zone"><span>A-104</span><small>36 sqm</small></button>
+              <button type="button" class="bp-booth reserved" data-booth="B-201"
+                data-status="Occupied • MedCore Systems • 48 sqm"><span>B-201</span><small>Occupied</small></button>
+              <button type="button" class="bp-booth" data-booth="B-202"
+                data-status="Available • 72 sqm Pavilion • Center"><span>B-202</span><small>72 sqm</small></button>
+              <button type="button" class="bp-booth" data-booth="B-203"
+                data-status="Available • 36 sqm Inline • East Wing"><span>B-203</span><small>36 sqm</small></button>
+              <button type="button" class="bp-booth reserved" data-booth="B-204"
+                data-status="Reserved • AeroDynamics • 48 sqm"><span>B-204</span><small>Reserved</small></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between"
+            style="background: #141A23; border: 1px solid rgba(255,255,255,0.12);">
+            <div>
+              <img id="bpBoothImg"
+                src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80"
+                alt="Selected Booth Preview" class="w-100 rounded-3 mb-3" style="height: 140px; object-fit: cover;">
+              <span class="eyebrow-label mb-1">SELECTED BOOTH</span>
+              <h3 class="font-heading fw-bold text-white mb-1" id="bpBoothId">Booth A-101</h3>
+              <p class="text-white-50 small mb-3" id="bpBoothStatus">Available • 64 sqm Island • North Concourse</p>
+            </div>
+            <a href="floor-plan.html" class="btn-expo-primary w-100 justify-content-center">Reserve This Space <i
+                class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-exhibitor" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.38)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.36)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       06. BECOME AN EXHIBITOR — Contained Architectural Stage & 3 Steps
+       ===================================================================== -->
+  <section id="become-exhibitor" class="discover-section section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal">
+        <div class="col-lg-6">
+          <img id="exhibitorStageImg" src="assets/images/exhibitor-stage.jpg" alt="Architectural Exhibition Stage"
+            class="w-100 rounded-4 shadow-lg" style="height: 420px; object-fit: cover;">
+        </div>
+        <div class="col-lg-6">
+          <span class="eyebrow-label mb-2">06 / Become an Exhibitor</span>
+          <h2 class="section-title mb-3">Your Brand Deserves <span class="heading-dual-accent">a Bigger Stage.</span>
+          </h2>
+          <p class="section-lead mb-4">Launch your products in front of 1.8M+ global decision-makers in three structured
+            steps:</p>
+          <div class="d-grid gap-3 mb-4">
+            <div class="p-3 rounded-3" style="background: var(--bg-surface-alt); border-left: 3px solid #5B21B6;">
+              <strong class="d-block font-heading">01. Select Your Pavilion</strong>
+              <span class="small text-secondary">Choose an island, corner, or inline booth in your industry hall.</span>
+            </div>
+            <div class="p-3 rounded-3" style="background: var(--bg-surface-alt); border-left: 3px solid #1D4F91;">
+              <strong class="d-block font-heading">02. Customize Your Stage</strong>
+              <span class="small text-secondary">Access turnkey architectural lighting, AV, and digital signage.</span>
+            </div>
+            <div class="p-3 rounded-3" style="background: var(--bg-surface-alt); border-left: 3px solid #5B21B6;">
+              <strong class="d-block font-heading">03. Connect With Global Buyers</strong>
+              <span class="small text-secondary">Engage pre-matched institutional buyers and close cross-border
+                deals.</span>
+            </div>
+          </div>
+          <a href="exhibitor-registration.html" class="btn-expo-primary">Become an Exhibitor <i
+              class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       06B. GLOBAL EXHIBITION SPHERES — Interactive Rolling Orbital Showcase
+       ===================================================================== -->
+  <section id="exhibition-spheres" class="expo-sphere-orbit-band">
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+        <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+        <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-surface"/>
+      </svg>
+    </div>
+    <!-- Animated ExpoSphere Orbital Arcs Background -->
+    <svg class="orbit-backdrop-svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="orbit-drift-group" fill="none" stroke-width="1.4">
+        <ellipse cx="720" cy="260" rx="690" ry="190" stroke="#C4B5FD" stroke-dasharray="10 8"/>
+        <ellipse cx="720" cy="260" rx="540" ry="135" stroke="#93C5FD"/>
+        <ellipse cx="720" cy="260" rx="390" ry="85" stroke="#C4B5FD" stroke-dasharray="6 10"/>
+        <circle cx="190" cy="110" r="140" stroke="#5B21B6"/>
+        <circle cx="1260" cy="400" r="165" stroke="#1D4F91"/>
+        <path d="M-40 160 Q 360 80 720 160 T 1480 160" stroke="#C4B5FD"/>
+        <path d="M-40 360 Q 360 440 720 360 T 1480 360" stroke="#93C5FD"/>
+      </g>
+    </svg>
+
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2" style="color: #C4B5FD;">Global Exhibition Spheres</span>
+        <h2 class="section-title text-white mb-2">Explore Flagship <span style="color: #C4B5FD;">Exhibition Worlds.</span></h2>
+        <p class="text-white-50 mx-auto mb-0" style="max-width: 58ch;">Select any orbiting exhibition sphere below—or follow the live spotlight—to inspect upcoming international showcases.</p>
+      </div>
+
+      <div class="expo-spheres-row mb-5 reveal" id="expoSpheresRow">
+        <button type="button" class="expo-sphere-item active" data-sphere-idx="0">
+          <div class="expo-sphere-frame">
+            <svg class="expo-sphere-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="6"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#5B21B6" stroke-width="7" stroke-dasharray="110 230" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-dasharray="55 285" stroke-dashoffset="-135" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C6FF00" stroke-width="5" stroke-dasharray="32 308" stroke-dashoffset="-220" stroke-linecap="round"/>
+            </svg>
+            <div class="expo-sphere-photo">
+              <img src="assets/images/gallery-hero-booth-floor.jpg" alt="Global Tech Expo Exhibition Hall">
+            </div>
+          </div>
+          <div class="expo-sphere-title">Global Tech Expo</div>
+          <div class="expo-sphere-meta">Frankfurt • Mar 18–21</div>
+        </button>
+
+        <button type="button" class="expo-sphere-item" data-sphere-idx="1">
+          <div class="expo-sphere-frame">
+            <svg class="expo-sphere-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="6"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#1D4F91" stroke-width="7" stroke-dasharray="115 225" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-dasharray="60 280" stroke-dashoffset="-145" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#5B21B6" stroke-width="5" stroke-dasharray="40 300" stroke-dashoffset="-235" stroke-linecap="round"/>
+            </svg>
+            <div class="expo-sphere-photo">
+              <img src="assets/images/gallery-hero-product-demo.jpg" alt="Smart Manufacturing Summit">
+            </div>
+          </div>
+          <div class="expo-sphere-title">Smart Mfg Summit</div>
+          <div class="expo-sphere-meta">Chicago • Apr 09–12</div>
+        </button>
+
+        <button type="button" class="expo-sphere-item" data-sphere-idx="2">
+          <div class="expo-sphere-frame">
+            <svg class="expo-sphere-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="6"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#5B21B6" stroke-width="7" stroke-dasharray="120 220" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#93C5FD" stroke-width="5" stroke-dasharray="55 285" stroke-dashoffset="-140" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-dasharray="45 295" stroke-dashoffset="-220" stroke-linecap="round"/>
+            </svg>
+            <div class="expo-sphere-photo">
+              <img src="assets/images/gallery-hero-keynote.jpg" alt="MedTech Innovation Fair">
+            </div>
+          </div>
+          <div class="expo-sphere-title">MedTech World</div>
+          <div class="expo-sphere-meta">Singapore • May 14–17</div>
+        </button>
+
+        <button type="button" class="expo-sphere-item" data-sphere-idx="3">
+          <div class="expo-sphere-frame">
+            <svg class="expo-sphere-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="6"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#1D4F91" stroke-width="7" stroke-dasharray="110 230" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-dasharray="65 275" stroke-dashoffset="-135" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#5B21B6" stroke-width="5" stroke-dasharray="45 295" stroke-dashoffset="-225" stroke-linecap="round"/>
+            </svg>
+            <div class="expo-sphere-photo">
+              <img src="assets/images/gallery-hero-networking.jpg" alt="AgriWorld Global Trade Fair">
+            </div>
+          </div>
+          <div class="expo-sphere-title">AgriWorld Global</div>
+          <div class="expo-sphere-meta">Dubai • Jun 22–25</div>
+        </button>
+
+        <button type="button" class="expo-sphere-item" data-sphere-idx="4">
+          <div class="expo-sphere-frame">
+            <svg class="expo-sphere-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="6"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#5B21B6" stroke-width="7" stroke-dasharray="105 235" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#1D4F91" stroke-width="5" stroke-dasharray="70 270" stroke-dashoffset="-130" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-dasharray="45 295" stroke-dashoffset="-230" stroke-linecap="round"/>
+            </svg>
+            <div class="expo-sphere-photo">
+              <img src="assets/images/exhibitor-pavilion-showcase.jpg" alt="Clean Energy and Mobility Expo">
+            </div>
+          </div>
+          <div class="expo-sphere-title">CleanGrid Expo</div>
+          <div class="expo-sphere-meta">London • Jul 10–13</div>
+        </button>
+      </div>
+
+      <!-- Interactive Live Sphere Detail Panel -->
+      <div class="sphere-detail-glass reveal" id="sphereDetailPanel">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="badge rounded-pill px-3 py-2" style="background: #5B21B6; color: #FFFFFF;" id="spOrbitCat">TECHNOLOGY &amp; AI</span>
+              <span class="small fw-semibold" style="color: #C4B5FD;" id="spOrbitMeta">Frankfurt Messe, Germany • March 18–21, 2027</span>
+            </div>
+            <h4 class="font-heading fw-bold text-white mb-2" id="spOrbitTitle">Global Tech Expo 2027 — Main Computing &amp; AI Halls</h4>
+            <p class="small text-white-50 mb-0" id="spOrbitDesc">1,200+ robotics, semiconductor, and cloud enterprise exhibitors showcasing autonomous factories across Halls A–C with 48,000+ buyers.</p>
+          </div>
+          <div class="col-lg-5 d-flex flex-wrap justify-content-lg-end align-items-center gap-3">
+            <div class="text-start me-lg-2">
+              <div class="small text-white-50">Available Stands</div>
+              <strong class="font-heading fs-5" style="color: #C6FF00;" id="spOrbitBooths">38 Booths Open</strong>
+            </div>
+            <a href="event-detail.html?id=global-tech-2027" class="btn-expo-primary btn-sm py-2 px-4" id="spOrbitLink">Inspect Exhibition <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+        <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.4)"/>
+        <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.38)"/>
+        <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       07. SPONSORSHIP — 4 Structured Sponsorship Placement Cards
+       ===================================================================== -->
+  <section id="sponsorship" class="events-section section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+        <div>
+          <span class="eyebrow-label mb-2">07 / Sponsorship</span>
+          <h2 class="section-title mb-0">Make Your Brand Part <span class="heading-dual-accent">of the
+              Experience.</span></h2>
+        </div>
+        <a href="sponsorship.html" class="btn-expo-primary">Explore All Packages <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="row g-4 reveal">
+        <div class="col-md-6 col-lg-3">
+          <div class="event-editorial-card">
+            <div class="event-img-wrap compact">
+              <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=600&q=80"
+                alt="Main Stage Sponsorship">
+              <span class="event-cat-badge">KEYNOTE</span>
+            </div>
+            <div class="event-body">
+              <h5 class="event-title">Main Stage</h5>
+              <p class="event-desc small">Command attention with plenary backdrop and keynote title branding.</p>
+              <ul class="list-unstyled small text-secondary mb-3 d-grid gap-1">
+                <li><i class="bi bi-check2 text-info me-1"></i> Plenary LED stage presence</li>
+                <li><i class="bi bi-check2 text-info me-1"></i> Opening keynote introduction</li>
+              </ul>
+              <a href="sponsorship.html" class="btn-expo-primary btn-sm w-100 justify-content-center py-2">View Main
+                Stage <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="event-editorial-card">
+            <div class="event-img-wrap compact">
+              <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80"
+                alt="Entrance Branding">
+              <span class="event-cat-badge">ARRIVAL</span>
+            </div>
+            <div class="event-body">
+              <h5 class="event-title">Entrance Archway</h5>
+              <p class="event-desc small">Welcome 100% of international delegates at the grand concourse.</p>
+              <ul class="list-unstyled small text-secondary mb-3 d-grid gap-1">
+                <li><i class="bi bi-check2 text-info me-1"></i> High-traffic arrival arches</li>
+                <li><i class="bi bi-check2 text-info me-1"></i> Badge &amp; lanyard co-branding</li>
+              </ul>
+              <a href="sponsorship.html" class="btn-expo-primary btn-sm w-100 justify-content-center py-2">View Entrance
+                <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="event-editorial-card">
+            <div class="event-img-wrap compact">
+              <img src="https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&fit=crop&w=600&q=80"
+                alt="Digital Concourse Walls">
+              <span class="event-cat-badge">DIGITAL</span>
+            </div>
+            <div class="event-body">
+              <h5 class="event-title">Digital Screens</h5>
+              <p class="event-desc small">Synchronized LED concourse walls across all exhibition halls.</p>
+              <ul class="list-unstyled small text-secondary mb-3 d-grid gap-1">
+                <li><i class="bi bi-check2 text-info me-1"></i> 4K wayfinding &amp; LED walls</li>
+                <li><i class="bi bi-check2 text-info me-1"></i> Mobile app push spotlights</li>
+              </ul>
+              <a href="sponsorship.html" class="btn-expo-primary btn-sm w-100 justify-content-center py-2">View Digital
+                <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="event-editorial-card">
+            <div class="event-img-wrap compact">
+              <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=600&q=80"
+                alt="VIP Executive Lounge">
+              <span class="event-cat-badge">EXECUTIVE</span>
+            </div>
+            <div class="event-body">
+              <h5 class="event-title">VIP Lounge</h5>
+              <p class="event-desc small">Host institutional buyers and C-suite speakers in private suites.</p>
+              <ul class="list-unstyled small text-secondary mb-3 d-grid gap-1">
+                <li><i class="bi bi-check2 text-info me-1"></i> Private B2B meeting suites</li>
+                <li><i class="bi bi-check2 text-info me-1"></i> Executive hospitality branding</li>
+              </ul>
+              <a href="sponsorship.html" class="btn-expo-primary btn-sm w-100 justify-content-center py-2">View VIP
+                Lounge <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.26)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.34)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       08. EXHIBITION STORIES — Staggered Photography Wall
+       ===================================================================== -->
+  <section id="highlights" class="highlights-section section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+        <div>
+          <span class="eyebrow-label mb-2">08 / Exhibition Stories</span>
+          <h2 class="section-title mb-0">Every Exhibition <span class="heading-dual-accent">Leaves a Story.</span></h2>
+        </div>
+        <a href="gallery.html" class="btn-expo-outline">Explore the Gallery <i class="bi bi-images"></i></a>
+      </div>
+
+      <div class="gallery-mosaic reveal">
+        <div class="mosaic-item m1 lightbox-trigger"
+          data-src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1400&q=80"
+          data-caption="Global Summit Opening — Frankfurt">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1000&q=80"
+            alt="Crowded exhibition hall">
+          <div class="mosaic-label">Global Summit Opening — Frankfurt</div>
+        </div>
+        <div class="mosaic-item m2 lightbox-trigger"
+          data-src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80"
+          data-caption="Executive Deal-Making — Singapore">
+          <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80"
+            alt="Executive Deal Making">
+          <div class="mosaic-label">Executive Deal-Making — Singapore</div>
+        </div>
+        <div class="mosaic-item m3 lightbox-trigger"
+          data-src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+          data-caption="Product Launch Stage — Chicago">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+            alt="Product Launch">
+          <div class="mosaic-label">Product Launch — Chicago</div>
+        </div>
+        <div class="mosaic-item m4 lightbox-trigger"
+          data-src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80"
+          data-caption="Architectural Pavilion — Dubai">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+            alt="Architectural Pavilion">
+          <div class="mosaic-label">Architectural Pavilion — Dubai</div>
+        </div>
+        <div class="mosaic-item m5 lightbox-trigger"
+          data-src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+          data-caption="International Concourse">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+            alt="International Concourse">
+          <div class="mosaic-label">International Concourse</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-surface" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,4 Q720,56 1440,4 L1440,62 L0,62 Z" fill="rgba(29,79,145,0.22)"/>
+      <path d="M0,10 Q720,60 1440,10 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.24)"/>
+      <path d="M0,14 Q720,64 1440,14 L1440,62 L0,62 Z" class="seam-fill-primary"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       PARTNER & EXHIBIT ACROSS EVERY HALL — 3-Tier Participation Section
+       ===================================================================== -->
+  <section id="participation-tiers" class="tier-section">
+    <div class="tier-bg-backdrop"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow-label mb-2">Participation Tiers</span>
+        <h2 class="section-title mb-2">Partner &amp; Exhibit <span class="heading-dual-accent">Across Every Hall.</span></h2>
+        <p class="section-lead mx-auto mb-0">
+          Choose your participation tier—from complimentary trade visitor entry passes to turnkey exhibitor booths and headline sponsorships.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-stretch reveal">
+        <div class="col-lg-4">
+          <div class="tier-card">
+            <div>
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="Visitor Pass">
+              <div class="d-flex justify-content-between align-items-baseline mb-2">
+                <h5 class="font-heading fw-bold mb-0">Visitor Pass</h5>
+                <div class="text-end">
+                  <strong class="font-heading fs-5 expo-accent-text">Free</strong>
+                  <small class="d-block text-muted">Trade Entry</small>
+                </div>
+              </div>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i> All sector exhibition halls</li>
+                <li><i class="bi bi-check2"></i> Instant digital QR entry pass</li>
+                <li><i class="bi bi-check2"></i> Open keynote theatre seating</li>
+                <li><i class="bi bi-check2"></i> Product demo zone access</li>
+                <li><i class="bi bi-check2"></i> B2B exhibitor directory</li>
+              </ul>
+            </div>
+            <a href="visitor-registration.html" class="btn-expo-primary w-100">Book Entry Pass</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="tier-card featured">
+            <div>
+              <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=700&q=80" alt="Exhibitor Booth">
+              <div class="d-flex justify-content-between align-items-baseline mb-2">
+                <h5 class="font-heading fw-bold mb-0">Exhibitor Booth</h5>
+                <div class="text-end">
+                  <strong class="font-heading fs-5 expo-accent-text">Hall A–C</strong>
+                  <small class="d-block text-muted">Turnkey Stand</small>
+                </div>
+              </div>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i> 9–36 sqm shell or island space</li>
+                <li><i class="bi bi-check2"></i> Interactive floor plan selection</li>
+                <li><i class="bi bi-check2"></i> Brand fascia &amp; lighting rig</li>
+                <li><i class="bi bi-check2"></i> Lead capture &amp; exhibitor badges</li>
+                <li><i class="bi bi-check2"></i> Move-in freight coordination</li>
+              </ul>
+            </div>
+            <a href="exhibitor-registration.html" class="btn-expo-primary w-100">Register Exhibitor</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="tier-card">
+            <div>
+              <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=80" alt="Presenting Sponsor">
+              <div class="d-flex justify-content-between align-items-baseline mb-2">
+                <h5 class="font-heading fw-bold mb-0">Presenting Sponsor</h5>
+                <div class="text-end">
+                  <strong class="font-heading fs-5 expo-accent-text">VIP</strong>
+                  <small class="d-block text-muted">Lead Stage</small>
+                </div>
+              </div>
+              <ul class="tier-list">
+                <li><i class="bi bi-check2"></i> Co-branded main atrium title</li>
+                <li><i class="bi bi-check2"></i> Opening keynote speaking slot</li>
+                <li><i class="bi bi-check2"></i> Double-deck flagship pavilion</li>
+                <li><i class="bi bi-check2"></i> VIP buyer lounge hospitality</li>
+                <li><i class="bi bi-check2"></i> Full digital &amp; pass branding</li>
+              </ul>
+            </div>
+            <a href="sponsorship.html" class="btn-expo-primary w-100">Partner With Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="expo-horizon-seam expo-seam-bg-primary" aria-hidden="true">
+    <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+      <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.26)"/>
+      <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.34)"/>
+      <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-surface"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       INTERACTIVE EXHIBITION MATCHMAKER — Find Your Expo. Create Your Impact.
+       ===================================================================== -->
+  <section id="expo-matchmaker" class="discover-section section-pad">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-4 reveal">
+        <div class="col-lg-7">
+          <span class="eyebrow-label mb-2">Interactive Exhibition Matchmaker</span>
+          <h2 class="section-title mb-0">Find Your Expo. <span class="heading-dual-accent">Create Your Impact.</span></h2>
+        </div>
+        <div class="col-lg-5">
+          <p class="text-secondary mb-0">Discover exhibitions that match your industry, business goals, and networking interests through a personalized interactive experience.</p>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mb-4 reveal">
+        <div class="d-flex justify-content-between small fw-bold mb-2">
+          <span id="mmStepLabel" class="heading-dual-accent">STEP 01 / 03</span>
+          <span id="mmProgressPct" class="text-secondary">33% Complete</span>
+        </div>
+        <div class="progress" style="height: 6px; background: var(--bg-surface-alt);">
+          <div id="mmProgressBar" class="progress-bar" style="width: 33%; background: #5B21B6; transition: width 0.35s ease;"></div>
+        </div>
+      </div>
+
+      <div class="row g-4 align-items-stretch reveal">
+        <!-- Left Panel (48%): Interactive Questions -->
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between shadow-sm" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div id="mmQuestionWrap">
+              <h4 class="font-heading fw-bold mb-4" id="mmQuestionTitle">Which industry interests you?</h4>
+              <div class="d-grid gap-3" id="mmOptionsList"></div>
+            </div>
+
+            <div id="mmResultWrap" class="d-none">
+              <span class="badge rounded-pill px-3 py-2 mb-3" style="background: #EDE9FE; color: #5B21B6;" id="mmMatchBadge">96% MATCH</span>
+              <h3 class="font-heading fw-bold mb-2" id="mmResultTitle">Global Tech Expo 2027</h3>
+              <p class="text-secondary mb-4" id="mmResultDesc">Frankfurt Messe, Germany • Ideal for discovering new products and generating enterprise leads.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="events.html" class="btn-expo-primary">Explore Matched Event</a>
+                <button type="button" id="mmRestartBtn" class="btn-expo-outline">Start Again</button>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between pt-4 mt-4 border-top" id="mmNavControls" style="border-color: var(--border-subtle) !important;">
+              <button type="button" id="mmBackBtn" class="btn btn-outline-secondary rounded-pill px-4" disabled>Back</button>
+              <button type="button" id="mmNextBtn" class="btn-expo-primary">Continue <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel (52%): Isometric Exhibition Hall Visualization -->
+        <div class="col-lg-6">
+          <div class="iso-hall-panel h-100">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill" style="background: rgba(196,181,253,0.18); color: #C4B5FD;">FEATURED ZONE: <span id="mmIsoZoneLabel">TECHNOLOGY &amp; INNOVATION</span></span>
+              <span class="small text-white-50">Available Booths • Business Networking</span>
+            </div>
+
+            <svg viewBox="0 0 500 280" class="w-100 my-auto" style="height: auto; max-height: 300px;" preserveAspectRatio="xMidYMid meet" aria-label="Isometric Exhibition Hall">
+              <!-- Hall Floor -->
+              <polygon points="250,20 470,140 250,260 30,140" fill="#1E293B" stroke="rgba(196,181,253,0.3)" stroke-width="1.5"/>
+              <!-- Zone A: Technology -->
+              <polygon id="isoZone0" points="250,40 350,95 250,150 150,95" fill="#5B21B6" stroke="#C4B5FD" stroke-width="2" style="transition: fill 0.3s ease;"/>
+              <!-- Zone B: Manufacturing -->
+              <polygon id="isoZone1" points="355,100 445,148 345,202 255,154" fill="#26334D" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" style="transition: fill 0.3s ease;"/>
+              <!-- Zone C: Lifestyle -->
+              <polygon id="isoZone2" points="145,100 245,154 145,202 55,148" fill="#26334D" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" style="transition: fill 0.3s ease;"/>
+              <!-- Zone D: Healthcare -->
+              <polygon id="isoZone3" points="250,160 340,208 250,252 160,208" fill="#26334D" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" style="transition: fill 0.3s ease;"/>
+              <!-- Visitor Dots -->
+              <circle cx="250" cy="95" r="4" fill="#C6FF00"/><circle cx="220" cy="110" r="3" fill="#FFFFFF"/><circle cx="280" cy="120" r="3" fill="#FFFFFF"/>
+            </svg>
+
+            <div class="d-flex justify-content-between small text-white-50 pt-2 border-top" style="border-color: rgba(255,255,255,0.1) !important;">
+              <span><i class="bi bi-building me-1" style="color: #C4B5FD;"></i>Interactive Hall Blueprint</span>
+              <span><i class="bi bi-people me-1" style="color: #C4B5FD;"></i>Live Networking Zones</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       09. YOUR NEXT OPPORTUNITY STARTS HERE — Architectural Closing Statement
+       ===================================================================== -->
+  <section id="cta-final" class="cta-final-section">
+    <div class="cta-final-bg">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80"
+        alt="Architectural exhibition venue">
+    </div>
+    <div class="cta-final-overlay"></div>
+    <div class="expo-seam-inset-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L1440,18 Q720,68 0,18 Z" fill="rgba(91,33,182,0.4)"/>
+        <path d="M0,0 L1440,0 L1440,12 Q720,62 0,12 Z" fill="rgba(196,181,253,0.38)"/>
+        <path d="M0,0 L1440,0 L1440,6 Q720,56 0,6 Z" class="seam-fill-surface"/>
+      </svg>
+    </div>
+
+    <div class="container cta-final-content reveal" style="max-width: 960px;">
+      <span class="eyebrow-label mb-3">09 / Your Next Opportunity</span>
+      <h2 class="section-title text-white mb-3">Where Will Your Next <span style="color: #C4B5FD;">Connection Take
+          You?</span></h2>
+      <p class="text-white-50 mb-5 mx-auto" style="font-size: 1.08rem; max-width: 60ch;">
+        Discover exhibitions, meet industry leaders and become part of a global community of ideas, innovation and
+        opportunities.
+      </p>
+      <div class="row g-4 text-start">
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background: rgba(91,33,182,0.28); border: 1px solid rgba(196,181,253,0.34);">
+            <div>
+              <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="For Exhibitors" class="w-100 rounded-3 mb-3" style="height: 140px; object-fit: cover;">
+              <h5 class="font-heading fw-bold text-white mb-2">For Exhibitors</h5>
+              <p class="small text-white-50 mb-4">Reserve architectural booths and showcase your brand to global buyers.</p>
+            </div>
+            <a href="exhibitor-registration.html" class="btn-expo-primary w-100">Register Now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background: rgba(16,38,75,0.48); border: 1px solid rgba(147,197,253,0.34);">
+            <div>
+              <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=80" alt="For Visitors" class="w-100 rounded-3 mb-3" style="height: 140px; object-fit: cover;">
+              <h5 class="font-heading fw-bold text-white mb-2">For Visitors</h5>
+              <p class="small text-white-50 mb-4">Explore upcoming international trade fairs and secure executive passes.</p>
+            </div>
+            <a href="visitor-registration.html" class="btn-expo-primary w-100">Get Passes <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background: rgba(91,33,182,0.28); border: 1px solid rgba(196,181,253,0.34);">
+            <div>
+              <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=600&q=80" alt="For Sponsors" class="w-100 rounded-3 mb-3" style="height: 140px; object-fit: cover;">
+              <h5 class="font-heading fw-bold text-white mb-2">For Sponsors</h5>
+              <p class="small text-white-50 mb-4">Position your brand on main stages, digital walls, and VIP lounges.</p>
+            </div>
+            <a href="sponsorship.html" class="btn-expo-primary w-100">Partner With Us <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="expo-seam-inset-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 62" preserveAspectRatio="none">
+        <path d="M0,56 Q720,-18 1440,56 L1440,62 L0,62 Z" fill="rgba(91,33,182,0.46)"/>
+        <path d="M0,60 Q720,-4 1440,60 L1440,62 L0,62 Z" fill="rgba(196,181,253,0.4)"/>
+        <path d="M0,62 Q720,4 1440,62 Z" class="seam-fill-obsidian"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
+        <div class="modal-body p-0 position-relative">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3 z-3"
+            data-bs-dismiss="modal" aria-label="Close"></button>
+          <img id="lightboxImg" src="" alt="" class="w-100" style="max-height: 75vh; object-fit: cover;">
+          <div class="p-3 small text-white-50" id="lightboxCaption"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       5. FOOTER SECTION
+       ===================================================================== -->
+  <footer id="footer" class="expo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Brand Area -->
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-white font-heading fw-bold fs-4 mb-3" href="index.html">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="10" fill="#0B2344" stroke="#5B21B6" stroke-width="2"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 1 30.5 15.5Z" fill="#5B21B6"/>
+              <path d="M9.5 15.5A10.5 10.5 0 0 0 30.5 15.5Z" fill="#1D4F91"/>
+              <ellipse cx="20" cy="15.5" rx="4.8" ry="10.5" stroke="#C4B5FD" stroke-width="1.3"/>
+              <line x1="9.5" y1="15.5" x2="30.5" y2="15.5" stroke="#FFFFFF" stroke-width="1.4"/>
+              <circle cx="20" cy="15.5" r="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="20" cy="15.5" r="2.2" fill="#FFFFFF"/>
+              <path d="M10 33.5V27.5L15 24.8V33.5M30 33.5V27.5L25 24.8V33.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M15 33.5V27.5C15 25.5 17.2 24.2 20 24.2C22.8 24.2 25 25.5 25 27.5V33.5" fill="#5B21B6" stroke="#C4B5FD" stroke-width="1.5"/>
+              <path d="M7 33.5H33" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            ExpoSphere
+          </a>
+          <p class="text-white-50" style="font-size: 0.92rem; max-width: 34ch;">
+            An international trade fair and exhibition management platform connecting industries, innovators, and global
+            brands.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Explore -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-heading">Explore</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="floor-plan.html">Floor Plans</a></li>
+            <li><a href="sponsorship.html">Sponsorship</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Participate -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-heading">Participate</h6>
+          <ul class="footer-links">
+            <li><a href="exhibitor-registration.html">Exhibitor Registration</a></li>
+            <li><a href="visitor-registration.html">Visitor Registration</a></li>
+            <li><a href="#cta-final">Sponsorship</a></li>
+            <li><a href="#cta-final">Become a Partner</a></li>
+          </ul>
+        </div>
+
+        <!-- Support & Contact -->
+        <div class="col-md-6 col-lg-4">
+          <h6 class="footer-heading">Support &amp; Contact</h6>
+          <ul class="footer-links mb-3">
+            <li><a href="#footer">Contact Us</a></li>
+            <li><a href="#steps">FAQs</a></li>
+            <li><a href="mailto:global@exposphere-events.com"><i
+                  class="bi bi-envelope me-2 text-info"></i>global@exposphere-events.com</a></li>
+            <li><span class="text-white-50"><i class="bi bi-telephone me-2 text-info"></i>+41 22 555 0194 (Geneva
+                HQ)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2027 ExpoSphere International Exhibitions. All rights reserved.</div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+          <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+            <i class="bi bi-arrow-up"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
